@@ -21,7 +21,7 @@ export default function App() {
   const [destinations, setDestinations] = useState([]);
   const [destinationsLoaded, setDestinationsLoaded] = useState(false);
   const [tripTypes, setTripTypes] = useState([]);
-  const [apiError, setApiError] = useState("");
+  const [apiErrorMessage, setApiErrorMessage] = useState("");
 
   useEffect(() => {
     let active = true;
@@ -32,12 +32,12 @@ export default function App() {
       setDestinations(destinationData);
       setDestinationsLoaded(true);
       setTripTypes(tripTypeData);
-      setApiError("");
+      setApiErrorMessage("");
     }).catch((error) => {
       setDestinations([]);
       setDestinationsLoaded(true);
       setTripTypes([]);
-      setApiError(`${apiError(error)} Make sure the Flask server is running on port 5000.`);
+      setApiErrorMessage(`${apiError(error)} Make sure the Flask server is running on port 5000.`);
     });
 
     api.get("/session")
@@ -46,7 +46,7 @@ export default function App() {
       })
       .catch((error) => {
         if (active) {
-          if (error.response?.status !== 401) setApiError(apiError(error, "Could not verify your sign-in status."));
+          if (error.response?.status !== 401) setApiErrorMessage(apiError(error, "Could not verify your sign-in status."));
           setSession(null);
         }
       });
@@ -59,7 +59,7 @@ export default function App() {
   return (
     <>
       <SiteNav />
-      {apiError && <div className="alert alert-danger rounded-0 mb-0 text-center" role="alert">{apiError}</div>}
+      {apiErrorMessage && <div className="alert alert-danger rounded-0 mb-0 text-center" role="alert">{apiErrorMessage}</div>}
       <Suspense fallback={<div className="container py-5 text-center" role="status">Loading page...</div>}>
         <Routes>
           <Route path="/" element={<HomePage tripTypes={tripTypes} />} />
