@@ -20,10 +20,16 @@ api.interceptors.response.use(
 );
 
 export function apiError(error, fallback = "The request could not be completed.") {
-  return error.response?.data?.error
-    || error.response?.data?.message
-    || error.message
-    || fallback;
+  const responseData = error?.response?.data;
+  const responseMessage =
+    typeof responseData?.error === "string"
+      ? responseData.error
+      : typeof responseData?.message === "string"
+        ? responseData.message
+        : null;
+  if (responseMessage) return responseMessage;
+  if (typeof error?.message === "string" && error.message) return error.message;
+  return fallback;
 }
 
 export default api;
