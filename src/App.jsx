@@ -29,6 +29,9 @@ export default function App() {
       api.get("/api/destinations").then((response) => response.data),
       api.get("/api/trip-types").then((response) => response.data)
     ]).then(([destinationData, tripTypeData]) => {
+      if (!Array.isArray(destinationData) || !Array.isArray(tripTypeData)) {
+        throw new Error("The local Flask API did not return catalogue JSON.");
+      }
       setDestinations(destinationData);
       setDestinationsLoaded(true);
       setTripTypes(tripTypeData);

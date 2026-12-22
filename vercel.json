@@ -5,6 +5,7 @@
   "outputDirectory": "dist",
   "routes": [
     { "handle": "filesystem" },
+    { "src": "^/api(?:/.*)?$", "status": 503, "headers": { "Content-Type": "application/json" } },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
 }
