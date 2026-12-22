@@ -140,6 +140,24 @@ npm run dev
 
 This `npm` script runs `python app.py` and Vite concurrently.
 
+## Vercel frontend deployment
+
+This repository is React/Vite + Flask. It is not a Next.js application.
+For a Vercel frontend deployment:
+
+- Set the Vercel Framework Preset to **Vite** (or allow `vercel.json` to select it).
+- Set Root Directory to the repository root.
+- Set Build Command to `npm run build`.
+- Set Output Directory to `dist`.
+- Set `VITE_API_URL` to the public HTTPS URL of the separately deployed Flask
+  backend, without a trailing slash.
+
+The Flask/Gunicorn backend cannot run from this Procfile on Vercel.
+Deploy it to a Python-capable host such as Railway/Render, then configure
+`CORS_ORIGINS` on the backend to include the exact Vercel frontend origin.
+The frontend can also be built with no `VITE_API_URL` for same-origin/local
+deployments where an API proxy or backend is hosted at `/`.
+
 Copy `.env.example` to `.env` and configure MySQL and SMTP before testing
 registration, login, offers, or trip-curator requests. For a new database, run
 `database/schema.sql`. For an existing database, first check whether the
