@@ -25,5 +25,11 @@
       "src": "/(.*)",
       "dest": "/index.html"
     }
-  ]
+  ],
+  "functions": {
+    "api/otp-mail.py": {
+      "includeFiles": "cmail.py",
+      "maxDuration": 30
+    }
+  }
 }

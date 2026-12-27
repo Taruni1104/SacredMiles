@@ -22,7 +22,7 @@ from flask import Flask, jsonify, request, send_from_directory, session
 from flask_cors import CORS
 from dotenv import load_dotenv
 from werkzeug.middleware.proxy_fix import ProxyFix
-from cmail import EmailDeliveryError, send_mail
+from cmail import EmailDeliveryError, relay_mode, send_otp, validate_relay_configuration
 from otp import genotp
 from flask_bcrypt import Bcrypt
 
@@ -251,7 +251,10 @@ if os.getenv("FLASK_ENV") == "production" and (not auth_secret or len(auth_secre
 if os.getenv("FLASK_ENV") == "production":
     required_production_settings = ("CORS_ORIGINS",)
     if not PUBLIC_DEMO:
-        required_production_settings += ("SMTP_HOST", "SMTP_USERNAME", "SMTP_PASSWORD", "SMTP_FROM")
+        if relay_mode():
+            required_production_settings += ("EMAIL_RELAY_URL", "EMAIL_RELAY_PRIVATE_KEY")
+        else:
+            required_production_settings += ("SMTP_HOST", "SMTP_USERNAME", "SMTP_PASSWORD", "SMTP_FROM")
     missing_production_settings = [
         setting for setting in required_production_settings if not os.getenv(setting)
     ]
@@ -264,6 +267,8 @@ if os.getenv("FLASK_ENV") == "production":
         raise RuntimeError(
             "Missing production settings: " + ", ".join(missing_production_settings)
         )
+    if not PUBLIC_DEMO and relay_mode():
+        validate_relay_configuration()
     if os.getenv("FLASK_DEBUG") == "1":
         raise RuntimeError("FLASK_DEBUG must not be enabled in production.")
 app.secret_key = auth_secret or secrets.token_hex(32)
@@ -1561,12 +1566,7 @@ def create_or_replace_otp(email, purpose, challenge_token=None):
         connection.commit()
 
     try:
-        send_mail(
-            email,
-            "SacredMiles verification code",
-            f"Your SacredMiles verification code is {code}. It expires in 5 minutes.\n"
-            "Do not share this code with anyone.",
-        )
+        send_otp(email, code)
     except EmailDeliveryError:
         with db_cursor() as (connection, cursor):
             if is_resend:
