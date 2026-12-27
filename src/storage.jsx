@@ -57,7 +57,7 @@ export function setSession(user) {
 
 export async function logoutUser() {
   try {
-    await api.post("/logout");
+    await api.post("/api/auth/logout");
   } catch (error) {
     throw new Error(apiError(error, "Could not log out. Please try again."));
   }
