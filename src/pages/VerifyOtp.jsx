@@ -34,7 +34,7 @@ export default function VerifyOtp() {
 
   useEffect(() => {
     let active = true;
-    api.get("/otp/pending")
+    api.get("/api/auth/otp/pending")
       .then((response) => {
         const result = response.data;
         if (active) {
@@ -60,7 +60,7 @@ export default function VerifyOtp() {
     setMessage("");
     setLoading(true);
     try {
-      const response = await api.post("/otpverify", { otp, email: pending.userEmail, purpose: pending.purpose });
+      const response = await api.post("/api/auth/otpverify", { otp, email: pending.userEmail, purpose: pending.purpose });
       const result = response.data;
       setSession(result.user);
       navigate("/trips");
@@ -76,7 +76,7 @@ export default function VerifyOtp() {
     setMessage("");
     setResending(true);
     try {
-      const response = await api.post("/otp/resend");
+      const response = await api.post("/api/auth/otp/resend");
       setMessage(response.data.message);
       setMessageType("success");
     } catch (error) {

@@ -13,7 +13,7 @@ export default function LoginPage() {
     setError("");
     setLoading(true);
     try {
-      await api.post("/login", { email: form.email, password: form.password });
+      await api.post("/api/auth/login", { email: form.email, password: form.password });
       navigate("/verifyotp", { state: { userEmail: form.email, purpose: "login" } });
     } catch (sendError) {
       setError(apiError(sendError, "Verification code could not be sent."));

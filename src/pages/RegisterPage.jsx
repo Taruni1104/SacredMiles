@@ -13,7 +13,7 @@ export default function RegisterPage() {
     setError("");
     try {
       setLoading(true);
-      await api.post("/register", { name: form.name, email: form.email, password: form.password });
+      await api.post("/api/auth/register", { name: form.name, email: form.email, password: form.password });
       navigate("/verifyotp", { state: { userEmail: form.email, purpose: "registration" } });
     } catch (registerError) {
       setError(apiError(registerError, "Verification code could not be sent."));

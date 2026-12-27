@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { fetchBucketList, toggleBucketList, useSession } from "../storage.jsx";
+import DestinationMediaPlayer from "../components/DestinationMediaPlayer.jsx";
 
 function ContentSection({ title, children }) {
   return (
@@ -96,6 +97,7 @@ export default function DestinationDetailPage({ destinations, loading }) {
 
       <div className="row g-4">
         <div className="col-12 col-lg-8">
+          <DestinationMediaPlayer destinationId={destination.id} />
           <ContentSection title="Catalogue summary">
             <p className="mb-0">{destination.description}</p>
             <p className="small text-secondary mt-2 mb-0">Not independently verified; see source-review status below.</p>
