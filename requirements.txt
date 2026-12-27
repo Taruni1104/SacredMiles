@@ -5,3 +5,4 @@ python-dotenv==1.2.1
 Flask-Bcrypt==1.0.1
 mysql-connector-python==9.5.0
 gunicorn==23.0.0
+Pillow==11.3.0

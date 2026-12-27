@@ -3,6 +3,7 @@ import hmac
 import json
 import math
 import os
+import subprocess
 import re
 import secrets
 import sys
@@ -28,6 +29,7 @@ from flask_bcrypt import Bcrypt
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
 from db import DatabaseConfigurationError, db_cursor, get_connection, get_mysql_setting, mysql
+from destination_media import episode_segments, render_episode
 
 
 DESTINATIONS = [
@@ -242,24 +244,22 @@ TRIP_TYPES = [
 
 DIST = Path(__file__).resolve().parent
 app = Flask(__name__, static_folder=str(DIST / "dist"), static_url_path="/_yatra_assets_unused")
+PUBLIC_DEMO = os.getenv("SACREDMILES_PUBLIC_DEMO", "").lower() in ("1", "true", "yes")
 auth_secret = os.getenv("AUTH_SECRET")
 if os.getenv("FLASK_ENV") == "production" and (not auth_secret or len(auth_secret) < 32):
     raise RuntimeError("Set AUTH_SECRET to a random value of at least 32 characters in production.")
 if os.getenv("FLASK_ENV") == "production":
-    required_production_settings = (
-        "SMTP_HOST",
-        "SMTP_USERNAME",
-        "SMTP_PASSWORD",
-        "SMTP_FROM",
-        "CORS_ORIGINS",
-    )
+    required_production_settings = ("CORS_ORIGINS",)
+    if not PUBLIC_DEMO:
+        required_production_settings += ("SMTP_HOST", "SMTP_USERNAME", "SMTP_PASSWORD", "SMTP_FROM")
     missing_production_settings = [
         setting for setting in required_production_settings if not os.getenv(setting)
     ]
-    missing_production_settings.extend(
-        name for name in ("MYSQL_HOST", "MYSQL_DATABASE", "MYSQL_USER", "MYSQL_PASSWORD")
-        if not get_mysql_setting(name)
-    )
+    if not PUBLIC_DEMO:
+        missing_production_settings.extend(
+            name for name in ("MYSQL_HOST", "MYSQL_DATABASE", "MYSQL_USER", "MYSQL_PASSWORD")
+            if not get_mysql_setting(name)
+        )
     if missing_production_settings:
         raise RuntimeError(
             "Missing production settings: " + ", ".join(missing_production_settings)
@@ -597,16 +597,67 @@ def generate_itinerary(
     }
 
 
+PUBLIC_DEMO_ENDPOINTS = frozenset({
+    "health", "public_config", "destinations", "trip_types", "geocode_origin",
+    "itinerary_preview", "auth_session", "logout", "destination_media_metadata", "destination_media_file", "spa", None,
+})
+
+
+@app.before_request
+def restrict_public_demo():
+    if PUBLIC_DEMO and request.endpoint not in PUBLIC_DEMO_ENDPOINTS:
+        return jsonify(error="Account and database features are not enabled in this public demo."), 503
+
+
+@app.get("/api/config")
+def public_config():
+    return jsonify(publicDemo=PUBLIC_DEMO, accountFeatures=not PUBLIC_DEMO)
+
+
 @app.get("/api/health")
 def health():
+    if PUBLIC_DEMO:
+        return jsonify(status="ok", service="sacredmiles-api", mode="public-demo")
     with db_cursor() as (_, cursor):
         cursor.execute("SELECT 1")
-    return jsonify(status="ok", service="sacredmiles-api")
+    return jsonify(status="ok", service="sacredmiles-api", mode="full")
 
 
 @app.get("/api/destinations")
 def destinations():
     return jsonify(DESTINATIONS)
+
+
+@app.get("/api/destination-media/<destination_id>")
+def destination_media_metadata(destination_id):
+    destination = next((item for item in DESTINATIONS if item["id"] == destination_id), None)
+    if destination is None:
+        return jsonify(error="Destination not found."), 404
+    return jsonify(
+        title=destination["name"], source="Provisional SacredMiles catalogue",
+        disclaimer="Synthetic narration and original illustrative cards, not official photography or verified history.",
+        sections=[{"title": title, "text": text} for title, text in episode_segments(destination)],
+        audio=f"/api/destination-media/{destination_id}/audio.mp3",
+        video=f"/api/destination-media/{destination_id}/video.mp4",
+        captions=f"/api/destination-media/{destination_id}/captions.vtt",
+        poster=f"/api/destination-media/{destination_id}/poster.png",
+    )
+
+
+@app.get("/api/destination-media/<destination_id>/<filename>")
+def destination_media_file(destination_id, filename):
+    destination = next((item for item in DESTINATIONS if item["id"] == destination_id), None)
+    if destination is None or filename not in {"audio.mp3", "video.mp4", "captions.vtt", "poster.png"}:
+        return jsonify(error="Media not found."), 404
+    try:
+        directory = render_episode(destination)
+    except (RuntimeError, OSError, subprocess.SubprocessError):
+        app.logger.exception("Destination media rendering failed.")
+        return jsonify(error="Story media is temporarily unavailable. Please try again."), 503
+    mimetypes = {"audio.mp3": "audio/mpeg", "video.mp4": "video/mp4",
+                 "captions.vtt": "text/vtt", "poster.png": "image/png"}
+    return send_from_directory(directory, filename, conditional=True,
+                               mimetype=mimetypes[filename], max_age=86400)
 
 
 @app.get("/api/trip-types")
@@ -1544,6 +1595,7 @@ def create_or_replace_otp(email, purpose, challenge_token=None):
 
 
 @app.post("/register")
+@app.post("/api/auth/register")
 def register():
     data = json_body()
     name = str(data.get("name", data.get("username", ""))).strip()
@@ -1587,6 +1639,7 @@ def register():
 
 
 @app.post("/login")
+@app.post("/api/auth/login")
 def login():
     data = json_body()
     email = str(data.get("email", data.get("useremail", ""))).strip().lower()
@@ -1614,6 +1667,7 @@ def login():
 
 
 @app.get("/otp/pending")
+@app.get("/api/auth/otp/pending")
 def get_pending_otp():
     pending = pending_verification()
     if not pending:
@@ -1638,6 +1692,7 @@ def get_pending_otp():
 
 
 @app.post("/otp/resend")
+@app.post("/api/auth/otp/resend")
 def resend_otp():
     pending = pending_verification()
     if not pending:
@@ -1668,6 +1723,7 @@ def resend_otp():
 
 
 @app.post("/otpverify")
+@app.post("/api/auth/otpverify")
 def otpverify():
     data = json_body()
     email = str(data.get("email", data.get("userEmail", data.get("useremail", "")))).strip().lower()
@@ -1747,7 +1803,11 @@ def otpverify():
 
 
 @app.get("/session")
+@app.get("/api/auth/session")
 def auth_session():
+    if PUBLIC_DEMO:
+        session.clear()
+        return jsonify(status="failed", message="No session found."), 401
     user_id = session.get("userid")
     if not user_id:
         return jsonify(status="failed", message="No session found."), 401
@@ -1767,6 +1827,7 @@ def auth_session():
 
 
 @app.post("/logout")
+@app.post("/api/auth/logout")
 def logout():
     session.clear()
     return jsonify(status="success", message="Logout successful.")
@@ -2221,6 +2282,8 @@ def temple_story():
 @app.route("/", defaults={"path": ""})
 @app.route("/<path:path>")
 def spa(path):
+    if path == "api" or path.startswith("api/"):
+        return jsonify(error="API route not found."), 404
     dist = DIST / "dist"
     if path and (dist / path).is_file():
         return send_from_directory(dist, path)

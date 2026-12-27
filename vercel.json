@@ -4,8 +4,26 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "routes": [
-    { "handle": "filesystem" },
-    { "src": "^/api(?:/.*)?$", "status": 503, "headers": { "Content-Type": "application/json" } },
-    { "src": "/(.*)", "dest": "/index.html" }
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "${BACKEND_URL}/api/$1",
+      "env": [
+        "BACKEND_URL"
+      ]
+    },
+    {
+      "src": "/api",
+      "dest": "${BACKEND_URL}/api",
+      "env": [
+        "BACKEND_URL"
+      ]
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
   ]
 }

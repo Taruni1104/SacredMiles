@@ -32,6 +32,7 @@ trip-curator features require a configured MySQL database and SMTP service.
 
 - Choose Pilgrimage Focused, Sightseeing & Culture, or Balanced Journey.
 - Browse and search destinations by name, state, or type.
+- Watch a captioned, illustrative MP4 episode or listen to an MP3 podcast for each catalogue destination. Narration is offline synthetic speech, not an independently researched history or generated footage. The media service uses FFmpeg with Flite, libx264, libmp3lame and DejaVu fonts (installed by the Dockerfile) and caches deterministic episodes on demand. No external audio/video API key is needed.
 - View destination markers and popups on a public India map.
 - Search for a public Indian town, station, airport, or landmark as a starting
   point; the user explicitly submits the search and selects a result.
@@ -149,12 +150,9 @@ For a Vercel frontend deployment:
 - Set Root Directory to the repository root.
 - Set Build Command to `npm run build`.
 - Set Output Directory to `dist`.
-- Set `VITE_API_URL` to the public HTTPS URL of the separately deployed Flask
-  backend, without a trailing slash.
+- The committed `vercel.json` proxies `/api/*` to the Railway API using the Vercel project environment variable `BACKEND_URL` (the backend’s HTTPS origin without a trailing slash). Leave `VITE_API_URL` unset for the same-origin browser flow.
 
-The Flask/Gunicorn backend cannot run from this Procfile on Vercel.
-Deploy it to a Python-capable host such as Railway/Render, then configure
-`CORS_ORIGINS` on the backend to include the exact Vercel frontend origin.
+The Flask/Gunicorn backend runs on Railway using the included Dockerfile. Configure `CORS_ORIGINS` to include the exact Vercel frontend origin. The frontend uses `/api/auth/*` for account endpoints, keeping React routes and cookie-based authentication on the same browser origin. The original Flask account endpoints remain compatible for local clients.
 The frontend can also be built with no `VITE_API_URL` for same-origin/local
 deployments where an API proxy or backend is hosted at `/`.
 
@@ -173,9 +171,9 @@ bootstrap variables afterward. Admins sign in through the regular OTP login;
 there is no public admin registration.
 
 Set `CORS_ORIGINS` to the exact deployed frontend origin and set `AUTH_SECRET`
-to a random value of at least 32 characters in production. The supplied
-`Procfile` runs Gunicorn for Railway deployments. Production startup fails if
-the database, SMTP, CORS, or session-secret settings are missing.
+to a random value of at least 32 characters in production. The supplied Dockerfile runs a single Gunicorn worker with four threads (the in-process geocoder rate limit is shared by those threads). Full production startup fails if the database, SMTP, CORS, or session-secret settings are missing.
+
+For a deliberately limited public portfolio demo, set `SACREDMILES_PUBLIC_DEMO=true`, `FLASK_ENV=production`, a random `AUTH_SECRET` of at least 32 characters, `CORS_ORIGINS` to the exact HTTPS frontend origin, and `PORT=8080`. The API exposes public catalogue, trip types, geocoding and guest itinerary preview only; account, OTP, saved journeys, offers and other authenticated or database features return an explicit unavailable response. This is not a fake sign-in or a substitute for completing the full deployment. Remove the demo setting only after real MySQL schema and SMTP configurations are validated.
 Railway's standard `MYSQLHOST`, `MYSQLPORT`, `MYSQLDATABASE`, `MYSQLUSER`, and
 `MYSQLPASSWORD` variables are accepted; ensure the database service is attached
 to the web service.
