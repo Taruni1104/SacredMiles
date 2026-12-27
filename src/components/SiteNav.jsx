@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { logoutUser, useSession } from "../storage.jsx";
 
-export default function SiteNav() {
+export default function SiteNav({ publicDemo = false }) {
   const session = useSession();
   const [error, setError] = useState("");
   const navigate = useNavigate();
@@ -37,6 +37,8 @@ export default function SiteNav() {
                 {session.role === "admin" && <Link className="btn btn-link text-decoration-none text-forest p-0" to="/admin">Admin</Link>}
                 <button type="button" className="btn btn-outline-forest" onClick={logout}>Log out</button>
               </>
+            ) : publicDemo ? (
+              <span className="badge text-bg-light">Guest demo</span>
             ) : (
               <>
                 <Link className="btn btn-link text-decoration-none text-forest p-0" to="/login">Log in</Link>
