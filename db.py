@@ -63,7 +63,7 @@ def db_cursor(dictionary=False):
     connection = get_connection()
     cursor = None
     try:
-        cursor = connection.cursor(dictionary=dictionary)
+        cursor = connection.cursor(dictionary=dictionary, buffered=True)
         yield connection, cursor
     finally:
         try:
