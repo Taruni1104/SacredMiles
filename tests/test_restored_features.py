@@ -19,3 +19,46 @@ class RestoredFeatureTests(TestCase):
             for method,path in [('GET','/api/price-reports?destinationId=tirupati'),('POST','/api/price-reports'),('GET','/api/admin/price-reports'),('PATCH','/api/admin/price-reports/123')]:
                 response=client.open(path,method=method,json={})
                 self.assertEqual(response.status_code,401)
+
+    def test_price_report_lifecycle_in_isolated_fixture(self):
+        import sqlite3
+        from contextlib import contextmanager
+        from decimal import Decimal
+        from datetime import date
+        import migrate_price_reports
+        self.assertTrue(migrate_price_reports.migration_statement().startswith('CREATE TABLE IF NOT EXISTS destination_price_reports ('))
+        connection=sqlite3.connect(':memory:')
+        connection.row_factory=sqlite3.Row
+        connection.executescript('''CREATE TABLE users(id TEXT PRIMARY KEY, role TEXT, account_status TEXT);
+            INSERT INTO users VALUES ('owner','user','active'),('other','user','active'),('admin','admin','active');
+            CREATE TABLE destination_price_reports(id TEXT PRIMARY KEY,user_id TEXT,destination_id TEXT,category TEXT,amount TEXT,currency TEXT DEFAULT 'INR',visit_date TEXT,notes TEXT,status TEXT DEFAULT 'pending',created_at TEXT DEFAULT CURRENT_TIMESTAMP);''')
+        class FixtureCursor:
+            def __init__(self): self.cursor=connection.cursor()
+            def execute(self,sql,params=()):
+                self.cursor.execute(sql.replace('%s','?'),tuple(str(x) if isinstance(x,(Decimal,date)) else x for x in params))
+            def fetchall(self): return [dict(row) for row in self.cursor.fetchall()]
+            def fetchone(self):
+                row=self.cursor.fetchone()
+                return dict(row) if row else None
+        @contextmanager
+        def fixture_cursor(dictionary=False):
+            yield connection,FixtureCursor()
+        valid={"destinationId":"tirupati","category":"Accommodation","amount":"425.50","visitDate":"2026-01-02","notes":"Fixture"}
+        with patch.object(app,"PUBLIC_DEMO",False),patch.object(app,"db_cursor",fixture_cursor),app.app.test_client() as client:
+            def authenticate(uid):
+                with client.session_transaction() as session:session['userid']=uid
+            authenticate('owner')
+            r=client.post('/api/price-reports',json=valid)
+            self.assertEqual(r.status_code,201)
+            rid=r.json['id']
+            self.assertEqual(client.get('/api/price-reports?destinationId=tirupati').json[0]['status'],'pending')
+            self.assertEqual(client.get('/api/admin/price-reports').status_code,403)
+            authenticate('other')
+            self.assertEqual(client.get('/api/price-reports?destinationId=tirupati').json,[])
+            self.assertEqual(client.patch('/api/admin/price-reports/'+rid,json={'status':'reviewed'}).status_code,403)
+            authenticate('admin')
+            self.assertEqual(client.get('/api/admin/price-reports').json[0]['id'],rid)
+            self.assertEqual(client.patch('/api/admin/price-reports/'+rid,json={'status':'reviewed'}).status_code,200)
+            authenticate('owner')
+            self.assertEqual(client.get('/api/price-reports?destinationId=tirupati').json[0]['status'],'reviewed')
+        connection.close()
