@@ -14,9 +14,9 @@ export default function HomePage({ tripTypes }) {
     <main className="min-vh-100">
       <section className="hero-panel py-5">
         <div className="container py-5 text-center">
-          <p className="section-label">The Art of a Meaningful Journey</p>
-          <h1 className="display-2 fw-bold mb-4">Plan a pilgrimage with care</h1>
-          <p className="lead mx-auto mb-4" style={{ maxWidth: "42rem" }}>Explore sacred destinations and preview an illustrative journey. Route distances are approximate; schedules and costs are not verified.</p>
+          <p className="section-label">SacredMiles · The art of a meaningful journey</p>
+          <h1 className="display-2 fw-bold mb-4">Your journey deserves more than a <span className="text-warning fst-italic">checklist.</span></h1>
+          <p className="lead mx-auto mb-4" style={{ maxWidth: "42rem" }}>Every sacred place has a story. Every route has a rhythm. Every journey has a budget. Bring it all together in one thoughtful travel companion.</p>
           <div className="d-flex flex-wrap justify-content-center gap-3">
             <button type="button" className="btn btn-light btn-lg" onClick={() => navigate("/tours")}>Explore destinations</button>
             <button type="button" className="btn btn-outline-light btn-lg" onClick={() => navigate("/planner")}>Preview a journey</button>
@@ -32,7 +32,7 @@ export default function HomePage({ tripTypes }) {
                 <h2 className="h3 mb-3">{type.title}</h2>
                 <p className="text-secondary flex-grow-1">{type.description}</p>
                 <button type="button" className="btn btn-forest w-100 mt-3" onClick={() => navigate(`/planner?type=${type.id}`)}>
-                  Select journey <ArrowRight className="ms-2" size={18} />
+                  Plan this journey <ArrowRight className="ms-2" size={18} />
                 </button>
               </article>
             </div>

@@ -165,3 +165,11 @@ h1, h2, h3, h4, h5, h6 {
   font-family: Georgia, "Times New Roman", serif;
   letter-spacing: -0.02em;
 }
+
+/* Recovered editorial styling from original SacredMiles direction. */
+body { background-image: radial-gradient(rgba(22,59,50,.035) 1px, transparent 1px); background-size: 18px 18px; -webkit-font-smoothing: antialiased; }
+.hero-panel { background: linear-gradient(120deg,var(--forest) 0%,#285c4b 62%,#8b5a45 160%); }
+.hero-panel h1 { max-width: 62rem; margin-inline: auto; letter-spacing: -.045em; }
+.hero-panel .lead { color: rgba(255,255,255,.84); }
+.brand-mark, h1 { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
+.journey-card h2 { letter-spacing: -.035em; }

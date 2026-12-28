@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Calendar, MapPin, Sparkles, Settings } from "lucide-react";
+import { rememberActivePlan } from "../legacy/journey.js";
 import ItineraryTimeline from "../components/ItineraryTimeline.jsx";
 import { fetchSavedTrip, saveTrip, useSession } from "../storage.jsx";
 import api, { apiError } from "../api.js";
@@ -133,6 +134,8 @@ export default function PlannerPage({ destinations }) {
       });
     return () => { active = false; };
   }, [searchParams]);
+
+  useEffect(() => { if (plan) rememberActivePlan(plan); }, [plan]);
 
   async function searchOrigin(event) {
     event.preventDefault();
@@ -460,6 +463,7 @@ export default function PlannerPage({ destinations }) {
                 <p className="text-secondary">This sample is not saved. Sign in to generate and save a full draft using the available planner options.</p>
               ) : null}
               {previewOnly && <Link className="btn btn-outline-forest mb-4" to="/map" state={{ plan }}>View this sample on the map</Link>}
+              <div className="d-flex flex-wrap gap-2 mb-4"><Link className="btn btn-outline-forest" to="/budget">Review trip budget</Link><Link className="btn btn-outline-forest" to="/bookings">Booking checklist</Link></div>
               <ItineraryTimeline days={plan.days} legs={plan.legs} />
               {session && (
                 <form className="card border-0 shadow-sm p-4 mt-4" onSubmit={sendToCurator}>

@@ -18,7 +18,7 @@ export default function SiteNav({ publicDemo = false }) {
   }
 
   return (
-    <nav className="navbar navbar-expand-md sticky-top site-nav">
+    <nav className="navbar navbar-expand-xl sticky-top site-nav">
       <div className="container">
         <Link className="brand-mark" to="/">SacredMiles</Link>
         <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavigation" aria-controls="siteNavigation" aria-expanded="false" aria-label="Toggle navigation">
@@ -29,12 +29,16 @@ export default function SiteNav({ publicDemo = false }) {
             <NavLink className="nav-link" to="/tours">Discover</NavLink>
             <NavLink className="nav-link" to="/planner">Plan a journey</NavLink>
             <NavLink className="nav-link" to="/map">Map</NavLink>
+            <NavLink className="nav-link" to="/budget">Budget</NavLink>
+            <NavLink className="nav-link" to="/bookings">Bookings</NavLink>
+            <NavLink className="nav-link" to="/expenses">Expenses</NavLink>
+            <NavLink className="nav-link" to="/offers">Offers</NavLink>
           </div>
           <div className="d-flex align-items-center gap-3 mt-3 mt-md-0">
             {session ? (
               <>
-                <Link className="btn btn-link text-decoration-none text-forest p-0" to="/trips">My journeys</Link>
-                {session.role === "admin" && <Link className="btn btn-link text-decoration-none text-forest p-0" to="/admin">Admin</Link>}
+                <Link className="btn btn-link text-decoration-none text-forest p-0" to="/bucketlist">Saved places & journeys</Link>
+                {session.role === "admin" && <><Link className="btn btn-link text-decoration-none text-forest p-0" to="/admin">Admin</Link><Link className="btn btn-link text-decoration-none text-forest p-0" to="/review">Review</Link></>}
                 <button type="button" className="btn btn-outline-forest" onClick={logout}>Log out</button>
               </>
             ) : publicDemo ? (

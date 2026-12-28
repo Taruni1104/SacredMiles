@@ -1903,6 +1903,90 @@ def normalize_offer(row):
     return row
 
 
+PRICE_REPORT_CATEGORIES = frozenset(("Darshan or entry ticket", "Seva or pooja", "Accommodation", "Food or prasadam", "Parking", "Local transport", "Guide charges", "Other"))
+
+
+def price_report_values(body):
+    destination = body.get("destinationId")
+    category = body.get("category")
+    if not isinstance(destination, str) or not any(item["id"] == destination for item in DESTINATIONS):
+        raise ValueError("Select a destination from the catalogue.")
+    if not isinstance(category, str) or category not in PRICE_REPORT_CATEGORIES:
+        raise ValueError("Invalid category.")
+    try:
+        amount = Decimal(str(body.get("amount", "")))
+        if not amount.is_finite() or amount <= 0 or amount > Decimal("9999999999.99") or amount != amount.quantize(Decimal("0.01")):
+            raise ValueError
+        visit_date = datetime.strptime(str(body["visitDate"]), "%Y-%m-%d").date()
+        if visit_date > datetime.now(timezone.utc).date():
+            raise ValueError
+    except (InvalidOperation, ValueError, KeyError):
+        raise ValueError("Enter a positive amount and a valid, non-future visit date.") from None
+    notes = body.get("notes", "")
+    if not isinstance(notes, str) or len(notes) > 500:
+        raise ValueError("Notes must be no longer than 500 characters.")
+    return destination, category, amount, visit_date, notes.strip()
+
+
+def serialize_price_report(row):
+    return {"id": row["id"], "destinationId": row["destination_id"], "category": row["category"],
+            "amount": str(row["amount"]), "currency": row["currency"], "visitDate": str(row["visit_date"]),
+            "notes": row["notes"], "status": row["status"]}
+
+
+@app.get("/api/price-reports")
+def list_own_price_reports():
+    auth_error = login_required_response()
+    if auth_error:
+        return auth_error
+    destination = request.args.get("destinationId", "")
+    if not any(item["id"] == destination for item in DESTINATIONS):
+        return jsonify(error="Select a destination from the catalogue."), 400
+    with db_cursor(dictionary=True) as (_, cursor):
+        cursor.execute("SELECT id,destination_id,category,amount,currency,visit_date,notes,status FROM destination_price_reports WHERE user_id=%s AND destination_id=%s ORDER BY created_at DESC LIMIT 100", (session["userid"], destination))
+        return jsonify([serialize_price_report(row) for row in cursor.fetchall()])
+
+
+@app.post("/api/price-reports")
+def submit_price_report():
+    auth_error = login_required_response()
+    if auth_error:
+        return auth_error
+    try:
+        values = price_report_values(json_body())
+    except ValueError as error:
+        return jsonify(error=str(error)), 400
+    report_id = str(uuid.uuid4())
+    with db_cursor() as (connection, cursor):
+        cursor.execute("INSERT INTO destination_price_reports(id,user_id,destination_id,category,amount,visit_date,notes) VALUES(%s,%s,%s,%s,%s,%s,%s)", (report_id, session["userid"], *values))
+        connection.commit()
+    return jsonify(id=report_id, status="pending"), 201
+
+
+@app.get("/api/admin/price-reports")
+def list_admin_price_reports():
+    auth_error = admin_required_response()
+    if auth_error:
+        return auth_error
+    with db_cursor(dictionary=True) as (_, cursor):
+        cursor.execute("SELECT id,destination_id,category,amount,currency,visit_date,notes,status FROM destination_price_reports ORDER BY (status='pending') DESC, created_at DESC LIMIT 200")
+        return jsonify([serialize_price_report(row) for row in cursor.fetchall()])
+
+
+@app.patch("/api/admin/price-reports/<report_id>")
+def review_price_report(report_id):
+    auth_error = admin_required_response()
+    if auth_error:
+        return auth_error
+    status = json_body().get("status")
+    if status not in ("reviewed", "rejected", "pending"):
+        return jsonify(error="Invalid report review status."), 400
+    with db_cursor() as (connection, cursor):
+        cursor.execute("UPDATE destination_price_reports SET status=%s WHERE id=%s", (status, report_id))
+        connection.commit()
+    return jsonify(status=status)
+
+
 @app.get("/api/offers")
 def list_offers():
     with db_cursor(dictionary=True) as (_, cursor):

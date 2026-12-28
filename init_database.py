@@ -13,7 +13,7 @@ from db import get_connection, get_mysql_setting, mysql
 EXPECTED_TABLES = frozenset({
     'destinations', 'itineraries', 'users', 'saved_trips', 'user_bucket_list',
     'trip_expenses', 'otp_verifications', 'otp_rate_limits', 'service_offers',
-    'curator_requests', 'travel_costs', 'transport_schedules',
+    'curator_requests', 'travel_costs', 'transport_schedules', 'destination_price_reports',
 })
 
 
@@ -74,7 +74,7 @@ def bootstrap_database():
             cursor.execute('SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA=%s', (db_name,))
             if not EXPECTED_TABLES.issubset({row[0] for row in cursor.fetchall()}):
                 raise RuntimeError('Application user cannot access the expected schema.')
-    print('SacredMiles database initialized; 12 tables and dedicated runtime account verified.', flush=True)
+    print('SacredMiles database initialized; 13 tables and dedicated runtime account verified.', flush=True)
 
 
 if __name__ == '__main__':

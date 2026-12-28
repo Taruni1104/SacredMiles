@@ -3,7 +3,6 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import SiteNav from "./components/SiteNav.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import ToursPage from "./pages/ToursPage.jsx";
-import DestinationDetailPage from "./pages/DestinationDetailPage.jsx";
 import PlannerPage from "./pages/PlannerPage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
 import RegisterPage from "./pages/RegisterPage.jsx";
@@ -12,6 +11,11 @@ import TripsPage from "./pages/TripsPage.jsx";
 import { setSession } from "./storage.jsx";
 import api, { apiError } from "./api.js";
 
+const DestinationDetailPage = lazy(() => import("./pages/DestinationDetailPage.jsx"));
+const ResearchReviewPage = lazy(() => import("./pages/ResearchReviewPage.jsx"));
+const BudgetPage = lazy(() => import("./pages/BudgetPage.jsx"));
+const BookingsPage = lazy(() => import("./pages/BookingsPage.jsx"));
+const ExpensesPage = lazy(() => import("./pages/ExpensesPage.jsx"));
 const MapPage = lazy(() => import("./pages/MapPage.jsx"));
 const OffersPage = lazy(() => import("./pages/OffersPage.jsx"));
 const AdminPage = lazy(() => import("./pages/AdminPage.jsx"));
@@ -83,8 +87,13 @@ export default function App() {
           <Route path="/verifyotp" element={publicDemo ? <DemoAccountNotice /> : <VerifyOtp />} />
           <Route path="/trips/:tripId" element={<SavedTripPage />} />
           <Route path="/trips" element={<TripsPage />} />
+          <Route path="/bucketlist" element={<TripsPage />} />
+          <Route path="/budget" element={<BudgetPage />} />
+          <Route path="/bookings" element={<BookingsPage />} />
+          <Route path="/expenses" element={<ExpensesPage />} />
           <Route path="/offers" element={<OffersPage />} />
           <Route path="/admin" element={<AdminPage />} />
+          <Route path="/review" element={<ResearchReviewPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>

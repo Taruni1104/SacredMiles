@@ -1,3 +1,4 @@
+import { getTransportProviderLinks } from "../legacy/lib/transport/provider-links";
 import { MapPin, Moon, Plane, Utensils } from "lucide-react";
 
 function ActivityIcon({ type }) {
@@ -33,6 +34,7 @@ export default function ItineraryTimeline({ days, legs = [] }) {
                 : `Straight-line estimate: ${legs[day.day - 1].straightLineDistanceKm} km; road distance and travel time are unavailable.`}
             </p>
           )}
+          {legs[day.day-1] && <div className="mb-3"><p className="small text-secondary mb-2">External search only; fares, dates and availability not verified.</p><div className="d-flex flex-wrap gap-2">{getTransportProviderLinks({origin:legs[day.day-1].origin.name,destination:day.location,date:"your selected travel date"}).map(item=><a className="btn btn-sm btn-outline-forest" key={item.id} href={item.href} target="_blank" rel="noreferrer">{item.label}</a>)}</div></div>}
           <div className="vstack gap-3">
             {day.activities.map((activity, index) => (
               <div className="activity-card" key={`${day.day}-${index}`}>

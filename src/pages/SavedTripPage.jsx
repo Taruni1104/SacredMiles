@@ -1,3 +1,4 @@
+import { rememberActivePlan } from "../legacy/journey.js";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import api, { apiError } from "../api.js";
@@ -77,6 +78,12 @@ function findMatchingOffers(offers, plan) {
     }
     return false;
   });
+}
+
+function exportExpenses(expenses) {
+  const cell=value=>{const text=String(value??"");return '"'+(/^[=+@-]/.test(text)?"'"+text:text).replaceAll('"','""')+'"';};
+  const rows=[["Category","Amount","Currency","Date","Note"],...expenses.map(e=>[e.category,e.amount,e.currency,e.spentOn,e.note])];
+  const url=URL.createObjectURL(new Blob([rows.map(row=>row.map(cell).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"})); const a=document.createElement("a");a.href=url;a.download="sacredmiles-expenses.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 
 export default function SavedTripPage() {
@@ -220,6 +227,8 @@ export default function SavedTripPage() {
         </div>
         <div className="d-flex flex-wrap gap-2">
           <Link className="btn btn-outline-forest" to={`/planner?tripId=${encodeURIComponent(trip.id)}`}>Edit itinerary</Link>
+          <Link className="btn btn-outline-forest" to="/budget" onClick={()=>rememberActivePlan(trip.plan)}>Trip budget</Link>
+          <Link className="btn btn-outline-forest" to="/bookings" onClick={()=>rememberActivePlan(trip.plan)}>Booking checklist</Link>
           <Link className="btn btn-outline-forest" to="/map" state={{ plan: trip.plan }}>View map</Link>
           <Link className="btn btn-outline-secondary" to="/trips">Back to journeys</Link>
         </div>
@@ -278,7 +287,8 @@ export default function SavedTripPage() {
 
       <section className="card border-0 shadow-sm">
         <div className="card-body">
-          <h2 className="h4">Actual expenses</h2>
+          <h2 className="h4" id="expenses">Actual expenses</h2>
+          <button className="btn btn-outline-forest btn-sm mb-3" type="button" disabled={!expenses.length} onClick={() => exportExpenses(expenses)}>Export CSV</button>
           <p className="text-secondary">Record money actually spent. Totals are grouped by currency; SacredMiles does not convert currencies or mix these with route/offer estimates.</p>
           {Object.keys(totalsByCurrency).length > 0 && (
             <div className="alert alert-light border" aria-label="Actual expense totals">
