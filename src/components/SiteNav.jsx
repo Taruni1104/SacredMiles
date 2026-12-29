@@ -27,7 +27,7 @@ export default function SiteNav({ publicDemo = false }) {
         <div className="collapse navbar-collapse" id="siteNavigation">
           <div className="navbar-nav mx-auto gap-md-3">
             <NavLink className="nav-link" to="/tours">Discover</NavLink>
-            <NavLink className="nav-link" to="/planner">Plan a journey</NavLink>
+            <NavLink className="nav-link" to="/planner">Trip Planner</NavLink>
             <NavLink className="nav-link" to="/map">Map</NavLink>
             <NavLink className="nav-link" to="/budget">Budget</NavLink>
             <NavLink className="nav-link" to="/bookings">Bookings</NavLink>

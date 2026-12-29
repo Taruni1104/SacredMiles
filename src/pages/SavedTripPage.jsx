@@ -226,7 +226,7 @@ export default function SavedTripPage() {
           <p className="text-secondary">{trip.days} days · {trip.state} · {trip.tripType}</p>
         </div>
         <div className="d-flex flex-wrap gap-2">
-          <Link className="btn btn-outline-forest" to={`/planner?tripId=${encodeURIComponent(trip.id)}`}>Edit itinerary</Link>
+          <Link className="btn btn-outline-forest" to={`/planner?tripId=${encodeURIComponent(trip.id)}`}>Edit trip plan</Link>
           <Link className="btn btn-outline-forest" to="/budget" onClick={()=>rememberActivePlan(trip.plan)}>Trip budget</Link>
           <Link className="btn btn-outline-forest" to="/bookings" onClick={()=>rememberActivePlan(trip.plan)}>Booking checklist</Link>
           <Link className="btn btn-outline-forest" to="/map" state={{ plan: trip.plan }}>View map</Link>

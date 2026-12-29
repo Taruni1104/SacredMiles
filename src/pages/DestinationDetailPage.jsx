@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { fetchBucketList, toggleBucketList, useSession } from "../storage.jsx";
 import PriceReport from "../components/PriceReport.jsx";
 import LegacyStory, { draftResearch } from "../components/LegacyStory.jsx";
+import DestinationResearch, { destinationResearch } from "../components/DestinationResearch.jsx";
 import DestinationMediaPlayer from "../components/DestinationMediaPlayer.jsx";
 
 function ContentSection({ title, children }) {
@@ -56,6 +57,7 @@ export default function DestinationDetailPage({ destinations, loading }) {
 
   const content = destination.content;
   const hasArchive = Boolean(draftResearch[destination.id]);
+  const hasResearch = Boolean(destinationResearch[destination.id]);
 
   async function toggleSavedPlace() {
     setSaveError("");
@@ -80,7 +82,7 @@ export default function DestinationDetailPage({ destinations, loading }) {
         <h1>{destination.name}</h1>
         <p className="text-secondary">{destination.state} · {destination.siteType.replace(/_/g, " ")}</p>
         <p className="small text-warning-emphasis" role="note">
-          This destination’s taxonomy and catalogue summary are provisional and have not completed source review.
+          {hasResearch ? "See the source review and current visitor guidance below." : "This destination’s taxonomy and catalogue summary are provisional and have not completed source review."}
         </p>
         <div className="d-flex flex-wrap gap-2">
           <Link className="btn btn-forest" to={`/planner?destination=${encodeURIComponent(destination.id)}`}>
@@ -100,34 +102,34 @@ export default function DestinationDetailPage({ destinations, loading }) {
 
       <div className="row g-4">
         <div className="col-12 col-lg-8">
+          {hasResearch ? <DestinationResearch destination={destination} archive={draftResearch[destination.id]} /> : <LegacyStory destination={destination} />}
           <DestinationMediaPlayer destinationId={destination.id} />
-          <LegacyStory destination={destination} />
           <PriceReport key={`${destination.id}:${session?.id || "guest"}`} destination={destination} />
-          <ContentSection title="Catalogue summary">
+          {!hasResearch && <ContentSection title="Catalogue summary">
             <p className="mb-0">{destination.description}</p>
             <p className="small text-secondary mt-2 mb-0">Not independently verified; see source-review status below.</p>
-          </ContentSection>
-          {(!hasArchive || content.historicalBackground) && (<ContentSection title="Historical background">
+          </ContentSection>}
+          {(!hasResearch && (!hasArchive || content.historicalBackground)) && (<ContentSection title="Historical background">
             <p className="text-secondary mb-0">
               {content.historicalBackground || "No source-reviewed historical background is available yet."}
             </p>
           </ContentSection>)}
-          {(!hasArchive || content.religiousSignificance) && (<ContentSection title="Religious or cultural significance">
+          {(!hasResearch && (!hasArchive || content.religiousSignificance)) && (<ContentSection title="Religious or cultural significance">
             <p className="text-secondary mb-0">
               {content.religiousSignificance || "No source-reviewed significance statement is available yet."}
             </p>
           </ContentSection>)}
-          {(!hasArchive || content.legendsAndTraditions) && (<ContentSection title="Legends and traditions">
+          {(!hasResearch && (!hasArchive || content.legendsAndTraditions)) && (<ContentSection title="Legends and traditions">
             <p className="text-secondary mb-0">
               {content.legendsAndTraditions || "Traditions and legends have not yet been researched for this entry."}
             </p>
           </ContentSection>)}
-          {(!hasArchive || content.nearbyAttractions.length > 0) && (<ContentSection title="Nearby attractions">
+          {(!hasResearch && (!hasArchive || content.nearbyAttractions.length > 0)) && (<ContentSection title="Nearby attractions">
             {content.nearbyAttractions.length
               ? <ul className="mb-0">{content.nearbyAttractions.map((item) => <li key={item.id}>{item.name}</li>)}</ul>
               : <p className="text-secondary mb-0">No nearby attractions have been source-reviewed for this entry.</p>}
           </ContentSection>)}
-          {(!hasArchive || content.sources.length > 0) && (<ContentSection title="Sources and review status">
+          {(!hasResearch && (!hasArchive || content.sources.length > 0)) && (<ContentSection title="Sources and review status">
             {content.sources.length ? (
               <ul className="mb-0">
                 {content.sources.map((source) => (
@@ -150,12 +152,12 @@ export default function DestinationDetailPage({ destinations, loading }) {
           </ContentSection>)}
         </div>
         <aside className="col-12 col-lg-4">
-          {(!hasArchive || content.visitorInformation.summary) && (<ContentSection title="Visitor information">
+          {(!hasResearch && (!hasArchive || content.visitorInformation.summary)) && (<ContentSection title="Visitor information">
             <p className="text-secondary mb-0">
               {content.visitorInformation.summary || "Opening hours, access rules, and visitor guidance are not verified."}
             </p>
           </ContentSection>)}
-          {(!hasArchive || content.travelInformation.summary) && (<ContentSection title="Travel information">
+          {(!hasResearch && (!hasArchive || content.travelInformation.summary)) && (<ContentSection title="Travel information">
             <p className="text-secondary mb-0">
               {content.travelInformation.summary || "Transport and access details are not verified."}
             </p>

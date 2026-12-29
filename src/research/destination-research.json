@@ -1,0 +1,2621 @@
+{
+  "mysore": {
+    "id": "mysore",
+    "summary": "Mysuru Palace (Amba Vilas) is a royal heritage complex with ceremonial halls and temples, not a standalone pilgrimage shrine.",
+    "history": "After a fire destroyed the earlier wooden palace in 1897, the Wadiyar royal family commissioned Henry Irwin to design its Indo-Saracenic successor, completed in 1912. Later additions expanded the complex.",
+    "significance": "The palace remains central to Mysuru's Dasara celebrations and its architectural heritage. The Durbar halls, ceremonial marriage hall and shrines illustrate courtly and religious life.",
+    "legends": [
+      {
+        "type": "Festival tradition",
+        "text": "During Dasara the ceremonial procession includes the image of Goddess Chamundeshwari carried in a golden howdah; this is a living regional tradition."
+      }
+    ],
+    "nearby": [
+      "Chamundi Hills",
+      "Devaraja Market",
+      "Mysuru Zoo"
+    ],
+    "hours": {
+      "status": "verified_government_schedule",
+      "regular": "10:00–17:30 IST daily; last admission 17:00 per Karnataka Tourism.",
+      "seasonal": "Dasara events can use separate schedules.",
+      "ritualNotes": "Illumination, rather than museum admission, is listed 19:00–20:00 on Sundays and government holidays; separately scheduled light-and-sound programmes may operate on other days.",
+      "sourceUrls": [
+        "https://mysore.nic.in/en/tourist-place/mysuru-palace/",
+        "https://karnatakatourism.org/en/attractions/mysuru-palace/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://mysore.nic.in/en/tourist-place/mysuru-palace/",
+      "type": "government_district",
+      "label": "Mysuru District tourism: Mysuru Palace"
+    },
+    "sources": [
+      {
+        "url": "https://mysore.nic.in/en/tourist-place/mysuru-palace/",
+        "publisher": "Mysuru District administration",
+        "supports": "Palace history, architectural heritage, visiting hours"
+      },
+      {
+        "url": "https://karnatakatourism.org/en/attractions/mysuru-palace/",
+        "publisher": "Karnataka Tourism",
+        "supports": "Admission cutoff, illumination, Dasara and nearby attractions"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Published government schedule; check event notices. Palace Board website listed by the district was not independently reachable."
+    }
+  },
+  "kalighat": {
+    "id": "kalighat",
+    "summary": "Kalighat Kali Temple in southern Kolkata is a major Bengali shrine dedicated to Kali near the historic Adi Ganga waterway.",
+    "history": "The current temple is generally dated to the early nineteenth century; the Ministry of Tourism associates its construction with the Sabarna Roy Chowdhury family. Older worship traditions predate the present structure. The compound includes a Natmandir, sacred tank and subsidiary shrines.",
+    "significance": "Worship of Kali at Kalighat is especially important in Bengali Shakta practice. Kali Puja, Durga Puja and other festival days draw devotees.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Kalighat is revered as a Shakti Peetha associated with the fall of Sati’s right toe. This is sacred tradition, not an independently established historical event."
+      }
+    ],
+    "nearby": [
+      "Nakuleshwar Mahadev Temple",
+      "Victoria Memorial",
+      "Indian Museum",
+      "Alipore Zoo"
+    ],
+    "hours": {
+      "status": "verified_government_schedule",
+      "regular": "05:00–14:00 and 17:00–22:30 IST, as published by Incredible India.",
+      "seasonal": "Festival-specific timing changes not verified.",
+      "ritualNotes": "These are published visiting windows; verify actual darshan arrangements during major festivals and crowded days.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/kalighat-temple"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/kalighat-temple",
+      "type": "government_tourism",
+      "label": "Incredible India: Kalighat Temple"
+    },
+    "sources": [
+      {
+        "url": "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/kalighat-temple",
+        "publisher": "Ministry of Tourism, Government of India",
+        "supports": "Temple history, legend, architectural context and opening windows"
+      },
+      {
+        "url": "https://www.wbtourism.gov.in/topDestination/details1?id=63d800a0e4bbd858c20633ab&template_id=1",
+        "publisher": "West Bengal Tourism",
+        "supports": "Adi Ganga, temple architecture, religious importance and festivals"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "No current temple-trust website independently verified. Government tourism is the authoritative public link."
+    }
+  },
+  "dakshineswar": {
+    "id": "dakshineswar",
+    "summary": "Dakshineswar Kali Temple stands beside the Hooghly River near Kolkata, combining a prominent nine-spired shrine with smaller temples and river ghats.",
+    "history": "Rani Rashmoni founded the temple, consecrated in 1855. The complex includes twelve Shiva shrines and a Radha-Kanta shrine in addition to the principal Kali temple. Ramakrishna's association made it an important centre of nineteenth-century religious life.",
+    "significance": "The deity Bhavatarini is worshipped as an aspect of Kali. Ramakrishna's spiritual practice here continues to inspire devotees and visitors.",
+    "legends": [
+      {
+        "type": "Devotional tradition",
+        "text": "A commonly told founding story describes Rani Rashmoni receiving guidance from the goddess in a dream before a planned pilgrimage and creating the shrine instead."
+      }
+    ],
+    "nearby": [
+      "Panchavati",
+      "Bakul Tala Ghat",
+      "Kuthi Bari",
+      "Belur Math"
+    ],
+    "hours": {
+      "status": "partial_government_hours",
+      "regular": "06:30–19:30 IST published by Incredible India as opening and closing; not verified as uninterrupted darshan.",
+      "seasonal": "Seasonal changes not verified from a current temple operator.",
+      "ritualNotes": "Midday ritual pauses and exact reopening times require confirmation; conflicting secondary schedules are not treated as verified.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/dakshineswar-kali-temple"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/dakshineswar-kali-temple",
+      "type": "government_tourism",
+      "label": "Incredible India: Dakshineswar Kali Temple"
+    },
+    "sources": [
+      {
+        "url": "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/dakshineswar-kali-temple",
+        "publisher": "Ministry of Tourism, Government of India",
+        "supports": "Opening and closing envelope, founding history and shrine layout"
+      },
+      {
+        "url": "https://www.wbtourism.gov.in/topDestination/details1?id=63d8d36b6327ed072c056a26&template_id=1",
+        "publisher": "West Bengal Tourism",
+        "supports": "Rani Rashmoni, Ramakrishna, temple architecture and traditions"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Former temple domain presently serves unrelated content and must not be used. Government links substituted. Exact ritual intervals remain unverified."
+    }
+  },
+  "goldentemple": {
+    "id": "goldentemple",
+    "summary": "Sri Harmandir Sahib, also called Darbar Sahib or the Golden Temple, is the principal Sikh shrine in Amritsar, surrounded by the sacred Amrit Sarovar.",
+    "history": "Guru Ram Das established the sacred tank; Guru Arjan supervised the shrine's construction. The Adi Granth was installed in 1604. Later patronage including that of Maharaja Ranjit Singh contributed to the gilded building familiar today.",
+    "significance": "The gurdwara is a living centre of Sikh worship with scripture, kirtan, seva and langar. Its four entrances express openness to all.",
+    "legends": [
+      {
+        "type": "Living Sikh practice",
+        "text": "Daily prakash and sukhasan ceremonies honour the Guru Granth Sahib; the scripture is ceremonially conveyed between Harmandir Sahib and its resting place. Langar is a communal meal grounded in service and equality."
+      }
+    ],
+    "nearby": [
+      "Akal Takht",
+      "Central Sikh Museum",
+      "Jallianwala Bagh",
+      "Partition Museum"
+    ],
+    "hours": {
+      "status": "variable_ritual_schedule",
+      "regular": "Incredible India lists 04:00–22:00 IST as visitor guidance. Actual shrine access follows the SGPC's daily religious schedule rather than a fixed year-round timetable.",
+      "seasonal": "SGPC publishes seasonally adjusted Maryada; precise December schedule not independently verified.",
+      "ritualNotes": "The scripture ceremonies and queue may affect sanctum access. Community langar operates around the clock, distinct from sanctum hours.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple",
+        "https://sgpc.net/daily-routine/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://sgpc.net/",
+      "type": "official_religious_body",
+      "label": "Shiromani Gurdwara Parbandhak Committee (SGPC)"
+    },
+    "sources": [
+      {
+        "url": "https://amritsar.nic.in/tourist-place/sri-harmandir-sahib/",
+        "publisher": "Amritsar District administration",
+        "supports": "Founding, Adi Granth installation, historical patronage"
+      },
+      {
+        "url": "https://sgpc.net/sri-harmandir-sahib-2/",
+        "publisher": "SGPC",
+        "supports": "Shrine history and four entrances"
+      },
+      {
+        "url": "https://sgpc.net/daily-routine/",
+        "publisher": "SGPC",
+        "supports": "Official religious routine and seasonal variation; current schedule not extracted"
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple",
+        "publisher": "Ministry of Tourism, Government of India",
+        "supports": "Published visitor-hours guidance and pilgrimage setting"
+      },
+      {
+        "url": "https://new.sgpc.net/around-harmandir-sahib/",
+        "publisher": "SGPC",
+        "supports": "Surrounding sacred sites and langar"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Government visitor-hours guidance verified; actual winter shrine timings need SGPC confirmation. Avoid interpreting the complex as a continuously accessible sanctum."
+    }
+  },
+  "vaishnodevi": {
+    "id": "vaishnodevi",
+    "summary": "Shri Mata Vaishno Devi is a cave pilgrimage in Jammu and Kashmir's Trikuta hills above Katra. Visitors follow a mountain route to the Bhawan.",
+    "history": "The precise date of the cave's first worship is not established. The Shrine Board, established in 1986, manages the pilgrimage and associated facilities. Traditional accounts of the cave's discovery are devotional rather than reliably dated historical evidence.",
+    "significance": "Three natural sacred Pindies are worshipped as manifestations of Maha Kali, Maha Lakshmi and Maha Saraswati.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "The Shrine Board recounts Pandit Shridhar’s encounter with the goddess and subsequent discovery of the holy cave; this belongs to the pilgrimage’s devotional tradition."
+      }
+    ],
+    "nearby": [
+      "Banganga",
+      "Charan Paduka",
+      "Adhkuwari",
+      "Sanjichhat",
+      "Bhairon Temple"
+    ],
+    "hours": {
+      "status": "verified_variable_ritual_schedule",
+      "regular": "Pilgrimage darshan queue operates day and night, subject to ritual suspension, weather, capacity and registration arrangements.",
+      "seasonal": "Mountain travel conditions and original-cave access can change with weather and season; no blanket winter closure verified.",
+      "ritualNotes": "The Shrine Board states darshan pauses for aarti around sunrise and sunset, approximately two hours each. Broadcast times are not exact public access times. Confirm live arrival-day arrangements and required registration.",
+      "sourceUrls": [
+        "https://www.maavaishnodevi.org/blog/darshan",
+        "https://www.maavaishnodevi.org/blog/aarti",
+        "https://www.maavaishnodevi.org/blog/yatra-registration"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.maavaishnodevi.org/home",
+      "type": "official_shrine_board",
+      "label": "Shri Mata Vaishno Devi Shrine Board"
+    },
+    "sources": [
+      {
+        "url": "https://www.maavaishnodevi.org/blog/darshan",
+        "publisher": "Shrine Board",
+        "supports": "Continuous pilgrimage queue and cave worship"
+      },
+      {
+        "url": "https://www.maavaishnodevi.org/blog/aarti",
+        "publisher": "Shrine Board",
+        "supports": "Twice-daily aarti and darshan suspension"
+      },
+      {
+        "url": "https://www.maavaishnodevi.org/blog/discovery",
+        "publisher": "Shrine Board",
+        "supports": "Traditional cave discovery"
+      },
+      {
+        "url": "https://www.maavaishnodevi.org/blog/bhawan",
+        "publisher": "Shrine Board",
+        "supports": "Bhawan and Pindies"
+      },
+      {
+        "url": "https://www.maavaishnodevi.org/blog/yatra-registration",
+        "publisher": "Shrine Board",
+        "supports": "Pilgrimage registration"
+      },
+      {
+        "url": "https://maavaishnodevi.org/blog/distancealtitudetemperature",
+        "publisher": "Shrine Board",
+        "supports": "Route waypoints and mountain conditions"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Operator schedule verified at general level; exact day-of-travel access is dynamic."
+    }
+  },
+  "kamakhya": {
+    "id": "kamakhya",
+    "summary": "Maa Kamakhya Temple on Nilachal Hill overlooks Guwahati and is one of Assam's most important Shakta centres.",
+    "history": "The early shrine's origins are uncertain. The current temple reflects sixteenth-century rebuilding under Koch king Naranarayana and his brother Chilarai, with subsequent architectural development.",
+    "significance": "Shakta and Tantric worship centres on a sacred natural yoni-shaped rock in the sanctum rather than a conventional figurative idol. The Ambubachi observance celebrates the divine feminine and Mother Earth's fertility.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Kamakhya is regarded as a Shakti Peetha associated with Sati’s yoni. Another devotional tradition describes Kamadeva recovering his form through the goddess’s grace."
+      }
+    ],
+    "nearby": [
+      "Mahakali Temple",
+      "Tara Temple",
+      "Bagalamukhi Temple",
+      "Bhairavi Temple",
+      "Brahmaputra riverfront"
+    ],
+    "hours": {
+      "status": "verified_operator_schedule",
+      "regular": "08:00–13:00 and 14:30–17:15 IST, per current official temple website.",
+      "seasonal": "Ambubachi observance generally takes place around June and includes temporary temple closure; confirm published dates. Saradiya Durga Puja uses different entry windows.",
+      "ritualNotes": "Ceremonial bathing and puja occur before routine visitor entry. Evening aarti is not proof of regular visitor access. Festival schedule is separate.",
+      "sourceUrls": [
+        "https://www.maakamakhya.org/",
+        "https://www.maakamakhya.org/festival"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.maakamakhya.org/",
+      "type": "official_temple",
+      "label": "Maa Kamakhya Devalaya"
+    },
+    "sources": [
+      {
+        "url": "https://www.maakamakhya.org/",
+        "publisher": "Maa Kamakhya Devalaya",
+        "supports": "Daily visiting windows and special puja schedule"
+      },
+      {
+        "url": "https://www.maakamakhya.org/history",
+        "publisher": "Maa Kamakhya Devalaya",
+        "supports": "Temple history and Koch rebuilding"
+      },
+      {
+        "url": "https://www.maakamakhya.org/temple",
+        "publisher": "Maa Kamakhya Devalaya",
+        "supports": "Shrine and sacred traditions"
+      },
+      {
+        "url": "https://www.maakamakhya.org/festival",
+        "publisher": "Maa Kamakhya Devalaya",
+        "supports": "Ambubachi and festival observances"
+      },
+      {
+        "url": "https://assamtourism.gov.in/Kamakhya-Temple1.php",
+        "publisher": "Assam Tourism",
+        "supports": "Nilachal Hill and surrounding shrine cluster"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Official published schedule checked; future festival closure dates not independently confirmed."
+    }
+  },
+  "basilica": {
+    "id": "basilica",
+    "summary": "The Basilica of Bom Jesus is a working Roman Catholic church in Old Goa and part of the UNESCO-listed Churches and Convents of Goa.",
+    "history": "Built in the Portuguese colonial period and consecrated in 1605, the Jesuit church is an important example of Baroque heritage. It holds the relics of St Francis Xavier and is part of the historic religious ensemble inscribed by UNESCO in 1986.",
+    "significance": "Catholics visit for prayer, Mass and veneration of St Francis Xavier. The basilica is also a significant monument of Goa’s religious and architectural history.",
+    "legends": [
+      {
+        "type": "Catholic devotional tradition",
+        "text": "The saint's relics are venerated and periodically presented during solemn expositions. The 2024–25 exposition is documented by the basilica; future exposition dates must be confirmed rather than inferred."
+      }
+    ],
+    "nearby": [
+      "Se Cathedral",
+      "Archaeological Museum of Goa",
+      "Church of St Francis of Assisi",
+      "Church of St Cajetan"
+    ],
+    "hours": {
+      "status": "verified_operator_schedule_with_exception",
+      "regular": "Mon–Sat 09:00–17:00; Sunday 11:00–17:00 IST, published by the basilica operator.",
+      "seasonal": "Official notice indicates New Year's Day, 1 January 2027, closure from 11:00. Check the rector's current notices before visiting.",
+      "ritualNotes": "Mass is scheduled separately; the published visitor windows do not guarantee uninterrupted access during worship or special events.",
+      "sourceUrls": [
+        "https://stfrancisxavierofficial.com/",
+        "https://www.youtube.com/channel/UCKx-ZfIZugdp1wKzrLgHizA"
+      ]
+    },
+    "officialLink": {
+      "url": "https://stfrancisxavierofficial.com/",
+      "type": "official_basilica",
+      "label": "Basilica of Bom Jesus / St Francis Xavier"
+    },
+    "sources": [
+      {
+        "url": "https://stfrancisxavierofficial.com/",
+        "publisher": "Basilica of Bom Jesus",
+        "supports": "Published visitor hours and services"
+      },
+      {
+        "url": "https://stfrancisxavierofficial.com/bom-jesus-goa/contact-us.html",
+        "publisher": "Basilica rector",
+        "supports": "Official contact and institutional identity"
+      },
+      {
+        "url": "https://www.youtube.com/channel/UCKx-ZfIZugdp1wKzrLgHizA",
+        "publisher": "Basilica official channel",
+        "supports": "New Year special closure notice"
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/234/",
+        "publisher": "UNESCO",
+        "supports": "Heritage inscription and ensemble"
+      },
+      {
+        "url": "https://goa-tourism.com/church/basilica-of-bom-jesus/",
+        "publisher": "Goa Tourism Development Corporation",
+        "supports": "Consecration, church architecture and sacred relics"
+      },
+      {
+        "url": "https://stfrancisxavierofficial.com/bom-jesus-goa/Exposition%20of%20the%20Sacred%20Relics%20of%20SFX.pdf#page=1",
+        "publisher": "Basilica of Bom Jesus",
+        "supports": "Official 2024–25 relic exposition documentation"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Operator's search-indexed timetable and special notice take priority over differing older tourism schedules; recommend checking rector directly."
+    }
+  },
+  "shantadurga": {
+    "id": "shantadurga",
+    "summary": "Shree Shantadurga Temple at Kavlem (Kavalem), near Ponda, is an important Goan Hindu shrine. It is distinct from the Shantadurga temple at Shiroda.",
+    "history": "The deity's worship was relocated from the earlier coastal site during the Portuguese period. The current Kavlem temple was developed in the eighteenth century under Maratha patronage, traditionally associated with Chhatrapati Shahu.",
+    "significance": "The goddess is revered as a peaceful form of Durga and a family deity for many devotees, with local festival traditions and distinctive Goan temple architecture.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Shantadurga is understood as the goddess who mediates between Shiva and Vishnu, a devotional story of harmony rather than a documented historical event."
+      }
+    ],
+    "nearby": [
+      "Mangueshi Temple",
+      "Mahalasa Narayani Temple",
+      "Ponda spice plantations"
+    ],
+    "hours": {
+      "status": "partial_government_schedule",
+      "regular": "06:00–20:30 IST, published by Incredible India.",
+      "seasonal": "Exact Zatra and other festival timings not yet independently verified.",
+      "ritualNotes": "Published opening/closing guidance is not proof of uninterrupted darshan or ritual access; confirm with temple administration.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/goa/goa/shri-shanta-durga-temple"
+      ]
+    },
+    "officialLink": {
+      "url": "https://shreeshantadurga.com/",
+      "type": "official_temple",
+      "label": "Shree Shantadurga Saunsthan, Kavale"
+    },
+    "sources": [
+      {
+        "url": "https://shreeshantadurga.com/",
+        "publisher": "Shree Shantadurga Saunsthan",
+        "supports": "Temple identity and devotional patronage; direct hours not independently extracted"
+      },
+      {
+        "url": "https://shreeshantadurga.com/contact/",
+        "publisher": "Shree Shantadurga Saunsthan",
+        "supports": "Temple location and administration contact"
+      },
+      {
+        "url": "https://www.goa.gov.in/places/shanta-durga-temple/",
+        "publisher": "Government of Goa",
+        "supports": "History and location"
+      },
+      {
+        "url": "https://goa-tourism.com/temple/shanta-durga-temple/",
+        "publisher": "Goa Tourism Development Corporation",
+        "supports": "Construction history, architecture and religious context"
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/goa/goa/shri-shanta-durga-temple",
+        "publisher": "Ministry of Tourism, Government of India",
+        "supports": "Published visiting hours"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "reviewed",
+      "notes": "Government tourism hours checked; operator domain search-indexed but direct page access unavailable. Exact seva interruptions remain unverified."
+    }
+  },
+  "rameswaram": {
+    "id": "rameswaram",
+    "summary": "A major island pilgrimage in Tamil Nadu, centred on the Ramanathaswamy Shiva temple and its monumental corridors.",
+    "history": "The district's heritage account traces royal patronage from the twelfth century onward. Sethupathi rulers and successors contributed to the extensive pillared corridors and towers.",
+    "significance": "A Jyotirlinga pilgrimage associated with both Shaiva and Vaishnava devotion; bathing at the sacred wells forms part of established pilgrimage practice.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Rama is believed to have worshipped Shiva here; in the traditional story Hanuman was sent to obtain a lingam."
+      }
+    ],
+    "nearby": [
+      "Dhanushkodi",
+      "Pamban Bridge",
+      "Dr APJ Abdul Kalam Memorial",
+      "Kothandaramasamy Temple"
+    ],
+    "hours": {
+      "status": "Official temple schedule published",
+      "regular": "04:00–13:00 and 15:00–20:00 IST (temple gates).",
+      "seasonal": "Festival-specific changes not independently verified.",
+      "ritualNotes": "General darshan starts at 05:00; main shrine from 06:10 and afternoon darshan from 15:15. Sacred bathing wells 05:30–12:30 and 15:00–19:00.",
+      "sourceUrls": [
+        "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=35671"
+      ]
+    },
+    "officialLink": {
+      "url": "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=35671",
+      "type": "official_temple",
+      "label": "Tamil Nadu HR&CE Ramanathaswamy Temple"
+    },
+    "sources": [
+      {
+        "url": "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=35671",
+        "publisher": "Tamil Nadu HR&CE",
+        "supports": "Temple hours and ritual schedule"
+      },
+      {
+        "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+        "publisher": "Ramanathapuram District",
+        "supports": "Historical patrons, corridors, sacred bathing and Rama tradition"
+      },
+      {
+        "url": "https://ramanathapuram.nic.in/places-of-interest/",
+        "publisher": "Ramanathapuram District",
+        "supports": "Nearby attractions and regional traditions"
+      },
+      {
+        "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+        "publisher": "Ramanathapuram District",
+        "supports": "Dhanushkodi heritage"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "Verify special-day changes before departure."
+    }
+  },
+  "madurai": {
+    "id": "madurai",
+    "summary": "Madurai's historic twin-shrine complex honours Meenakshi and Shiva as Sundareswarar, with elaborate sculptured towers and ceremonial halls.",
+    "history": "Successive dynasties supported the shrine; substantial expansion under the Nayaks in the seventeenth century shaped the complex and surrounding city.",
+    "significance": "Meenakshi's worship, the celestial marriage festival and daily ritual connect the temple closely to Madurai's civic and religious life.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "The city origin tradition tells of Kulasekara Pandya clearing a forest to establish a shrine around a sacred lingam."
+      },
+      {
+        "type": "Traditional belief",
+        "text": "Chithirai festival retells the divine marriage of Meenakshi and Sundareswarar and the journey of Lord Alagar."
+      }
+    ],
+    "nearby": [
+      "Thirumalai Nayak Palace",
+      "Gandhi Memorial Museum",
+      "Azhagar Kovil",
+      "Thirupparankundram",
+      "Mariamman Teppakulam"
+    ],
+    "hours": {
+      "status": "Official temple schedule published",
+      "regular": "05:00–12:30 and 16:00–22:00 IST.",
+      "seasonal": "Festival schedule may differ.",
+      "ritualNotes": "Closed between the two sessions; pujas may affect access.",
+      "sourceUrls": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962",
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?tid=031962",
+      "type": "official_temple",
+      "label": "Tamil Nadu HR&CE Meenakshi Temple"
+    },
+    "sources": [
+      {
+        "url": "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962",
+        "publisher": "Tamil Nadu HR&CE",
+        "supports": "Current published opening hours and ritual schedule"
+      },
+      {
+        "url": "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/",
+        "publisher": "Madurai District",
+        "supports": "Architecture, historical shrine, alternative published hours"
+      },
+      {
+        "url": "https://madurai.nic.in/history/",
+        "publisher": "Madurai District",
+        "supports": "Nayak patronage and city-origin legend"
+      },
+      {
+        "url": "https://madurai.nic.in/festivals-and-events/",
+        "publisher": "Madurai District",
+        "supports": "Chithirai festival tradition"
+      },
+      {
+        "url": "https://madurai.nic.in/tourist-places/",
+        "publisher": "Madurai District",
+        "supports": "Nearby attractions"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "District page lists an earlier evening close of 21:30; direct HR&CE schedule preferred."
+    }
+  },
+  "kanyakumari": {
+    "id": "kanyakumari",
+    "summary": "Vivekananda Rock Memorial stands offshore at India's southern tip, commemorating Swami Vivekananda's meditation and overlooking the meeting of surrounding seas.",
+    "history": "The memorial opened in 1970; the operator records Vivekananda's December 1892 visit, which inspired its creation.",
+    "significance": "Its meditation hall and Shripada Mandapam unite modern commemoration, contemplation and local sacred geography.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "The rock's footprint is traditionally associated with goddess Kumari, who is said to have performed penance there."
+      }
+    ],
+    "nearby": [
+      "Thiruvalluvar Statue",
+      "Glass Bridge",
+      "Kumari Amman Temple",
+      "Gandhi Mandapam"
+    ],
+    "hours": {
+      "status": "Official operator schedule published",
+      "regular": "08:00–16:00 IST.",
+      "seasonal": "Weather, maintenance or special events may interrupt access.",
+      "ritualNotes": "Separate ferry admission; check live boat availability and weather. The memorial is not a temple.",
+      "sourceUrls": [
+        "https://darshanam.vrmvk.org/bookings/VivekanandaRockMemorial/uqtQ2AWZ/create",
+        "https://kanniyakumari.nic.in/tspot_vrm/",
+        "https://psckfs.tn.gov.in/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://vrmvk.org/vivekananda-rock-memorial",
+      "type": "official_operator",
+      "label": "Vivekananda Rock Memorial official operator"
+    },
+    "sources": [
+      {
+        "url": "https://darshanam.vrmvk.org/bookings/VivekanandaRockMemorial/uqtQ2AWZ/create",
+        "publisher": "Memorial operator",
+        "supports": "Published visiting hours and schedule exceptions"
+      },
+      {
+        "url": "https://kanniyakumari.nic.in/tspot_vrm/",
+        "publisher": "Kanniyakumari District",
+        "supports": "Site location, ferry access, hours"
+      },
+      {
+        "url": "https://kanniyakumari.nic.in/tourist-place/vivekananda-mandapam/",
+        "publisher": "Kanniyakumari District",
+        "supports": "Meditation, buildings, goddess tradition"
+      },
+      {
+        "url": "https://psckfs.tn.gov.in/",
+        "publisher": "Tamil Nadu government ferry operator",
+        "supports": "Live ferry schedule and booking"
+      },
+      {
+        "url": "https://kanniyakumari.nic.in/ts/",
+        "publisher": "Kanniyakumari District",
+        "supports": "Nearby visitor sites"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "Check ferry status separately."
+    }
+  },
+  "tirupati": {
+    "id": "tirupati",
+    "summary": "The Sri Venkateswara Temple at Tirumala, above Tirupati, is a major Vishnu pilgrimage destination in Andhra Pradesh.",
+    "history": "Inscriptions establish significant medieval patronage, including a recorded endowment by Pallava Queen Samavai in 966 CE. Later rulers including the Vijayanagara dynasty supported the temple.",
+    "significance": "Venkateswara is worshipped as a form of Vishnu; free darshan, offerings and the annual Brahmotsavam processions are central to pilgrimage.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Temple tradition describes Vishnu dwelling at the sacred hills as Srinivasa, his marriage to Padmavati and his loan from Kubera."
+      },
+      {
+        "type": "Traditional belief",
+        "text": "The hills are associated in religious tradition with Adisesha, the divine serpent."
+      }
+    ],
+    "nearby": [
+      "Swami Pushkarini",
+      "Sri Bhu Varaha Temple",
+      "Sila Thoranam",
+      "Papavinasanam",
+      "Akasa Ganga",
+      "Temple Museum"
+    ],
+    "hours": {
+      "status": "Variable official schedule",
+      "regular": "No single fixed opening/closing time verified; TTD describes approximately 18 hours of free darshan on ordinary days and 20 on peak days.",
+      "seasonal": "Day-of-week, festivals and special sevas change access.",
+      "ritualNotes": "Check live TTD booking and daily service announcements; waiting times differ from darshan hours.",
+      "sourceUrls": [
+        "https://tirumala.org/Sarvadarshanam.aspx",
+        "https://tirumala.org/DailySevas.aspx",
+        "https://ttdevasthanams.ap.gov.in"
+      ]
+    },
+    "officialLink": {
+      "url": "https://tirumala.org/",
+      "type": "official_temple",
+      "label": "Tirumala Tirupati Devasthanams"
+    },
+    "sources": [
+      {
+        "url": "https://tirumala.org/Sarvadarshanam.aspx",
+        "publisher": "TTD",
+        "supports": "Variable public darshan hours"
+      },
+      {
+        "url": "https://tirumala.org/DailySevas.aspx",
+        "publisher": "TTD",
+        "supports": "Daily ritual schedule"
+      },
+      {
+        "url": "https://ttdevasthanams.ap.gov.in",
+        "publisher": "TTD",
+        "supports": "Live booking schedule"
+      },
+      {
+        "url": "https://tirumala.org/TTDTempleHistory.aspx",
+        "publisher": "TTD",
+        "supports": "Temple historical account"
+      },
+      {
+        "url": "https://news.tirumala.org/srivari-brahmotsavams-a-millennium-festive-grandeur-_-%E0%B0%B6%E0%B0%BE%E0%B0%B8%E0%B0%A8%E0%B0%BE%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B1%8B-%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B5%E0%B0%BE/",
+        "publisher": "TTD News",
+        "supports": "Medieval inscriptions and patronage"
+      },
+      {
+        "url": "https://tirumala.org/TempleLegend.aspx",
+        "publisher": "TTD",
+        "supports": "Temple legends"
+      },
+      {
+        "url": "https://www.tirumala.org/Places%20to%20see%20around%20Tirumala.aspx",
+        "publisher": "TTD",
+        "supports": "Nearby sacred sites"
+      },
+      {
+        "url": "https://news.tirumala.org/brahmotsavams-a-nine-day-celestial-visual-spectacle/",
+        "publisher": "TTD News",
+        "supports": "Brahmotsavam procession"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "Do not use a generic fixed daily opening/closing time."
+    }
+  },
+  "srisailam": {
+    "id": "srisailam",
+    "summary": "Mallikarjuna and Bhramaramba temples share a sacred precinct among the Nallamala Hills of Andhra Pradesh.",
+    "history": "The Devasthanam describes early inscriptional evidence and patronage by Hoysala, Reddi and Vijayanagara rulers; Harihara II contributed a major hall.",
+    "significance": "The complex is revered as both a Jyotirlinga and a Shakti Peetha in Hindu tradition.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Parvata's penance and Shiva's granting of a sacred mountain are part of the temple's traditional origin story."
+      },
+      {
+        "type": "Traditional belief",
+        "text": "Temple mythology describes Bhramaramba assuming a bee form."
+      }
+    ],
+    "nearby": [
+      "Sikhareswaram",
+      "Hatakeswaram",
+      "Pala Dhara–Pancha Dara",
+      "Sakshi Ganapathi",
+      "Pathala Ganga"
+    ],
+    "hours": {
+      "status": "Partial: government broad site hours only",
+      "regular": "05:30–22:00 IST broad visitor-site timing published by Indian Railways; precise temple darshan windows not confirmed.",
+      "seasonal": "Special rituals may alter access; no verified seasonal schedule.",
+      "ritualNotes": "Not a continuous darshan guarantee. Confirm temple booking and forest-road gate restrictions before departure.",
+      "sourceUrls": [
+        "https://scor.indianrailways.gov.in/offerings/schemes-and-services/preview/855",
+        "https://www.srisailadevasthanam.org/en-in/devotee-app/online-booking/darshanam"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.srisailadevasthanam.org/en-in/home",
+      "type": "official_temple",
+      "label": "Srisaila Devasthanam"
+    },
+    "sources": [
+      {
+        "url": "https://scor.indianrailways.gov.in/offerings/schemes-and-services/preview/855",
+        "publisher": "Indian Railways",
+        "supports": "Broad visitor-site hours"
+      },
+      {
+        "url": "https://www.srisailadevasthanam.org/en-in/devotee-app/online-booking/darshanam",
+        "publisher": "Srisaila Devasthanam",
+        "supports": "Darshan booking schedule"
+      },
+      {
+        "url": "https://v1.srisailadevasthanam.org/en-in/about/the-temple/main-temple",
+        "publisher": "Srisaila Devasthanam",
+        "supports": "Temple deities and significance"
+      },
+      {
+        "url": "https://v1.srisailadevasthanam.org/en-in/about/the-temple-history/the-history",
+        "publisher": "Srisaila Devasthanam",
+        "supports": "Historical patronage"
+      },
+      {
+        "url": "https://v1.srisailadevasthanam.org/en-in/about/the-temple-history/mythology",
+        "publisher": "Srisaila Devasthanam",
+        "supports": "Traditional mythology"
+      },
+      {
+        "url": "https://v1.srisailadevasthanam.org/en-in/support/connectivity",
+        "publisher": "Srisaila Devasthanam",
+        "supports": "Forest road restrictions"
+      },
+      {
+        "url": "https://nandyal.ap.gov.in/places-of-interest/",
+        "publisher": "Nandyal District",
+        "supports": "Nearby pilgrimage sites"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "Exact darshan windows require confirmation by Devasthanam; forest-road access is separate."
+    }
+  },
+  "padmanabhaswamy": {
+    "id": "padmanabhaswamy",
+    "summary": "Thiruvananthapuram's Sree Padmanabhaswamy Temple enshrines Vishnu reclining on Anantha, with Kerala and Dravidian architectural elements.",
+    "history": "The temple authority does not establish a definite original consecration date. Major renovations under Marthanda Varma and the dedication of Travancore to Padmanabha in 1750 are recorded traditions of royal governance.",
+    "significance": "The shrine is a Divya Desam and remains closely associated with Travancore's religious and cultural heritage.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "The temple's origin legends tell of a holy sage encountering the divine child and seeing Vishnu reclining in a vast form that became smaller at the sage's request."
+      }
+    ],
+    "nearby": [
+      "East Fort",
+      "Kuthiramalika Palace",
+      "Navarathri Mandapam"
+    ],
+    "hours": {
+      "status": "Official temple schedule published",
+      "regular": "03:30–04:45, 06:30–07:00, 08:30–10:00, 10:30–11:15, 11:40–12:00, 16:30–18:15 and 18:45–19:20 IST.",
+      "seasonal": "Festival-specific schedules must be checked.",
+      "ritualNotes": "Separate darshan windows, not continuous access.",
+      "sourceUrls": [
+        "https://spst.in/Timing"
+      ]
+    },
+    "officialLink": {
+      "url": "https://spst.in/",
+      "type": "official_temple",
+      "label": "Sree Padmanabhaswamy Temple"
+    },
+    "sources": [
+      {
+        "url": "https://spst.in/Timing",
+        "publisher": "Temple authority",
+        "supports": "Official darshan hours"
+      },
+      {
+        "url": "https://spst.in/History",
+        "publisher": "Temple authority",
+        "supports": "Uncertain origins and legends"
+      },
+      {
+        "url": "https://www.keralatourism.org/destination/padmanabha-swamy-temple-thiruvananthapuram/13/",
+        "publisher": "Kerala Tourism",
+        "supports": "Architecture and royal history"
+      },
+      {
+        "url": "https://www.keralatourism.org/destination/east-fort-thiruvananthapuram/361/",
+        "publisher": "Kerala Tourism",
+        "supports": "Nearby heritage attractions"
+      },
+      {
+        "url": "https://www.keralatourism.org/temples/thiruvananthapuram/sree-padmanabhaswamy",
+        "publisher": "Kerala Tourism",
+        "supports": "Festivals and religious heritage"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "Use official individual intervals; observe temple admission rules."
+    }
+  },
+  "guruvayur": {
+    "id": "guruvayur",
+    "summary": "Guruvayur's Krishna temple in Thrissur district is known for its Kerala-style sacred architecture, daily worship and pilgrimage offerings.",
+    "history": "Kerala Tourism attributes the present central shrine's reconstruction to 1638; murals and ritual architecture reflect Kerala's historical temple traditions.",
+    "significance": "Guruvayurappan is revered as Krishna; Thulabharam offerings, weddings and Ekadasi observances are important practices.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Devotees traditionally call Guruvayur Bhuloka Vaikuntham, the earthly abode of Vishnu."
+      }
+    ],
+    "nearby": [
+      "Mammiyoor Shiva Temple",
+      "Punnathoor Kotta",
+      "Chavakkad"
+    ],
+    "hours": {
+      "status": "Published by state tourism; direct temple timetable not independently accessed",
+      "regular": "03:00–12:30 and 16:30–21:15 IST.",
+      "seasonal": "Ekadasi arrangements may extend worship overnight; confirm annual event schedule.",
+      "ritualNotes": "Ritual intervals and entry restrictions apply. Verify with Devaswom.",
+      "sourceUrls": [
+        "https://www.keralatourism.org/destination/guruvayoor/74/",
+        "https://www.keralatourism.org/event/guvayur-ekadasi/71/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://guruvayurdevaswom.in/",
+      "type": "official_temple",
+      "label": "Guruvayur Devaswom"
+    },
+    "sources": [
+      {
+        "url": "https://www.keralatourism.org/destination/guruvayoor/74/",
+        "publisher": "Kerala Tourism",
+        "supports": "Regular visiting hours, history and significance"
+      },
+      {
+        "url": "https://www.keralatourism.org/event/guvayur-ekadasi/71/",
+        "publisher": "Kerala Tourism",
+        "supports": "Special Ekadasi schedule"
+      },
+      {
+        "url": "https://guruvayurdevaswom.in/",
+        "publisher": "Guruvayur Devaswom",
+        "supports": "Official services, temple identity and tradition"
+      },
+      {
+        "url": "https://www.keralatourism.org/temples/thrissur/guruvayoor",
+        "publisher": "Kerala Tourism",
+        "supports": "Offerings and worship"
+      },
+      {
+        "url": "https://www.keralatourism.org/destination/punnathoor-kotta-thrissur/75/",
+        "publisher": "Kerala Tourism",
+        "supports": "Nearby elephant sanctuary"
+      },
+      {
+        "url": "https://www.keralatourism.org/routes-locations/mammiyoor/id/9055",
+        "publisher": "Kerala Tourism",
+        "supports": "Nearby Mammiyoor location"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "State source published regular hours; exact day-of-visit temple schedule unconfirmed."
+    }
+  },
+  "hampi": {
+    "id": "hampi",
+    "summary": "The functioning Virupaksha Shiva temple forms part of the UNESCO-listed archaeological landscape of Hampi, Karnataka.",
+    "history": "The shrine pre-dates Vijayanagara imperial construction; its architecture expanded during the medieval empire. Hampi developed as the Vijayanagara capital and suffered devastation following the 1565 conflict.",
+    "significance": "Virupaksha's worship connects the living pilgrimage to the Tungabhadra river and older sacred geography of Pampa.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Pampa, associated with the river, is traditionally revered as the consort of Virupaksha; their divine marriage is celebrated in local tradition."
+      }
+    ],
+    "nearby": [
+      "Hampi Bazaar",
+      "Hemakuta Hills",
+      "Vittala Temple",
+      "Lakshmi Narasimha",
+      "Lotus Mahal"
+    ],
+    "hours": {
+      "status": "Published by state tourism",
+      "regular": "06:00–13:00 and 17:00–21:00 IST (Virupaksha temple).",
+      "seasonal": "No separate seasonal timetable verified.",
+      "ritualNotes": "Temple timings are distinct from other ASI monuments; ritual and festival changes may occur.",
+      "sourceUrls": [
+        "https://karnatakatourism.org/en/destinations/hampi/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://karnatakatourism.org/en/attractions/virupaksha-temple/",
+      "type": "government_tourism",
+      "label": "Karnataka Tourism official heritage information"
+    },
+    "sources": [
+      {
+        "url": "https://karnatakatourism.org/en/destinations/hampi/",
+        "publisher": "Karnataka Tourism",
+        "supports": "Temple visitor hours and nearby attractions"
+      },
+      {
+        "url": "https://karnatakatourism.org/en/attractions/virupaksha-temple/",
+        "publisher": "Karnataka Tourism",
+        "supports": "Temple identity and historical architecture"
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/241/",
+        "publisher": "UNESCO",
+        "supports": "World Heritage designation and imperial history"
+      },
+      {
+        "url": "https://whc.unesco.org/document/218299#page=165",
+        "publisher": "UNESCO/ASI",
+        "supports": "Sacred Pampa tradition and temple-bazaar landscape"
+      },
+      {
+        "url": "https://whc.unesco.org/document/104639#page=117",
+        "publisher": "UNESCO",
+        "supports": "Pampa marriage tradition"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "No independent temple trust website verified; use official Karnataka Tourism page."
+    }
+  },
+  "udupi": {
+    "id": "udupi",
+    "summary": "Sri Krishna Matha at Udupi is a living Krishna pilgrimage and centre of the Dvaita tradition, where the deity is viewed through a distinctive window.",
+    "history": "The Matha attributes its consecration to Madhvacharya in the thirteenth century. The Ashta Mathas administer worship in rotation, with a two-year Paryaya system associated with Vadiraja.",
+    "significance": "Bala Krishna worship, recurring daily pujas, communal meals and the Paryaya festival define the living institution.",
+    "legends": [
+      {
+        "type": "Traditional belief",
+        "text": "Tradition tells how Madhvacharya recovered an idol within a block of sacred clay after helping a distressed ship."
+      },
+      {
+        "type": "Traditional belief",
+        "text": "In the Kanakadasa tradition, Krishna turned towards the devotee and a window opened in the wall."
+      }
+    ],
+    "nearby": [
+      "Madhva Sarovara",
+      "Sri Chandramouleshwara Temple",
+      "Sri Anantheshwara Temple",
+      "Malpe Beach",
+      "St Mary's Islands"
+    ],
+    "hours": {
+      "status": "Published state hours; alternate state page differs",
+      "regular": "04:30–21:30 IST according to the Karnataka Tourism temple page.",
+      "seasonal": "No verified seasonal timetable; festival arrangements vary.",
+      "ritualNotes": "Ritual pauses possible. The trust's published worship routine begins earlier than visitor hours; verify directly.",
+      "sourceUrls": [
+        "https://karnatakatourism.org/en/attractions/udupi-sri-krishna-temple/",
+        "https://karnatakatourism.org/en/destinations/udupi/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://shrikrishnamatha.org/",
+      "type": "official_temple",
+      "label": "Sri Krishna Matha"
+    },
+    "sources": [
+      {
+        "url": "https://karnatakatourism.org/en/attractions/udupi-sri-krishna-temple/",
+        "publisher": "Karnataka Tourism",
+        "supports": "Published darshan hours and temple heritage"
+      },
+      {
+        "url": "https://karnatakatourism.org/en/destinations/udupi/",
+        "publisher": "Karnataka Tourism",
+        "supports": "Alternate visitor hours and nearby attractions"
+      },
+      {
+        "url": "https://shrikrishnamatha.org/history",
+        "publisher": "Sri Krishna Matha",
+        "supports": "Madhvacharya, history and traditional accounts"
+      },
+      {
+        "url": "https://shrikrishnamatha.org/ashta-mathas/",
+        "publisher": "Sri Krishna Matha",
+        "supports": "Ashta Mathas and Paryaya tradition"
+      },
+      {
+        "url": "https://shrikrishnamatha.org/contact/",
+        "publisher": "Sri Krishna Matha",
+        "supports": "Official enquiry"
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "Reviewed against official sources",
+      "notes": "State destination page says 05:00–21:00. Confirm exact day directly; do not treat ritual timetable as guaranteed entry."
+    }
+  },
+  "kashi": {
+    "id": "kashi",
+    "summary": "Shri Kashi Vishwanath Mandir stands in the historic lanes of Varanasi near the western bank of the Ganga. The living Shiva shrine, its temple corridor and the riverfront are together at the heart of Varanasi’s pilgrimage culture.",
+    "history": "The temple trust dates the existing shrine to 1780, when Maharani Ahilyabai Holkar of Indore built the present form. The site has a much longer devotional history; the 1780 date refers to the surviving structure, not the origin of Kashi’s sacred traditions.",
+    "significance": "Vishwanath, also called Vishveshvara, is revered as one of twelve Jyotirlingas. Daily worship, sacred river bathing and devotional festivals make this a central pilgrimage for Shaivites.",
+    "legends": [
+      {
+        "type": "Hindu devotional belief",
+        "text": "The temple trust records the tradition that darshan of Vishweshwara carries the merit of visiting the other Jyotirlingas; this is a statement of religious faith, not a historical or scientific claim."
+      }
+    ],
+    "nearby": [
+      "Dashashwamedh Ghat",
+      "Panchganga Ghat",
+      "Sarnath"
+    ],
+    "hours": {
+      "status": "official_ritual_schedule_variable",
+      "regular": "Temple trust FAQ: 03:00–23:00 IST; the separate notice describes 02:45 opening for Mangala Aarti. General darshan is available 04:00–11:00, around 12:20–19:00, and around 20:30–21:00. These are not continuous public entry hours.",
+      "seasonal": "Festival and crowd arrangements can change access; use current Trust notifications before travel.",
+      "ritualNotes": "Trust’s daily ritual and booking schedules distinguish Mangala, Bhog, Sapta Rishi, Shringar and Shayan Aarti. Minor differences occur between Trust’s published pages (e.g. midday and evening reopening), so confirm the day’s precise darshan and ticket arrangements.",
+      "sourceUrls": [
+        "https://shrikashivishwanath.org/notification",
+        "https://shrikashivishwanath.org/general/rituals",
+        "https://shrikashivishwanath.org/general/aarti",
+        "https://www.shrikashivishwanath.org/pdffile/FAQ_SHRI_KASHI_VISHWANTH_TEMPLE_2_0_pdf.pdf"
+      ]
+    },
+    "officialLink": {
+      "url": "https://shrikashivishwanath.org/",
+      "type": "official_temple_trust",
+      "label": "Shri Kashi Vishwanath Temple Trust"
+    },
+    "sources": [
+      {
+        "url": "https://shrikashivishwanath.org/",
+        "publisher": "Shri Kashi Vishwanath Temple Trust",
+        "supports": [
+          "history",
+          "officialLink"
+        ]
+      },
+      {
+        "url": "https://www.shrikashivishwanath.org/mythology",
+        "publisher": "Shri Kashi Vishwanath Temple Trust",
+        "supports": [
+          "history",
+          "significance",
+          "legends"
+        ]
+      },
+      {
+        "url": "https://shrikashivishwanath.org/general/rituals",
+        "publisher": "Shri Kashi Vishwanath Temple Trust",
+        "supports": [
+          "hours"
+        ]
+      },
+      {
+        "url": "https://shrikashivishwanath.org/notification",
+        "publisher": "Shri Kashi Vishwanath Temple Trust",
+        "supports": [
+          "hours",
+          "review"
+        ]
+      },
+      {
+        "url": "https://shrikashivishwanath.org/general/aarti",
+        "publisher": "Shri Kashi Vishwanath Temple Trust",
+        "supports": [
+          "hours",
+          "ritualNotes"
+        ]
+      },
+      {
+        "url": "https://www.shrikashivishwanath.org/pdffile/FAQ_SHRI_KASHI_VISHWANTH_TEMPLE_2_0_pdf.pdf",
+        "publisher": "Shri Kashi Vishwanath Temple Trust",
+        "supports": [
+          "hours"
+        ]
+      },
+      {
+        "url": "https://varanasi.nic.in/gallery/places-of-tourist-attraction/",
+        "publisher": "Varanasi District Government",
+        "supports": [
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://www.shrikashivishwanath.org/mythology/importantparvas",
+        "publisher": "Temple Trust",
+        "supports": [
+          "nearby",
+          "significance"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_with_schedule_variation",
+      "notes": "Official Trust pages indexed; direct open returned errors, but indexed official schedule and official PDF support the displayed hours. Precise special access not guaranteed."
+    }
+  },
+  "sarnath": {
+    "id": "sarnath",
+    "summary": "Sarnath is a Buddhist pilgrimage and archaeological town northeast of Varanasi, best known for the Dhamek Stupa, monastic remains and Ashokan heritage. The destination also includes modern Buddhist temples and a separate archaeological museum.",
+    "history": "The district identifies Ashoka’s Dharmarajika Stupa and pillar within this ancient monastic landscape. Remains dating from the Mauryan period through medieval centuries survive; the cylindrical Dhamek Stupa is notable for decorated lower stonework. The Lion Capital, now India’s national emblem, is preserved in the separate archaeological museum.",
+    "significance": "Sarnath is revered as the place where Buddhist tradition locates Gautama Buddha’s first teaching after enlightenment and the beginnings of the Sangha.",
+    "legends": [
+      {
+        "type": "Buddhist tradition",
+        "text": "At the Deer Park the Buddha taught the Dhamma to five former companions; the event is remembered as the turning of the Wheel of Dharma."
+      }
+    ],
+    "nearby": [
+      "Sarnath Archaeological Museum",
+      "Chaukhandi Stupa",
+      "Mulagandha Kuti Vihara",
+      "Varanasi"
+    ],
+    "hours": {
+      "status": "site_specific_official_daylight_hours",
+      "regular": "No townwide opening or closing hours apply. Specifically, Dhamek Stupa archaeological grounds: sunrise to sunset, according to Ministry of Tourism. The museum and modern temples operate separately.",
+      "seasonal": "Sunrise/sunset vary over the year; visitor access and local timings can change.",
+      "ritualNotes": "The government Kashi portal gives approximate daylight windows; do not display those estimates as fixed openings. Separate ASI museum: 09:00–17:00 per Ministry of Culture directory; confirm museum weekly closing day separately.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/dhamek-stupa",
+        "https://www.darshan.kashi.gov.in/listing-details/sarnath-museum",
+        "https://culture.gov.in/files/inline-documents/Directory_of_Indian_Museums_080620231.pdf#page=615"
+      ]
+    },
+    "officialLink": {
+      "url": "https://varanasi.nic.in/tourist-place/sarnath/",
+      "type": "official_government_travel_information",
+      "label": "Varanasi District Government – Sarnath"
+    },
+    "sources": [
+      {
+        "url": "https://varanasi.nic.in/tourist-place/sarnath/",
+        "publisher": "Varanasi District Government",
+        "supports": [
+          "summary",
+          "significance",
+          "legends"
+        ]
+      },
+      {
+        "url": "https://varanasi.nic.in/adventures/",
+        "publisher": "Varanasi District Government",
+        "supports": [
+          "history",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/dhamek-stupa",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "summary",
+          "significance",
+          "hours",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://www.darshan.kashi.gov.in/listing-details/sarnath-museum",
+        "publisher": "Kashi Government Portal",
+        "supports": [
+          "hours",
+          "history",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://culture.gov.in/files/inline-documents/Directory_of_Indian_Museums_080620231.pdf#page=615",
+        "publisher": "Ministry of Culture",
+        "supports": [
+          "museum hours"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_with_variable_daylight_hours",
+      "notes": "Catalogue is Sarnath town; monument hours apply only to archaeological grounds, not the town or separately managed sites. No dedicated temple-trust site applies to archaeological area."
+    }
+  },
+  "ayodhya": {
+    "id": "ayodhya",
+    "summary": "Shri Ram Janmabhoomi Mandir in Ayodhya is a living Hindu shrine dedicated to Ram Lalla, the childhood form of Rama. Its pilgrimage setting includes the sacred Saryu riverfront and numerous temples associated with the Ramayana.",
+    "history": "Ayodhya is an ancient sacred city traditionally associated with Rama. The present Ram Mandir is a modern construction under the Shri Ram Janmabhoomi Teerth Kshetra Trust, approved in 2020; the foundation ceremony took place on 5 August 2020 and the Pran Pratishtha consecration occurred on 22 January 2024. The temple campus was marked by a flag-hoisting ceremony on 25 November 2025.",
+    "significance": "Devotees worship Ram Lalla at the temple, regarded in Hindu tradition as the place of Rama’s birth. The city is considered one of the seven spiritually significant Hindu pilgrimage cities.",
+    "legends": [
+      {
+        "type": "Ramayana tradition",
+        "text": "Ayodhya is described in the epic as Rama’s birthplace and royal city; the traditional account of his return from exile is linked with the celebration of Deepavali."
+      }
+    ],
+    "nearby": [
+      "Hanuman Garhi",
+      "Kanak Bhawan",
+      "Ram Ki Paidi (Saryu ghats)",
+      "Nageshwar Nath Temple"
+    ],
+    "hours": {
+      "status": "verified_seasonal_schedule_partial",
+      "regular": "Latest seasonal schedule announced effective 1 November 2026: doors open 04:00 and close 22:00 IST; general darshan begins at 07:00. Entry is interrupted by offerings and rest rituals; exact complete slot timetable should be confirmed with the Trust.",
+      "seasonal": "Winter schedule (effective 1 November 2026). Subsequent seasons may have different timings.",
+      "ritualNotes": "DD India reports Shringar Aarti 06:30 before public darshan at 07:00. Access for specific aarti and darshan slots is managed by the Trust; check the authorised portal for current arrangements, especially on major festivals.",
+      "sourceUrls": [
+        "https://ddindia.co.in/2026/10/ayodhya-ram-temple-revises-darshan-timings-from-november-1/",
+        "https://ddnews.gov.in/en/ayodhya-ram-temple-revises-darshan-timings-from-november-1/",
+        "https://www.hindustantimes.com/cities/lucknow-news/revised-4-am-to-10-pm-darshan-timings-at-ram-temple-from-nov-1-101792948469276.html/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://srjbtkshetra.org/main-temple/",
+      "type": "official_temple_trust",
+      "label": "Shri Ram Janmabhoomi Teerth Kshetra Trust (government-linked)"
+    },
+    "sources": [
+      {
+        "url": "https://ayodhya.nic.in/about-district/",
+        "publisher": "Ayodhya District Government",
+        "supports": [
+          "significance",
+          "legend"
+        ]
+      },
+      {
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1998553&lang=2&reg=48",
+        "publisher": "Government of India, PIB",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=2&NoteId=156179&lang=2&reg=3",
+        "publisher": "Government of India, PIB",
+        "supports": [
+          "history",
+          "officialLink"
+        ]
+      },
+      {
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251125705201.pdf#page=2",
+        "publisher": "Government of India, PIB",
+        "supports": [
+          "history"
+        ]
+      },
+      {
+        "url": "https://ddindia.co.in/2026/10/ayodhya-ram-temple-revises-darshan-timings-from-november-1/",
+        "publisher": "DD India, public broadcaster",
+        "supports": [
+          "hours",
+          "ritualNotes"
+        ]
+      },
+      {
+        "url": "https://ddnews.gov.in/en/ayodhya-ram-temple-revises-darshan-timings-from-november-1/",
+        "publisher": "DD News, public broadcaster",
+        "supports": [
+          "hours"
+        ]
+      },
+      {
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/revised-4-am-to-10-pm-darshan-timings-at-ram-temple-from-nov-1-101792948469276.html/",
+        "publisher": "Hindustan Times reporting Trust announcement; corroboration",
+        "supports": [
+          "opening",
+          "closing"
+        ]
+      },
+      {
+        "url": "https://ayodhya.nic.in/tourist-places/",
+        "publisher": "Ayodhya District Government",
+        "supports": [
+          "nearby"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_with_schedule_variation",
+      "notes": "Official Trust link corroborated by PIB. The 1 Nov schedule is reported by public broadcaster; direct open inaccessible. The overall 04:00–22:00 is corroborated by reporting of the Trust notice; precise intervals not asserted."
+    }
+  },
+  "mathura": {
+    "id": "mathura",
+    "summary": "Shri Krishna Janmasthan complex in Mathura, Uttar Pradesh, is centred on the Garbh Grih revered as Krishna’s birthplace. Keshavdev, Bhagwat Bhavan, Yogmaya and Giriraj shrines form part of its living devotional ensemble.",
+    "history": "Mathura was an ancient trade and artistic centre, reflected in its archaeological collections. The temple trust records the long association of Katra Keshavadeva with earlier shrines and archaeological investigation, as well as successive rebuilding of the temple site. The historical record of the area is distinct from the traditional narrative of Krishna's birth.",
+    "significance": "The complex is central to Krishna devotion and the Braj pilgrimage region; Mathura is regarded among Hinduism’s seven sacred cities. Janmashtami and other festivals bring elaborate offerings and seasonal decorations.",
+    "legends": [
+      {
+        "type": "Hindu devotional tradition",
+        "text": "Krishna is believed to have manifested in the prison where Devaki and Vasudeva were held by King Kansa. The Garbh Grih is revered as the birthplace; a nearby Yogmaya shrine reflects another episode of the traditional account."
+      }
+    ],
+    "nearby": [
+      "Vishram Ghat",
+      "Dwarkadhish Temple",
+      "Government Museum, Mathura",
+      "Vrindavan"
+    ],
+    "hours": {
+      "status": "official_seasonal_hours_variable",
+      "regular": "Garbh Grih darshan 05:00–21:30 IST. The separate Keshavdev, Bhagwat Bhavan, Yogmaya and Giriraj shrines have different schedules.",
+      "seasonal": "Temple trust publishes winter 06:30–13:00 and 16:00–21:00; summer 06:30–13:00 and 15:00–21:00 for the four named shrines.",
+      "ritualNotes": "Aarti and offerings may restrict access; the trust publishes separate aarti timings and a special midnight Janmashtami programme. No recent special holiday exception has been officially verified; confirm current arrangements before travel.",
+      "sourceUrls": [
+        "https://shrikrishnajanmasthan.com/mandirtiming-e.php",
+        "https://www.shrikrishnajanmasthan.com/aartitiming-e.php"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.shrikrishnajanmasthan.com/",
+      "type": "official_temple_trust",
+      "label": "Shri Krishna Janmasthan Seva Sansthan"
+    },
+    "sources": [
+      {
+        "url": "https://www.shrikrishnajanmasthan.com/",
+        "publisher": "Shri Krishna Janmasthan Seva Sansthan",
+        "supports": [
+          "officialLink"
+        ]
+      },
+      {
+        "url": "https://shrikrishnajanmasthan.com/mandirtiming-e.php",
+        "publisher": "Shri Krishna Janmasthan Seva Sansthan",
+        "supports": [
+          "hours",
+          "seasonal"
+        ]
+      },
+      {
+        "url": "https://www.shrikrishnajanmasthan.com/aartitiming-e.php",
+        "publisher": "Shri Krishna Janmasthan Seva Sansthan",
+        "supports": [
+          "ritualNotes"
+        ]
+      },
+      {
+        "url": "https://www.shrikrishnajanmasthan.com/history-e.php",
+        "publisher": "Shri Krishna Janmasthan Seva Sansthan",
+        "supports": [
+          "history",
+          "significance",
+          "legends"
+        ]
+      },
+      {
+        "url": "https://mathura.nic.in/tourist-place/shri-krishna-janambhumi/",
+        "publisher": "Mathura District Government",
+        "supports": [
+          "summary",
+          "legends"
+        ]
+      },
+      {
+        "url": "https://mathura.nic.in/how-to-reach/",
+        "publisher": "Mathura District Government",
+        "supports": [
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://mathura.nic.in/",
+        "publisher": "Mathura District Government",
+        "supports": [
+          "history"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_regular_and_seasonal",
+      "notes": "Official trust schedule distinguishes birthplace and individual shrines. Special current-year holiday extension unverified from primary sources, so not published as confirmed."
+    }
+  },
+  "haridwar": {
+    "id": "haridwar",
+    "summary": "Har Ki Pauri is a sacred public riverside ghat at Haridwar, where the Ganga emerges from the Himalayan foothills onto the northern plains. Bathing steps, Brahma Kund and the daily Ganga Aarti make the site a central expression of Haridwar’s pilgrimage traditions.",
+    "history": "Haridwar has long been a pilgrimage town. The government’s tourism initiative records the organised Ganga Aarti at Har Ki Pauri as established in 1916 through Pandit Madan Mohan Malaviya and maintained by Shri Ganga Sabha. The ghat’s legendary earlier founding is distinguished from that recorded modern ritual history.",
+    "significance": "Ritual offerings and bathing are central to the ghat, and Haridwar is one of the four Kumbh pilgrimage cities. The evening lamp ceremony is a distinctive public gathering.",
+    "legends": [
+      {
+        "type": "Hindu tradition",
+        "text": "The riverfront is believed to mark a place where drops of Amrit fell during the cosmic churning of the ocean. A footprint associated with Vishnu is also venerated."
+      },
+      {
+        "type": "Local founding legend",
+        "text": "Local lore attributes the ghat to King Vikramaditya in memory of his brother Bharthari."
+      }
+    ],
+    "nearby": [
+      "Mansa Devi Temple",
+      "Chandi Devi Temple",
+      "Kankhal",
+      "Kushavarta Ghat"
+    ],
+    "hours": {
+      "status": "public_ghat_no_fixed_hours_verified",
+      "regular": "No official general opening or closing time found; this is a public riverfront ghat, not a single timed temple entrance.",
+      "seasonal": "Festival, bathing and safety restrictions may affect access; aarti follows sunrise and sunset, so clock times vary seasonally.",
+      "ritualNotes": "Ministry of Tourism confirms two daily ceremonies, Mangala Aarti at sunrise and Shringar Aarti at sunset. A Ministry event listing gives an evening indicative window of 18:00–19:00, not a year-round exact promise.",
+      "sourceUrls": [
+        "https://haridwar.nic.in/tourist-place/har-ki-pauri/",
+        "https://www.utsav.gov.in/view-darshan/haridwar-ganga-aarti"
+      ]
+    },
+    "officialLink": {
+      "url": "https://haridwar.nic.in/tourist-place/har-ki-pauri/",
+      "type": "official_government_travel_information",
+      "label": "Haridwar District Government – Har Ki Pauri"
+    },
+    "sources": [
+      {
+        "url": "https://haridwar.nic.in/tourist-place/har-ki-pauri/",
+        "publisher": "Haridwar District Government",
+        "supports": [
+          "summary",
+          "officialLink"
+        ]
+      },
+      {
+        "url": "https://haridwar.nic.in/history/",
+        "publisher": "Haridwar District Government",
+        "supports": [
+          "significance",
+          "legends"
+        ]
+      },
+      {
+        "url": "https://www.utsav.gov.in/view-darshan/haridwar-ganga-aarti",
+        "publisher": "Ministry of Tourism, Utsav",
+        "supports": [
+          "history",
+          "significance",
+          "hours",
+          "ritualNotes"
+        ]
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/har-ki-pauri",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "legends",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://uttarakhandtourism.gov.in/destination/haridwar",
+        "publisher": "Uttarakhand Tourism Development Board",
+        "supports": [
+          "summary",
+          "nearby",
+          "significance"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_site_and_ritual_hours_only",
+      "notes": "No verified Ganga Sabha website or fixed public ghat hours. Sunrise/sunset is more dependable than numeric generic opening/closing."
+    }
+  },
+  "rishikesh": {
+    "id": "rishikesh",
+    "summary": "Rishikesh is a spiritual and yoga town in the Himalayan foothills on the Ganga. Ashrams, temples, suspension bridges and riverfront ghats such as Triveni Ghat form a varied pilgrimage landscape rather than a single gated site.",
+    "history": "Rishikesh has a long religious and ashram tradition and remains a centre of yoga and meditation. Uttarakhand Tourism records the Beatles’ 1968 stay at Maharishi Mahesh Yogi’s ashram, one episode in the town’s modern international prominence. Individual temples and ashrams have separate histories.",
+    "significance": "Pilgrims visit sacred bathing ghats, attend river Aarti, and join spiritual study and yoga in its ashrams. Uttarakhand Tourism’s international yoga festival reflects the town’s continuing cultural relevance.",
+    "legends": [
+      {
+        "type": "Hindu tradition",
+        "text": "Triveni Ghat is revered as a sacred meeting of the Ganga, Yamuna and Saraswati in belief. Traditions associate Rishikesh with Raibhya Rishi’s penance and Rama’s penance after his battle with Ravana; these are devotional accounts rather than verified geographic confluences or dated events."
+      }
+    ],
+    "nearby": [
+      "Triveni Ghat",
+      "Parmarth Niketan Ashram",
+      "Bharat Mandir",
+      "Ram Jhula",
+      "Neelkanth Mahadev Temple"
+    ],
+    "hours": {
+      "status": "site_specific_no_citywide_hours",
+      "regular": "No citywide opening and closing hours apply. Individual temples, ghats and ashrams publish or advise their own schedules.",
+      "seasonal": "Public riverside access may be regulated for festivals, crowd or weather management; Aarti times change with sunset.",
+      "ritualNotes": "Triveni Ghat’s evening Ganga Aarti is a distinct programme. The official Parmarth Niketan website says its own Ganga Aarti begins daily at sunset, with specific timings varying seasonally; ask reception for that day’s timing. Do not conflate Parmarth and Triveni schedules.",
+      "sourceUrls": [
+        "https://www.uttarakhandtourism.gov.in/destination/rishikesh",
+        "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh/triveni-ghat",
+        "https://parmarth.org/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.uttarakhandtourism.gov.in/destination/rishikesh",
+      "type": "official_government_travel_information",
+      "label": "Uttarakhand Tourism – Rishikesh"
+    },
+    "sources": [
+      {
+        "url": "https://www.uttarakhandtourism.gov.in/destination/rishikesh",
+        "publisher": "Uttarakhand Tourism Development Board",
+        "supports": [
+          "summary",
+          "history",
+          "significance",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh/triveni-ghat",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "legends",
+          "ritualNotes",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/rishikesh.html",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "legends",
+          "nearby"
+        ]
+      },
+      {
+        "url": "https://parmarth.org/",
+        "publisher": "Parmarth Niketan Ashram official site",
+        "supports": [
+          "hours",
+          "ritualNotes"
+        ]
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "summary",
+          "nearby",
+          "legends"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_city_and_individual_ritual",
+      "notes": "City record; no single operating body or fixed hours. If catalogue specifies Triveni Ghat, retain its site-specific source and omit other site times from hours."
+    }
+  },
+  "kedarnath": {
+    "id": "kedarnath",
+    "summary": "Kedarnath is an elevated Shiva shrine in Rudraprayag district, near the headwaters of the Mandakini in Uttarakhand. Its snowbound mountain setting and seasonal pilgrimage distinguish it from year-round lowland temples.",
+    "history": "The temple is constructed from large, closely fitted grey stone slabs. BKTC attributes an early medieval reconstruction to Adi Shankaracharya and links the site's much earlier foundation to the Pandavas in tradition. The sanctuary and assembly hall have been renovated over the centuries; exact original foundation chronology is not established by the cited sources.",
+    "significance": "It is regarded as one of twelve Jyotirlingas and a major destination of Uttarakhand’s Char Dham pilgrimage and the Panch Kedar tradition.",
+    "legends": [
+      {
+        "type": "Mahabharata-associated tradition",
+        "text": "The Pandavas sought Shiva’s forgiveness after the war. Shiva is believed to have hidden in the form of a bull, leaving his hump at Kedarnath and other manifestations at the remaining Panch Kedar shrines."
+      }
+    ],
+    "nearby": [
+      "Bhairavnath Temple",
+      "Gaurikund",
+      "Sonprayag",
+      "Adi Shankaracharya Samadhi",
+      "Omkareshwar Temple, Ukhimath (winter seat, separate location)"
+    ],
+    "hours": {
+      "status": "closed_for_winter_as_of_review",
+      "regular": "CLOSED FOR WINTER: 2026 season portals closed on 11 November. No public darshan hours at Kedarnath currently.",
+      "seasonal": "General annual window is April/May to October/November. BKTC announces exact auspicious dates each year; 2027 reopening not verified. Winter worship continues at Omkareshwar Temple in Ukhimath.",
+      "ritualNotes": "During operating season, BKTC lists morning abhishek puja (confirm slot at counter) and evening aarti around 18:00 in summer. These are ritual timings, not verified general entrance hours. Follow official weather, route and registration notices.",
+      "sourceUrls": [
+        "https://badrinath-kedarnath.gov.in/AboutUs/shri-kedarnath.aspx",
+        "https://newsonair.gov.in/kedarnath-and-yamunotri-dhams-to-close-for-winter-today/",
+        "https://ddindia.co.in/2026/11/devotees-gather-for-final-darshan-as-kedarnath-dham-closes-for-winter-ceremonial-doli-to-move-to-omkareshwar-temple-in-ukhimath/"
+      ]
+    },
+    "officialLink": {
+      "url": "https://badrinath-kedarnath.gov.in/AboutUs/shri-kedarnath.aspx",
+      "type": "official_temple_committee",
+      "label": "Shri Badarinath Kedarnath Temple Committee – Kedarnath Dham"
+    },
+    "sources": [
+      {
+        "url": "https://badrinath-kedarnath.gov.in/AboutUs/shri-kedarnath.aspx",
+        "publisher": "BKTC, Government of Uttarakhand",
+        "supports": [
+          "summary",
+          "history",
+          "legends",
+          "significance",
+          "hours"
+        ]
+      },
+      {
+        "url": "https://rudraprayag.gov.in/kedarnath-yatra-2/",
+        "publisher": "Rudraprayag District Government",
+        "supports": [
+          "summary",
+          "history",
+          "nearby",
+          "seasonal"
+        ]
+      },
+      {
+        "url": "https://newsonair.gov.in/kedarnath-and-yamunotri-dhams-to-close-for-winter-today/",
+        "publisher": "Akashvani, public broadcaster",
+        "supports": [
+          "2026 winter closure"
+        ]
+      },
+      {
+        "url": "https://ddindia.co.in/2026/11/devotees-gather-for-final-darshan-as-kedarnath-dham-closes-for-winter-ceremonial-doli-to-move-to-omkareshwar-temple-in-ukhimath/",
+        "publisher": "DD India, public broadcaster",
+        "supports": [
+          "closure",
+          "winter seat"
+        ]
+      },
+      {
+        "url": "https://rudraprayag.gov.in/temples/",
+        "publisher": "Rudraprayag District Government",
+        "supports": [
+          "nearby"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_current_seasonal_closure",
+      "notes": "Current closure independently confirmed from government public broadcasters. Do not show a year-round regular darshan schedule."
+    }
+  },
+  "konark": {
+    "id": "konark",
+    "summary": "The Konark Sun Temple is a UNESCO World Heritage monument in coastal Odisha. Its surviving stone structures resemble a vast solar chariot, with twenty-four carved wheels and seven horses. It is an archaeological and cultural site, distinct from an active daily-worship temple.",
+    "history": "The Eastern Ganga ruler Narasimhadeva I commissioned the temple in the thirteenth century. Its great assembly hall, richly ornamented wheels and surviving sculptures exemplify mature Kalinga architecture. The site became a UNESCO World Heritage property in 1984 and is maintained under India’s protected-monument framework.",
+    "significance": "The design celebrates Surya, the solar deity, and expresses medieval religious, astronomical and artistic symbolism. Konark remains a focal point for Odissi and other classical dance performances and for conservation of sculptural heritage.",
+    "legends": [
+      {
+        "type": "Regional devotional tradition",
+        "text": "The nearby Chandrabhaga coast is associated with Samba, son of Krishna, who is believed to have been cured of an illness through devotion to Surya. The tradition informs Magha Saptami celebrations; it is not a documented medical claim."
+      }
+    ],
+    "nearby": [
+      "Chandrabhaga Beach",
+      "ASI Sun Temple Museum, Konark",
+      "Puri",
+      "Ramachandi"
+    ],
+    "hours": {
+      "status": "verified_asi_daylight_hours_conflicting_tourism_listing",
+      "regular": "ASI monument: sunrise to sunset (official site manager’s guidance).",
+      "seasonal": "Daylight hours vary. Odisha Tourism separately lists 06:00–20:00, alongside evening light-and-sound programmes; do not treat these as guaranteed archaeological entry hours.",
+      "ritualNotes": "Heritage site rather than an operating temple. Odisha Tourism publishes light-and-sound show windows of 19:30–20:20 March–November and 18:30–19:20 December–February; separate event access may apply. Confirm tickets and current schedule.",
+      "sourceUrls": [
+        "https://asi.nic.in/pages/WorldHeritageKonarak",
+        "https://odishatourism.gov.in/en/places/konark-sun-temple",
+        "https://odishatourism.gov.in/en/light-sound-shows"
+      ]
+    },
+    "officialLink": {
+      "url": "https://asi.nic.in/pages/WorldHeritageKonarak",
+      "type": "official_archaeological_site",
+      "label": "Archaeological Survey of India – Sun Temple, Konarak"
+    },
+    "sources": [
+      {
+        "url": "https://asi.nic.in/pages/WorldHeritageKonarak",
+        "publisher": "Archaeological Survey of India",
+        "supports": [
+          "summary",
+          "history",
+          "significance",
+          "hours",
+          "officialLink"
+        ]
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/246",
+        "publisher": "UNESCO World Heritage Centre",
+        "supports": [
+          "history",
+          "significance"
+        ]
+      },
+      {
+        "url": "https://odishatourism.gov.in/en/places/konark-sun-temple",
+        "publisher": "Odisha Tourism",
+        "supports": [
+          "history",
+          "hours",
+          "significance"
+        ]
+      },
+      {
+        "url": "https://puri.odisha.gov.in/en/tourism/tourist-places/konark",
+        "publisher": "Puri District Government",
+        "supports": [
+          "history",
+          "nearby",
+          "significance"
+        ]
+      },
+      {
+        "url": "https://odishatourism.gov.in/en/places/chandrabhaga-beach",
+        "publisher": "Odisha Tourism",
+        "supports": [
+          "nearby",
+          "legends"
+        ]
+      },
+      {
+        "url": "https://odishatourism.gov.in/en/light-sound-shows",
+        "publisher": "Odisha Tourism",
+        "supports": [
+          "ritualNotes"
+        ]
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/odisha/puri/konark-temple",
+        "publisher": "Incredible India",
+        "supports": [
+          "nearby",
+          "hours"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_with_conflicting_hours",
+      "notes": "ASI is site authority for visiting hours; state tourism's 06:00–20:00 listing includes light-and-sound information. Do not claim guaranteed late admission."
+    }
+  },
+  "puri": {
+    "id": "puri",
+    "summary": "Shree Jagannath Temple is the living sacred centre of Puri on Odisha’s coast. The great Kalinga-style shrine houses wooden forms of Jagannath, Balabhadra and Subhadra and is among the four Hindu Char Dham destinations.",
+    "history": "Puri district records the monumental temple as dating to the twelfth-century reign of Eastern Ganga ruler Anantavarman Chodaganga Deva. Its high tower, elevated platform and associated structures represent regional temple architecture and successive contributions to a living complex.",
+    "significance": "The daily seva system, Mahaprasad and annual Ratha Yatra connect temple worship with Puri’s cultural life. During the chariot festival, the deities are taken along the Grand Road to Gundicha Temple. The wood forms are renewed through the special Nabakalebara tradition.",
+    "legends": [
+      {
+        "type": "Hindu devotional legend",
+        "text": "Traditional accounts tell of King Indradyumna’s search for the sacred form and the shaping of a sacred piece of wood, Daru, by an elderly carpenter working privately. Versions differ and this account should not be read as documented construction history."
+      }
+    ],
+    "nearby": [
+      "Gundicha Temple",
+      "Puri Golden Beach",
+      "Raghurajpur Craft Village",
+      "Konark Sun Temple"
+    ],
+    "hours": {
+      "status": "official_tourism_approximate_ritual_variable",
+      "regular": "Odisha Tourism publishes approximately 05:00–23:00 IST, varying with temple rituals; this is not uninterrupted general darshan.",
+      "seasonal": "Major Ratha Yatra, Snana Yatra and other festivals may relocate the sacred forms or change access; confirm current schedule with SJTA before travel.",
+      "ritualNotes": "Daily seva and offerings interrupt access. During the pre-Ratha Yatra Anavasara period public darshan of the principal sacred forms is suspended. Exact current timings should be confirmed via official SJTA notices.",
+      "sourceUrls": [
+        "https://odishatourism.gov.in/en/places/shree-jagannath-temple",
+        "https://shreejagannatha.in/",
+        "https://dfe.gov.in/uploads/documents/49-the-holy-trinity-of-odisha.pdf#page=12"
+      ]
+    },
+    "officialLink": {
+      "url": "https://shreejagannatha.in/",
+      "type": "official_temple_administration",
+      "label": "Shree Jagannatha Temple Administration (SJTA)"
+    },
+    "sources": [
+      {
+        "url": "https://puri.odisha.gov.in/en/tourism/tourist-places/shree-jagannath-temple",
+        "publisher": "Puri District Government",
+        "supports": [
+          "summary",
+          "history",
+          "significance"
+        ]
+      },
+      {
+        "url": "https://odishatourism.gov.in/en/places/shree-jagannath-temple",
+        "publisher": "Odisha Tourism",
+        "supports": [
+          "summary",
+          "history",
+          "significance",
+          "hours"
+        ]
+      },
+      {
+        "url": "https://odishatourism.gov.in/en/destinations/puri",
+        "publisher": "Odisha Tourism",
+        "supports": [
+          "nearby",
+          "significance"
+        ]
+      },
+      {
+        "url": "https://magazines.odisha.gov.in/orissareview/june_july-2007/engpdf/June_july_2007.pdf#page=89",
+        "publisher": "Odisha Review, Government of Odisha",
+        "supports": [
+          "legends"
+        ]
+      },
+      {
+        "url": "https://stayatpurijagannatha.in/",
+        "publisher": "SJTA official accommodation portal",
+        "supports": [
+          "officialLink"
+        ]
+      },
+      {
+        "url": "https://dfe.gov.in/uploads/documents/49-the-holy-trinity-of-odisha.pdf#page=12",
+        "publisher": "Government of India, DFE publication",
+        "supports": [
+          "ritualNotes",
+          "significance"
+        ]
+      },
+      {
+        "url": "https://odishatourism.gov.in/en/places/raghurajpur-craft-village",
+        "publisher": "Odisha Tourism",
+        "supports": [
+          "nearby"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_government_hours_approximate",
+      "notes": "SJTA official domain confirmed through its accommodation portal, but direct official temple page was inaccessible to research tool. Government tourism's 05:00–23:00 is approximate and ritual-dependent."
+    }
+  },
+  "shirdi": {
+    "id": "shirdi",
+    "summary": "The Sai Baba Samadhi Mandir in Shirdi, Maharashtra, is a pilgrimage centre built around the saint's final resting place. Its wider precinct includes places associated with his everyday life and spiritual teaching.",
+    "history": "Sai Baba spent decades in Shirdi and died on 15 October 1918. The Samadhi Mandir grew from Gopalrao Booty's wada, where he was buried; the marble image was installed in 1954. Dwarkamai, a mosque where he lived, preserves an important part of the shrine's history.",
+    "significance": "Devotees remember Sai Baba's emphasis on faith, patience, compassion and the unity of religious traditions. Daily aarti and darshan structure worship at his samadhi.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "Devotees believe Sai Baba's spiritual presence continues at his samadhi. Accounts of visions and miraculous help are part of devotional tradition rather than independently verified historical events."
+      }
+    ],
+    "nearby": [
+      "Dwarkamai",
+      "Chavadi",
+      "Gurusthan",
+      "Lendi Baug"
+    ],
+    "hours": {
+      "status": "partial",
+      "regular": "Temple opens 04:45; regular Samadhi darshan begins 06:25; final listed ritual 22:00. Exact closing time not independently confirmed.",
+      "seasonal": "Festival schedules vary. The trust announced all-night darshan on 31 December 2026; that evening's Shej Aarti and 1 January's Kakad Aarti are cancelled.",
+      "ritualNotes": "Kakad Aarti 05:15; Madhyan Aarti 12:00; Dhoop Aarti at sunset; Shej Aarti 22:00 on ordinary days. Confirm the daily programme before travel.",
+      "sourceUrls": [
+        "https://www.sai.org.in/en/daily-programme",
+        "https://www.sai.org.in/hi/news-detail/shirdi-festival-2026-sai-samadhi-temple-open-all-night-dec-31"
+      ]
+    },
+    "officialLink": {
+      "url": "https://sai.org.in/en/",
+      "type": "official_temple_trust",
+      "label": "Shri Saibaba Sansthan Trust, Shirdi"
+    },
+    "sources": [
+      {
+        "url": "https://sai.org.in/en/history",
+        "publisher": "Shri Saibaba Sansthan Trust",
+        "supports": [
+          "History and chronology"
+        ]
+      },
+      {
+        "url": "https://www.sai.org.in/en/the-temple-premises",
+        "publisher": "Shri Saibaba Sansthan Trust",
+        "supports": [
+          "Samadhi Mandir, image and precinct landmarks"
+        ]
+      },
+      {
+        "url": "https://www.sai.org.in/en/about-sansthan",
+        "publisher": "Shri Saibaba Sansthan Trust",
+        "supports": [
+          "Religious significance"
+        ]
+      },
+      {
+        "url": "https://www.sai.org.in/en/daily-programme",
+        "publisher": "Shri Saibaba Sansthan Trust",
+        "supports": [
+          "Daily opening and ritual timings; exact close not stated"
+        ]
+      },
+      {
+        "url": "https://www.sai.org.in/hi/news-detail/shirdi-festival-2026-sai-samadhi-temple-open-all-night-dec-31",
+        "publisher": "Shri Saibaba Sansthan Trust",
+        "supports": [
+          "Special New Year 2026–2027 schedule"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "partial_hours",
+      "notes": "Trust schedule and exceptional holiday notice located; do not infer closing time from Shej Aarti."
+    }
+  },
+  "trimbakeshwar": {
+    "id": "trimbakeshwar",
+    "summary": "Trimbakeshwar at the foot of Brahmagiri in Maharashtra is an important Shiva pilgrimage destination near the traditional source of the Godavari. A trust order temporarily closes the temple to all devotees until 31 January 2027.",
+    "history": "The present black-stone, Hemadpanthi-style temple was constructed during the Peshwa Balaji Bajirao period in the eighteenth century over an earlier sacred site. The Brahmagiri landscape links this shrine to the Godavari's origin.",
+    "significance": "Trimbakeshwar is revered as one of the twelve Jyotirlingas. Its distinctive three-faced linga is venerated as representing Brahma, Vishnu and Shiva; ritual visits to the Kushavarta sacred tank are part of the pilgrimage tradition.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "The legend of sage Gautama and Ahalya tells how his penance led Shiva to bring the sacred Ganga to earth as the Godavari. This explains the place's spiritual significance in tradition, rather than its geological formation."
+      },
+      {
+        "type": "religious_tradition",
+        "text": "The temple's crown is traditionally associated with the Pandavas; the association is devotional tradition."
+      }
+    ],
+    "nearby": [
+      "Brahmagiri Hill",
+      "Gangadwar",
+      "Kushavarta sacred tank",
+      "Anjaneri",
+      "Neel Parbat",
+      "Kalaram Temple, Nashik"
+    ],
+    "hours": {
+      "status": "temporarily_closed",
+      "regular": "CLOSED to all devotees 5 December 2026 through 31 January 2027 under the trust's 2 December order. Do not plan temple entry during these dates.",
+      "seasonal": "Reopening and public darshan times after 31 January must be reconfirmed directly with trust.",
+      "ritualNotes": "Ordinary state tourism programme lists Kakad Aarti 05:30 and Shejarati 21:00; these are ritual timings, not guaranteed general public darshan windows. Trust also lists Brahma Puja 07:00–08:30 and Mahadev Puja 10:45–12:30. Current closure supersedes ordinary routine. Verify access to nearby sacred sites separately.",
+      "sourceUrls": [
+        "https://trimbakeshwartrust.com/public/index.php",
+        "https://maharashtratourism.gov.in/temple/trimbakeshwar/",
+        "https://trimbakeshwartrust.com/daily_programme"
+      ]
+    },
+    "officialLink": {
+      "url": "https://trimbakeshwartrust.com/public/index.php",
+      "type": "official_temple_trust",
+      "label": "Shri Trimbakeshwar Devasthan Trust"
+    },
+    "sources": [
+      {
+        "url": "https://trimbakeshwartrust.com/public/index.php",
+        "publisher": "Shri Trimbakeshwar Devasthan Trust",
+        "supports": [
+          "Current closure order and dates"
+        ]
+      },
+      {
+        "url": "https://trimbakeshwartrust.com/daily_programme",
+        "publisher": "Shri Trimbakeshwar Devasthan Trust",
+        "supports": [
+          "Ordinary daily puja rituals"
+        ]
+      },
+      {
+        "url": "https://maharashtratourism.gov.in/temple/trimbakeshwar/",
+        "publisher": "Maharashtra Tourism",
+        "supports": [
+          "Architecture, Peshwa period, Jyotirlinga, religious legends, ritual schedule and nearby places"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_closure",
+      "notes": "Trust's current closure order is decisive; exact post-closure darshan hours remain unconfirmed."
+    }
+  },
+  "dwarka": {
+    "id": "dwarka",
+    "summary": "Dwarkadhish Temple, also called Jagad Mandir, rises above the Gomti waterfront in coastal Gujarat. Its tall sculpted spire and flag mark one of Hinduism's principal Krishna pilgrimage places.",
+    "history": "Although Dwarka's religious traditions are ancient, Gujarat Tourism places the present rebuilt shrine in the fifteenth to sixteenth centuries with subsequent renovation. Its sculpted exterior, two principal gateways, towering shikhara and large ceremonial flag are central architectural features.",
+    "significance": "Dwarkadhish is venerated as Krishna in his role as lord of Dwarka. The temple is one of the Char Dham pilgrimage destinations, and worship is arranged around the deity's daily services and festival celebrations.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "Tradition attributes the original shrine to Vajranabh, Krishna's great-grandson, and associates the city with Krishna's kingdom. The narrative chronology of the ancient city and repeated submergence should not be confused with a proven construction date for the current temple."
+      }
+    ],
+    "nearby": [
+      "Gomti Ghat",
+      "Beyt Dwarka",
+      "Nageshwar Jyotirlinga",
+      "Rukmini Devi Temple"
+    ],
+    "hours": {
+      "status": "verified_authority_with_variation",
+      "regular": "Gujarat Tourism publishes 07:00–12:30 and 17:00–21:00 for visitors.",
+      "seasonal": "Festival and special-day access may vary; confirm with temple administrators.",
+      "ritualNotes": "The Ministry of Tourism's Utsav resource gives a different morning window (06:30–13:00); use the state tourism's narrower visitor windows as planning guidance, not an absolute guarantee. Exact trust ritual timetable could not be retrieved.",
+      "sourceUrls": [
+        "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html",
+        "https://www.utsav.gov.in/public/view-darshan/dwarkadhish-temple-live-darshan-1"
+      ]
+    },
+    "officialLink": {
+      "url": "https://dwarkadhish.org/",
+      "type": "official_temple_domain_government_confirmed",
+      "label": "Shree Dwarkadhish Temple Vyavasthapak Samiti (domain identified by Ministry of Tourism)"
+    },
+    "sources": [
+      {
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html",
+        "publisher": "Gujarat Tourism",
+        "supports": [
+          "Visitor timings, current temple history, architecture, legends"
+        ]
+      },
+      {
+        "url": "https://www.utsav.gov.in/public/view-darshan/dwarkadhish-temple-live-darshan-1",
+        "publisher": "Ministry of Tourism, Utsav",
+        "supports": [
+          "Alternative morning darshan schedule; special-day caution"
+        ]
+      },
+      {
+        "url": "https://www.utsav.gov.in/view-event/janmashtami-at-dwarka-2025-1",
+        "publisher": "Ministry of Tourism, Utsav",
+        "supports": [
+          "Temple committee identity and official domain"
+        ]
+      },
+      {
+        "url": "https://devbhumidwarka.nic.in/places-of-interest/",
+        "publisher": "Devbhumi Dwarka District Administration",
+        "supports": [
+          "Nearby pilgrimage destinations"
+        ]
+      },
+      {
+        "url": "https://devbhumidwarka.nic.in/history/",
+        "publisher": "Devbhumi Dwarka District Administration",
+        "supports": [
+          "Regional historical context and Krishna traditions"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_authority_with_variation",
+      "notes": "Gujarat visitor page updated 25 December 2026. Exact temple committee timetable unavailable; Ministry morning schedule differs."
+    }
+  },
+  "somnath": {
+    "id": "somnath",
+    "summary": "Somnath stands beside the Arabian Sea at Prabhas Patan, near Veraval, Gujarat. The present temple is a twentieth-century reconstruction of a historic pilgrimage sanctuary.",
+    "history": "The site has seen destruction and reconstruction across centuries. The present Kailas Mahameru-style shrine was rebuilt in the modern period through an initiative associated with Sardar Vallabhbhai Patel; President Rajendra Prasad participated in its consecration on 11 May 1951. Its sanctum, assembly hall and sculpted architecture embody this reconstruction.",
+    "significance": "Somnath is revered in Shiva tradition as the first of the twelve Jyotirlingas. Pilgrimage also connects the coastal sacred landscape, ritual worship and places associated with Krishna's last earthly journey.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "Soma, the moon deity, is said to have worshipped Shiva here to be relieved of Daksha's curse. Accounts of successive gold, silver, wood and stone temples belong to sacred tradition, rather than established dates of construction."
+      },
+      {
+        "type": "religious_tradition",
+        "text": "Nearby Bhalka Tirth and Triveni Sangam are associated with stories of Krishna's final earthly journey."
+      }
+    ],
+    "nearby": [
+      "Bhalka Tirth",
+      "Triveni Sangam",
+      "Geeta Mandir",
+      "Ahilyabai's old Somnath temple",
+      "Prabhas Patan Museum"
+    ],
+    "hours": {
+      "status": "verified",
+      "regular": "Temple darshan 06:00–22:00 daily.",
+      "seasonal": "No fixed seasonal change found in the trust's published visitor schedule; confirm festivals separately.",
+      "ritualNotes": "Aarti at 07:00, 12:00 and 19:00 according to the trust.",
+      "sourceUrls": [
+        "https://somnath.org/pilgrim-facilities"
+      ]
+    },
+    "officialLink": {
+      "url": "https://somnath.org/",
+      "type": "official_temple_trust",
+      "label": "Shree Somnath Trust"
+    },
+    "sources": [
+      {
+        "url": "https://somnath.org/pilgrim-facilities",
+        "publisher": "Shree Somnath Trust",
+        "supports": [
+          "Daily darshan and aarti timings"
+        ]
+      },
+      {
+        "url": "https://somnath.org/jay-somnath",
+        "publisher": "Shree Somnath Trust",
+        "supports": [
+          "Architecture, Shiva significance and religious tradition"
+        ]
+      },
+      {
+        "url": "https://somnath.org/sts23/introduction",
+        "publisher": "Shree Somnath Trust",
+        "supports": [
+          "Modern reconstruction and historical context"
+        ]
+      },
+      {
+        "url": "https://vartman.somnath.org/page/about-us",
+        "publisher": "Shree Somnath Trust",
+        "supports": [
+          "1951 consecration"
+        ]
+      },
+      {
+        "url": "https://somnath.org/nearest-places/",
+        "publisher": "Shree Somnath Trust",
+        "supports": [
+          "Nearby sacred and heritage places"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified",
+      "notes": "Trust's daily darshan times explicitly published."
+    }
+  },
+  "pushkar": {
+    "id": "pushkar",
+    "summary": "Pushkar in Rajasthan brings together the Brahma Temple, a sacred lake and waterfront ghats. Its religious landscape is particularly associated with worship of Brahma and annual Kartik pilgrimage.",
+    "history": "Government tourism identifies the present Brahma Temple as a medieval shrine, generally dated around the fourteenth century. Rajasthan Tourism records later repairs associated with the ruler of Ratlam. The elevated marble and stone temple is recognizable by its red spire and swan emblem.",
+    "significance": "Brahma worship is comparatively uncommon in Hindu temple traditions, making this shrine especially notable. Devotees associate ritual bathing in Pushkar Lake's ghats with purification; the Kartik Purnima gathering reinforces the town's cultural and religious significance.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "A widely told account says Brahma dropped a lotus and the sacred lake appeared where it fell. The tradition links the name and sanctity of Pushkar to the lotus, rather than explaining its physical origin scientifically."
+      }
+    ],
+    "nearby": [
+      "Pushkar Lake and ghats",
+      "Savitri Mata Temple",
+      "Varaha Temple",
+      "Rangji Temple",
+      "Ajmer"
+    ],
+    "hours": {
+      "status": "verified_seasonal",
+      "regular": "Brahma Temple seasonal schedule; see below.",
+      "seasonal": "Summer 05:00–13:30 and 15:00–21:00; winter 06:00–13:30 and 15:00–20:30. Exact calendar dates for seasonal change not published.",
+      "ritualNotes": "Temple closes between 13:30 and 15:00 in both seasons. Separate lake and individual ghat accessibility, evening lake aarti and fair-period schedules should be reconfirmed locally.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/rajasthan/ajmer/brahma-temple"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.tourism.rajasthan.gov.in/brahma-temple.html",
+      "type": "official_government_tourism",
+      "label": "Rajasthan Tourism – Brahma Temple (no independent official temple website verified)"
+    },
+    "sources": [
+      {
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/ajmer/brahma-temple",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "Seasonal temple hours, architecture and religious importance"
+        ]
+      },
+      {
+        "url": "https://www.tourism.rajasthan.gov.in/brahma-temple.html",
+        "publisher": "Rajasthan Tourism",
+        "supports": [
+          "History, later repairs and shrine significance"
+        ]
+      },
+      {
+        "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/pushkar-lake.html",
+        "publisher": "Rajasthan Tourism",
+        "supports": [
+          "Lake and lotus legend"
+        ]
+      },
+      {
+        "url": "https://www.tourism.rajasthan.gov.in/pushkar.html",
+        "publisher": "Rajasthan Tourism",
+        "supports": [
+          "Nearby temples, lake, fair and regional context"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_seasonal",
+      "notes": "Temple-specific timings verified. Lake hours and precise seasonal switch dates not confirmed."
+    }
+  },
+  "jaipur": {
+    "id": "jaipur",
+    "summary": "Jaipur's Birla Mandir, at the foot of Moti Dungri hill, is a modern white-marble temple dedicated to Lakshmi and Narayan (Vishnu). It is distinct from similarly named Birla temples in other cities.",
+    "history": "Built by the Birla family and completed in 1988, this Jaipur shrine uses white marble, three domes, sculpted panels and stained-glass depictions to create a modern temple drawing on traditional sacred imagery.",
+    "significance": "The shrine is an active place of worship for Lakshmi and Vishnu. Its varied decorative programme and public setting also make it a notable example of twentieth-century religious architecture.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "The deities and sacred narratives shown in the carvings and stained glass reflect wider Hindu devotional traditions. No independently sourced, temple-specific miracle or foundation legend was established."
+      }
+    ],
+    "nearby": [
+      "Moti Dungri Ganesh Temple",
+      "Hawa Mahal",
+      "Jaipur City Palace",
+      "Amber Palace",
+      "Jal Mahal"
+    ],
+    "hours": {
+      "status": "verified",
+      "regular": "08:00–12:00 and 16:00–20:00.",
+      "seasonal": "No fixed seasonal changes verified; festivals may alter entry.",
+      "ritualNotes": "The published midday break is 12:00–16:00. Specific aarti timings not confirmed.",
+      "sourceUrls": [
+        "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/birla-temple"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.tourism.rajasthan.gov.in/birla-temple.html",
+      "type": "official_government_tourism",
+      "label": "Rajasthan Tourism – Jaipur Birla Temple (no independent official temple website verified)"
+    },
+    "sources": [
+      {
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/birla-temple",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "Visitor timings, 1988 history, devotion and architecture"
+        ]
+      },
+      {
+        "url": "https://www.tourism.rajasthan.gov.in/birla-temple.html",
+        "publisher": "Rajasthan Tourism",
+        "supports": [
+          "Location, white marble, sculptural and architectural features"
+        ]
+      },
+      {
+        "url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+        "publisher": "Rajasthan Tourism",
+        "supports": [
+          "Nearby Jaipur attractions"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified",
+      "notes": "This record specifically refers to Jaipur's Lakshmi Narayan Birla Mandir."
+    }
+  },
+  "udaipur": {
+    "id": "udaipur",
+    "summary": "Udaipur City Palace Museum occupies part of the historic Mewar palace overlooking Lake Pichola. It is a royal heritage and museum destination rather than a temple.",
+    "history": "The palace developed from the sixteenth-century foundation associated with Maharana Udai Singh when Udaipur became Mewar's capital. Generations added courtyards and chambers. Rai Angan is an early section; Mor Chowk features mosaic peacocks. The museum opened in 1969 under Maharana Bhagwat Singh Mewar, and its galleries preserve the region's royal material culture.",
+    "significance": "The complex preserves Mewar courtly life, architecture, miniature paintings, ceremonial practices, sculpture and craft. Its museum provides a way to understand the living cultural heritage of Udaipur alongside the city's lakes and temples.",
+    "legends": [
+      {
+        "type": "cultural_tradition",
+        "text": "Royal ceremonies, festivals and processional customs are part of the palace's living heritage. These documented cultural traditions are distinct from religious miracle stories; no verified site-specific sacred legend was established."
+      }
+    ],
+    "nearby": [
+      "Lake Pichola",
+      "Jagdish Temple",
+      "Bagore Ki Haveli",
+      "Saheliyon Ki Bari"
+    ],
+    "hours": {
+      "status": "verified",
+      "regular": "City Palace Museum 09:00–21:00 daily according to its current visitor page and FAQ.",
+      "seasonal": "No fixed seasonal schedule verified; check special closures and last ticket admission directly.",
+      "ritualNotes": "This is the museum's published hours, not a guarantee for every palace area, boat service or performance.",
+      "sourceUrls": [
+        "https://citypalacemuseum.org/planyourvisit",
+        "https://citypalacemuseum.org/docs/faq.pdf#page=1"
+      ]
+    },
+    "officialLink": {
+      "url": "https://citypalacemuseum.org/",
+      "type": "official_museum_operator",
+      "label": "The City Palace Museum, Udaipur"
+    },
+    "sources": [
+      {
+        "url": "https://citypalacemuseum.org/planyourvisit",
+        "publisher": "City Palace Museum, Udaipur",
+        "supports": [
+          "Current museum visiting hours"
+        ]
+      },
+      {
+        "url": "https://citypalacemuseum.org/docs/faq.pdf#page=1",
+        "publisher": "City Palace Museum, Udaipur",
+        "supports": [
+          "Seven-day operation"
+        ]
+      },
+      {
+        "url": "https://citypalacemuseum.org/",
+        "publisher": "City Palace Museum, Udaipur",
+        "supports": [
+          "Palace and museum history, royal culture, galleries"
+        ]
+      },
+      {
+        "url": "https://www.citypalacemuseum.org/collections",
+        "publisher": "City Palace Museum, Udaipur",
+        "supports": [
+          "Museum collections and cultural significance"
+        ]
+      },
+      {
+        "url": "https://www.tourism.rajasthan.gov.in/udaipur.html",
+        "publisher": "Rajasthan Tourism",
+        "supports": [
+          "Nearby city attractions"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified",
+      "notes": "Current museum website used rather than older visitor guide; separate services require independent confirmation."
+    }
+  },
+  "mahakaleshwar": {
+    "id": "mahakaleshwar",
+    "summary": "Shri Mahakaleshwar Temple in Ujjain, Madhya Pradesh, is a major Shiva pilgrimage shrine. Its sacred precinct and distinctive early-morning Bhasma Aarti are significant features of Ujjain's religious life.",
+    "history": "The shrine has a long history recorded through earlier kingdoms including the Paramaras. The present structure was rebuilt in the Maratha period in the 1730s under the administration associated with Ranoji Shinde. The temple contains multiple levels including the Nagchandreshwar shrine.",
+    "significance": "Mahakaleshwar is revered as one of twelve Jyotirlingas and its linga faces south. Devotees associate Mahakal with Shiva's power over time and death. The Bhasma Aarti and Shravan processions are important living traditions.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "Devotees venerate Mahakaleshwar as a self-manifested (swayambhu) linga. The belief expresses the shrine's sanctity and is not an archaeological account."
+      },
+      {
+        "type": "religious_tradition",
+        "text": "The Shravan Sawari processions express the belief that Lord Mahakal travels among his people; the practice is a living ritual tradition."
+      }
+    ],
+    "nearby": [
+      "Mahakal Lok corridor",
+      "Harsiddhi Temple",
+      "Kaal Bhairav Temple",
+      "Ram Ghat",
+      "Bade Ganesh Temple"
+    ],
+    "hours": {
+      "status": "partial",
+      "regular": "Exact general darshan opening/closing hours were not confirmed on the official timing page. Do not substitute ritual times or Mahakal Lok corridor hours.",
+      "seasonal": "Chaitra Krishna Pratipada–Ashwin Purnima: Dadyodak Aarti 07:00–07:45, Bhog Aarti 10:00–10:45, Sandhya Aarti 19:00–19:45. Kartik Krishna Pratipada–Phalgun Purnima: 07:30–08:15, 10:30–11:15, 18:30–19:15 respectively.",
+      "ritualNotes": "Year-round Bhasma Aarti 04:00–06:00, Shayan Aarti 22:30–23:00. Bhasma Aarti has separate booking and admission requirements. Nagchandreshwar opens only on Nag Panchami. Mahakal Lok corridor is separately listed at 06:00–22:00 last entry, not temple darshan hours.",
+      "sourceUrls": [
+        "https://www.shrimahakaleshwar.mp.gov.in/timing",
+        "https://www.shrimahakaleshwar.mp.gov.in/services/",
+        "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+        "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain/mahakal-lok-corridor-and-its-enchanting-attractions"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.shrimahakaleshwar.mp.gov.in/",
+      "type": "official_temple_committee",
+      "label": "Shri Mahakaleshwar Temple Management Committee"
+    },
+    "sources": [
+      {
+        "url": "https://www.shrimahakaleshwar.mp.gov.in/timing",
+        "publisher": "Shri Mahakaleshwar Temple Management Committee",
+        "supports": [
+          "Seasonal and year-round aarti timetable"
+        ]
+      },
+      {
+        "url": "https://www.shrimahakaleshwar.mp.gov.in/history",
+        "publisher": "Shri Mahakaleshwar Temple Management Committee",
+        "supports": [
+          "Temple history, Maratha reconstruction and living rituals"
+        ]
+      },
+      {
+        "url": "https://www.shrimahakaleshwar.mp.gov.in/services/",
+        "publisher": "Shri Mahakaleshwar Temple Management Committee",
+        "supports": [
+          "Separate ritual booking and services"
+        ]
+      },
+      {
+        "url": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+        "publisher": "Ujjain District Administration",
+        "supports": [
+          "Jyotirlinga, south-facing deity, Nagchandreshwar special opening"
+        ]
+      },
+      {
+        "url": "https://ujjain.nic.in/en/places-of-interest/",
+        "publisher": "Ujjain District Administration",
+        "supports": [
+          "Nearby pilgrimage sites"
+        ]
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain/mahakal-lok-corridor-and-its-enchanting-attractions",
+        "publisher": "Ministry of Tourism, Incredible India",
+        "supports": [
+          "Separate Mahakal Lok corridor schedule"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "partial_hours",
+      "notes": "Official ritual times verified; general public darshan entry windows not explicitly confirmed."
+    }
+  },
+  "khajuraho": {
+    "id": "khajuraho",
+    "summary": "The Khajuraho Group of Monuments in Madhya Pradesh is a UNESCO World Heritage site of Hindu and Jain temples famed for their highly developed sandstone sculpture and Nagara architecture.",
+    "history": "The Chandella rulers created the temples, chiefly between approximately 950 and 1050 CE. ASI attributes Lakshmana Temple to Yasovarman and other monuments to later Chandella rulers. The remaining temples occupy several groups; Kandariya Mahadeva, Lakshmana and the Jain temples illustrate different aspects of this artistic achievement.",
+    "significance": "The group expresses both Hindu and Jain religious traditions and the artistic vocabulary of medieval central India, including towers, elevated terraces, deities, musicians, everyday scenes and sacred imagery. The present heritage landscape also hosts cultural celebrations such as the Khajuraho dance festival.",
+    "legends": [
+      {
+        "type": "religious_tradition",
+        "text": "Temple towers are interpreted through sacred mountain imagery, including Mount Kailash in Hindu symbolism. This is an interpretation of religious architecture, not evidence of a supernatural historical event."
+      },
+      {
+        "type": "historical_tradition",
+        "text": "Local historical accounts describe a once much larger temple complex; the number reported in historical traditions should not be treated as a precise surviving monument count."
+      }
+    ],
+    "nearby": [
+      "Eastern Jain temple group",
+      "Matangeshwar Temple",
+      "Raneh Falls",
+      "Ken Gharial Sanctuary",
+      "Panna National Park",
+      "Pandav Falls"
+    ],
+    "hours": {
+      "status": "verified_daylight",
+      "regular": "ASI Khajuraho Group of Monuments: sunrise to sunset (local daylight hours, not fixed clock times).",
+      "seasonal": "Sunrise and sunset vary by date; verify on the planned day and check applicable monument ticketing.",
+      "ritualNotes": "The ASI monument hours do not establish the separately managed active Matangeshwar Temple's worship schedule. Other nearby attractions have independent hours.",
+      "sourceUrls": [
+        "https://www.asi.nic.in/pages/WorldHeritageKhajuraho"
+      ]
+    },
+    "officialLink": {
+      "url": "https://www.asi.nic.in/pages/WorldHeritageKhajuraho",
+      "type": "official_heritage_authority",
+      "label": "Archaeological Survey of India – World Heritage Khajuraho"
+    },
+    "sources": [
+      {
+        "url": "https://www.asi.nic.in/pages/WorldHeritageKhajuraho",
+        "publisher": "Archaeological Survey of India",
+        "supports": [
+          "Sunrise–sunset opening, chronology, historical rulers and monument descriptions"
+        ]
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/240/",
+        "publisher": "UNESCO World Heritage Centre",
+        "supports": [
+          "World Heritage designation, Chandella period, Hindu and Jain temples, cultural value"
+        ]
+      },
+      {
+        "url": "https://chhatarpur.nic.in/en/tourist-place/khajuraho/",
+        "publisher": "Chhatarpur District Administration",
+        "supports": [
+          "Temple group, pilgrimage and regional visitor context"
+        ]
+      },
+      {
+        "url": "https://chhatarpur.nic.in/en/tourist-place/raneh-fall/",
+        "publisher": "Chhatarpur District Administration",
+        "supports": [
+          "Raneh Falls and neighboring landscape"
+        ]
+      },
+      {
+        "url": "https://chhatarpur.nic.in/en/tourism/",
+        "publisher": "Chhatarpur District Administration",
+        "supports": [
+          "Regional attractions and cultural festival"
+        ]
+      }
+    ],
+    "review": {
+      "date": "2026-12-29",
+      "status": "verified_daylight",
+      "notes": "ASI's published daylight hours used; active temple and other attractions require separate confirmation."
+    }
+  }
+}

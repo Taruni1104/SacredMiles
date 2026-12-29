@@ -27,7 +27,7 @@ export default function RegisterPage() {
       <section className="auth-card">
         <p className="section-label">Start your journey</p>
         <h1 className="display-5">Create your SacredMiles account</h1>
-        <p className="text-secondary">Save itineraries and collect places you want to visit.</p>
+        <p className="text-secondary">Save trip plans and collect places you want to visit.</p>
         <form onSubmit={submit} className="vstack gap-3">
           <label className="form-label">Name<input className="form-control" required value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></label>
           <label className="form-label">Email<input className="form-control" type="email" required value={form.email} onChange={(event) => setForm({ ...form, email: event.target.value })} /></label>

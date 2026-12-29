@@ -539,7 +539,7 @@ class ProtectedRouteTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/saved-trips/test-trip/expenses").status_code, 401)
         self.assertEqual(self.client.get("/api/bucket-list").status_code, 401)
 
-    def test_guest_can_request_limited_itinerary_preview(self):
+    def test_guest_can_request_bounded_itinerary_preview(self):
         response = self.client.post(
             "/api/itinerary-preview",
             json={
@@ -558,7 +558,7 @@ class ProtectedRouteTests(unittest.TestCase):
         self.assertTrue(result["previewOnly"])
         plan = result["plan"]
         self.assertEqual(plan["schemaVersion"], 1)
-        self.assertEqual(plan["duration"]["requestedDays"], 3)
+        self.assertEqual(plan["duration"]["requestedDays"], 48)
         self.assertEqual(plan["duration"]["plannedDays"], 3)
         self.assertEqual(plan["origin"]["name"], "Chennai Central, Chennai, Tamil Nadu, India")
         self.assertEqual(len(plan["days"]), 3)

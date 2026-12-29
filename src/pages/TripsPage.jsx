@@ -187,7 +187,7 @@ export default function TripsPage() {
                 )}
               </div></article>
             </div>
-          )) : !loading && !loadError && <p className="text-secondary">No account-saved trips yet. <Link to="/planner">Create your first itinerary</Link>.</p>}
+          )) : !loading && !loadError && <p className="text-secondary">No account-saved trips yet. <Link to="/planner">Create your first trip plan</Link>.</p>}
         </div>
       </section>
       <section>

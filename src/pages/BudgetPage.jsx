@@ -18,9 +18,9 @@ export default function BudgetPage() {
             <header className="mb-5">
                 <p className="section-label">Transparent planning</p>
                 <h1 className="display-5">Trip budget</h1>
-                <p className="text-secondary">An illustrative planning scenario from your current itinerary, not an actual fare estimate. Straight-line distance is used as an assumption when no provider road route is available. Missing prices are identified explicitly.</p>
+                <p className="text-secondary">An illustrative planning scenario from your current trip plan, not an actual fare estimate. Straight-line distance is used as an assumption when no provider road route is available. Missing prices are identified explicitly.</p>
             </header>
-            {itinerary.length === 0 ? <div className="alert alert-light border">Generate an itinerary in the <Link to="/planner">Planner</Link> before reviewing a budget.</div> : (
+            {itinerary.length === 0 ? <div className="alert alert-light border">Generate a trip plan in the <Link to="/planner">Planner</Link> before reviewing a budget.</div> : (
                 <>
                     <div className="row g-3 mb-4">
                         <div className="col-12 col-md-6"><label className="form-label" htmlFor="budget-travelers">Travelers</label><input id="budget-travelers" className="form-control" type="number" min="1" value={travelers} onChange={(event) => setTravelers(Number(event.target.value) || 1)} /></div>

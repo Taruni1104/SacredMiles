@@ -22,7 +22,7 @@ const AdminPage = lazy(() => import("./pages/AdminPage.jsx"));
 const SavedTripPage = lazy(() => import("./pages/SavedTripPage.jsx"));
 
 function DemoAccountNotice() {
-  return <main className="container py-5"><h1>Accounts are not enabled in the public demo</h1><p>You can still explore destinations, browse the map, and preview a three-day journey.</p><a className="btn btn-forest" href="/planner">Plan a journey</a></main>;
+  return <main className="container py-5"><h1>Accounts are not enabled in the public demo</h1><p>You can still explore destinations, browse the map, and plan a journey.</p><a className="btn btn-forest" href="/planner">Trip Planner</a></main>;
 }
 
 export default function App() {

@@ -210,7 +210,7 @@ class PlanDuration(TypedDict):
 
 
 class PlanTravelDates(TypedDict):
-    status: Literal["not_selected"]
+    status: Literal["not_selected", "selected"]
     startDate: str | None
     endDate: str | None
 
@@ -367,7 +367,7 @@ def validate_origin(origin: object) -> tuple[PlanOrigin | None, str | None]:
     return {
         "name": name.strip(),
         "coordinates": [float(latitude), float(longitude)],
-        "source": "OpenStreetMap Nominatim",
+        "source": "User-provided coordinates" if origin.get("source") == "User-provided coordinates" else "OpenStreetMap Nominatim",
         "retrievedAt": origin.get("retrievedAt"),
     }, None
 
@@ -447,6 +447,7 @@ def generate_itinerary(
     trip_type: str,
     origin: PlanOrigin,
     required_destination_ids: list[str] | None = None,
+    start_date: str | None = None,
 ) -> PlanContract:
     day_count = max(3, min(48, int(days)))
     filtered = [item.copy() for item in DESTINATIONS]
@@ -502,6 +503,9 @@ def generate_itinerary(
             "state": destination["state"],
             "coordinates": [destination["lat"], destination["lng"]],
         }
+        # Conservative scenario for planning only: not a road route or scheduled ETA.
+        travel_hours = round(distance * 1.3 / 40, 1)
+        travel_note = ("Long travel leg: reserve this day for travel/rest and confirm whether a visit is feasible." if travel_hours > 6 else "Allow the rest of the day for the visit, subject to actual travel and opening hours.")
         legs.append({
             "sequence": index + 1,
             "origin": current,
@@ -509,6 +513,7 @@ def generate_itinerary(
             "straightLineDistanceKm": distance,
             "roadDistanceKm": None,
             "travelDuration": None,
+            "planningTravelHours": travel_hours,
             "estimateStatus": "approximate",
             "estimateSource": "Great-circle distance between catalogue coordinates",
             "roadDistanceMeters": None,
@@ -518,6 +523,7 @@ def generate_itinerary(
         })
         days_output.append({
             "day": index + 1,
+            "date": (datetime.strptime(start_date, "%Y-%m-%d").date() + timedelta(days=index)).isoformat() if start_date else None,
             "location": destination["name"],
             "destinationId": destination["id"],
             "state": destination["state"],
@@ -525,7 +531,7 @@ def generate_itinerary(
             "description": destination["description"],
             "activities": [
                 {
-                    "activity": f"Approx. straight-line distance: {distance} km. Road distance and travel time are unavailable.",
+                    "activity": f"Approx. straight-line distance: {distance} km. Planning allowance: {travel_hours:g} hours (1.3× direct distance at 40 km/h, not a verified ETA). {travel_note}",
                     "type": "travel",
                 },
                 {
@@ -533,7 +539,7 @@ def generate_itinerary(
                     "type": "experience",
                 },
                 {
-                    "activity": f'Visit {destination["name"]}; opening hours and visit duration are not verified.',
+                    "activity": f'Optional visit to {destination["name"]} if travel permits; opening hours and visit duration are not verified.' if travel_hours > 6 else f'Visit {destination["name"]}; opening hours and visit duration are not verified.',
                     "type": "darshan" if destination["siteType"] in ("hindu_temple", "heritage_temple") else "visit",
                 },
                 {
@@ -548,7 +554,7 @@ def generate_itinerary(
     warnings = [
         "Destination descriptions and taxonomy are provisional and have not been source-reviewed.",
         "Stop order uses straight-line distance, not road-network routing.",
-        "Visit duration, opening hours, transport schedules, accommodation, costs, and return travel are not verified or planned.",
+        "Visit duration, opening hours, transport schedules, accommodation, costs, and return travel are not verified. Travel-time planning allowances use 1.3× direct distance at 40 km/h; they are not route estimates.",
     ]
     if unassigned_days:
         warnings.append(
@@ -570,9 +576,9 @@ def generate_itinerary(
             "unassignedDays": unassigned_days,
         },
         "travelDates": {
-            "status": "not_selected",
-            "startDate": None,
-            "endDate": None,
+            "status": "selected" if start_date else "not_selected",
+            "startDate": start_date,
+            "endDate": (datetime.strptime(start_date, "%Y-%m-%d").date() + timedelta(days=day_count - 1)).isoformat() if start_date else None,
         },
         "stops": [
             {
@@ -741,9 +747,32 @@ def required_destinations_error(state, destination_ids, days):
     return None
 
 
+def itinerary_days_and_date(body, default_days):
+    raw_days = body.get("days", default_days)
+    if isinstance(raw_days, bool) or not isinstance(raw_days, (int, str)) or (isinstance(raw_days, str) and not raw_days.isdecimal()):
+        raise ValueError("days must be an integer.")
+    days = int(raw_days)
+    if not 3 <= days <= 48:
+        raise ValueError("days must be between 3 and 48.")
+    start_date = body.get("startDate") or None
+    if start_date is not None:
+        try:
+            if not isinstance(start_date, str) or datetime.strptime(start_date, "%Y-%m-%d").date().isoformat() != start_date:
+                raise ValueError
+            if datetime.strptime(start_date, "%Y-%m-%d").year > 2099:
+                raise ValueError
+        except ValueError:
+            raise ValueError("Enter a valid travel start date (YYYY-MM-DD).") from None
+    return days, start_date
+
+
 @app.post("/api/itinerary-preview")
 def itinerary_preview():
     body = json_body()
+    try:
+        days, start_date = itinerary_days_and_date(body, 3)
+    except ValueError as error:
+        return jsonify(error=str(error)), 400
     state = body.get("state", "All India")
     trip_type = body.get("tripType", "balanced")
     options_error = itinerary_options_error(state, trip_type)
@@ -753,13 +782,13 @@ def itinerary_preview():
     if origin is None:
         return jsonify(error=origin_error or "Select a valid starting place."), 400
     required_ids = body.get("requiredDestinationIds", [])
-    required_error = required_destinations_error(state, required_ids, 3)
+    required_error = required_destinations_error(state, required_ids, days)
     if required_error:
         return jsonify(error=required_error), 400
-    plan = generate_itinerary(3, state, trip_type, origin, required_ids)
+    plan = generate_itinerary(days, state, trip_type, origin, required_ids, start_date)
     return jsonify(
         previewOnly=True,
-        notice="Three-day illustrative draft. Route feasibility and travel schedules are not verified.",
+        notice="Illustrative draft for your selected dates, duration and origin. Route feasibility and travel schedules are not verified.",
         plan=plan,
     )
 
@@ -771,19 +800,11 @@ def itinerary():
         return auth_error
     body = json_body()
     try:
-        raw_days = body.get("days", 7)
-        if isinstance(raw_days, bool) or (
-            not isinstance(raw_days, (int, str))
-            or (isinstance(raw_days, str) and not raw_days.isdecimal())
-        ):
-            raise ValueError
-        days = int(raw_days)
-        state = body.get("state", "All India")
-        trip_type = body.get("tripType", "balanced")
-    except (TypeError, ValueError):
-        return jsonify(error="days must be an integer."), 400
-    if days < 3 or days > 48:
-        return jsonify(error="days must be between 3 and 48."), 400
+        days, start_date = itinerary_days_and_date(body, 7)
+    except ValueError as error:
+        return jsonify(error=str(error)), 400
+    state = body.get("state", "All India")
+    trip_type = body.get("tripType", "balanced")
     options_error = itinerary_options_error(state, trip_type)
     if options_error:
         return jsonify(error=options_error), 400
@@ -794,7 +815,7 @@ def itinerary():
     required_error = required_destinations_error(state, required_ids, days)
     if required_error:
         return jsonify(error=required_error), 400
-    return jsonify(generate_itinerary(days, state, trip_type, origin, required_ids))
+    return jsonify(generate_itinerary(days, state, trip_type, origin, required_ids, start_date))
 
 
 def saved_plan_error(plan):

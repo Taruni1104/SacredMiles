@@ -62,3 +62,26 @@ class RestoredFeatureTests(TestCase):
             authenticate('owner')
             self.assertEqual(client.get('/api/price-reports?destinationId=tirupati').json[0]['status'],'reviewed')
         connection.close()
+
+    def test_origin_changes_order_distance_time_and_dates(self):
+        with patch.object(app,"PUBLIC_DEMO",False),app.app.test_client() as client:
+            def plan_for(name,coords):
+                response=client.post('/api/itinerary-preview',json={'origin':{'name':name,'coordinates':coords,'source':'User-provided coordinates'},'days':4,'startDate':'2027-01-12','state':'All India','tripType':'balanced'})
+                self.assertEqual(response.status_code,200)
+                return response.json['plan']
+            a=plan_for('Chennai Central',[13.0827,80.2707])
+            b=plan_for('Varanasi Junction',[25.327,82.986])
+            self.assertNotEqual(a['stops'][0]['destinationId'],b['stops'][0]['destinationId'])
+            self.assertNotEqual(a['legs'][0]['straightLineDistanceKm'],b['legs'][0]['straightLineDistanceKm'])
+            self.assertNotEqual(a['legs'][0]['planningTravelHours'],b['legs'][0]['planningTravelHours'])
+            self.assertNotEqual(sum(x['straightLineDistanceKm'] for x in a['legs']),sum(x['straightLineDistanceKm'] for x in b['legs']))
+            for plan in (a,b):
+                self.assertEqual(plan['duration']['requestedDays'],4)
+                self.assertEqual(plan['duration']['plannedDays'],4)
+                self.assertEqual(plan['travelDates'],{'status':'selected','startDate':'2027-01-12','endDate':'2027-01-15'})
+                self.assertEqual(plan['days'][-1]['date'],'2027-01-15')
+                self.assertEqual(plan['legs'][0]['origin']['name'],plan['origin']['name'])
+                self.assertEqual(plan['origin']['source'],'User-provided coordinates')
+                self.assertIsNone(app.saved_plan_error(plan))
+            self.assertEqual(client.post('/api/itinerary-preview',json={'origin':{'name':'Invalid','coordinates':[90,180]}}).status_code,400)
+            self.assertEqual(client.post('/api/itinerary-preview',json={'origin':a['origin'],'startDate':'bad'}).status_code,400)

@@ -39,7 +39,11 @@ function attachRouteEstimate(plan, routeEstimate, warnings = []) {
 export default function PlannerPage({ destinations }) {
   const session = useSession();
   const [searchParams] = useSearchParams();
-  const [days, setDays] = useState(7);
+  const [days, setDays] = useState(3);
+  const [startDate, setStartDate] = useState("");
+  const [manualCoordinates, setManualCoordinates] = useState(false);
+  const [latitude, setLatitude] = useState("");
+  const [longitude, setLongitude] = useState("");
   const [selectedState, setSelectedState] = useState("All India");
   const [tripType, setTripType] = useState(searchParams.get("type") || "balanced");
   const [plan, setPlan] = useState(null);
@@ -72,7 +76,7 @@ export default function PlannerPage({ destinations }) {
   const hasRegionMismatch = selectedDestinations.some(
     (destination) => selectedState !== "All India" && destination.state !== selectedState
   );
-  const requestedDays = session ? days : 3;
+  const requestedDays = days;
   const hasTooManyRequiredStops = requiredDestinationIds.length > requestedDays;
 
   useEffect(() => {
@@ -115,6 +119,7 @@ export default function PlannerPage({ destinations }) {
         setPlan(savedPlan);
         setPreviewOnly(false);
         setDays(savedPlan.duration.requestedDays);
+        setStartDate(savedPlan.travelDates?.startDate || "");
         setSelectedState(savedPlan.scope.state);
         setTripType(savedPlan.scope.tripType);
         setRequiredDestinationIds(savedPlan.scope.requiredDestinationIds);
@@ -138,7 +143,7 @@ export default function PlannerPage({ destinations }) {
   useEffect(() => { if (plan) rememberActivePlan(plan); }, [plan]);
 
   async function searchOrigin(event) {
-    event.preventDefault();
+    event?.preventDefault();
     setIsSearchingOrigin(true);
     setOriginMessage("");
     setOriginOptions([]);
@@ -149,8 +154,15 @@ export default function PlannerPage({ destinations }) {
       const result = response.data;
       const results = result.results.map((place) => ({ ...place, retrievedAt: result.retrievedAt }));
       setOriginOptions(results);
-      setOriginMessage(`${results.length} results found. Select the correct starting place.`);
+      if (results.length === 1) {
+        setSelectedOrigin(results[0]);
+        setOriginMessage("Starting place selected.");
+        setOriginMessageType("success");
+        return results[0];
+      }
+      setOriginMessage(`${results.length} results found. Select the correct starting place, then generate.`);
       setOriginMessageType("success");
+      return null;
     } catch (error) {
       setOriginMessage(apiError(error, "Place search is unavailable."));
       setOriginMessageType("danger");
@@ -165,17 +177,34 @@ export default function PlannerPage({ destinations }) {
     setPlan(null);
     const guestPreview = !session;
     try {
+      let origin = selectedOrigin;
+      if (!origin && manualCoordinates) {
+        const lat = Number(latitude), lng = Number(longitude);
+        if (!originQuery.trim() || !latitude.trim() || !longitude.trim() || !Number.isFinite(lat) || !Number.isFinite(lng) || lat < 6 || lat > 38 || lng < 68 || lng > 98) {
+          setOriginMessage("Enter a public starting place and valid coordinates within India (latitude 6–38, longitude 68–98).");
+          setOriginMessageType("danger");
+          return;
+        }
+        origin = {name:originQuery.trim(),coordinates:[lat,lng],source:"User-provided coordinates"};
+        setSelectedOrigin(origin);
+      }
+      if (!origin) {
+        if (originOptions.length > 1) { setOriginMessage("Choose the matching starting place before generating.");setOriginMessageType("danger");return; }
+        origin = await searchOrigin();
+        if (!origin) return;
+      }
       const response = await api.post(guestPreview ? "/api/itinerary-preview" : "/api/itinerary", {
-        origin: selectedOrigin,
+        origin,
         state: selectedState,
         tripType,
         requiredDestinationIds,
-        ...(guestPreview ? {} : { days })
+        days,
+        startDate: startDate || null
       });
       const result = response.data;
       const generatedPlan = guestPreview ? result.plan : result;
       if (!generatedPlan || generatedPlan.schemaVersion !== 1) {
-        throw new Error("The itinerary service returned an unsupported plan format.");
+        throw new Error("The Trip Planner returned an unsupported plan format.");
       }
       setPlan(generatedPlan);
       setPreviewOnly(guestPreview);
@@ -205,7 +234,7 @@ export default function PlannerPage({ destinations }) {
         ));
       }
     } catch (error) {
-      setNotice(apiError(error, "Itinerary could not be generated."));
+      setNotice(apiError(error, "Trip plan could not be generated."));
       setNoticeType("danger");
     } finally {
       setIsGenerating(false);
@@ -262,7 +291,7 @@ export default function PlannerPage({ destinations }) {
       <div className="row g-4">
         <aside className="col-12 col-lg-4">
           <div className="planner-controls card border-0 shadow-lg p-4 sticky-top">
-            <h2 className="h4"><Settings size={20} /> Plan a Journey</h2>
+            <h2 className="h4"><Settings size={20} /> Trip Planner</h2>
             <form className="mt-4" onSubmit={searchOrigin}>
               <label className="form-label" htmlFor="origin-search">Starting place</label>
               <p className="form-text">Search for a town, station, airport, or public landmark in India. Do not enter a private home address; your search is sent to OpenStreetMap Nominatim.</p>
@@ -271,10 +300,12 @@ export default function PlannerPage({ destinations }) {
                   id="origin-search"
                   className="form-control"
                   type="search"
+                  disabled={isSearchingOrigin || isGenerating}
                   maxLength="200"
                   value={originQuery}
                   onChange={(event) => {
                     setOriginQuery(event.target.value);
+                    setOriginMessage("");
                     setOriginOptions([]);
                     setSelectedOrigin(null);
                     setPlan(null);
@@ -282,10 +313,12 @@ export default function PlannerPage({ destinations }) {
                   placeholder="e.g. Chennai Central"
                   required
                 />
-                <button className="btn btn-outline-forest" type="submit" disabled={isSearchingOrigin || originQuery.trim().length < 3}>
+                <button className="btn btn-outline-forest" type="submit" disabled={isSearchingOrigin || isGenerating || manualCoordinates || originQuery.trim().length < 3}>
                   {isSearchingOrigin ? "Searching..." : "Search"}
                 </button>
               </div>
+              <div className="form-check mt-3"><input id="manual-origin" className="form-check-input" type="checkbox" checked={manualCoordinates} disabled={isSearchingOrigin || isGenerating} onChange={e=>{setManualCoordinates(e.target.checked);setOriginOptions([]);setSelectedOrigin(null);setOriginMessage("");setPlan(null);}}/><label htmlFor="manual-origin" className="form-check-label">Use coordinates instead if search is unavailable</label></div>
+              {manualCoordinates && <div className="row g-2 mt-2"><div className="col"><label htmlFor="origin-lat" className="form-label">Latitude</label><input id="origin-lat" className="form-control" inputMode="decimal" value={latitude} disabled={isGenerating} onChange={e=>{setLatitude(e.target.value);setSelectedOrigin(null);setPlan(null);}} placeholder="13.0827"/></div><div className="col"><label htmlFor="origin-lng" className="form-label">Longitude</label><input id="origin-lng" className="form-control" inputMode="decimal" value={longitude} disabled={isGenerating} onChange={e=>{setLongitude(e.target.value);setSelectedOrigin(null);setPlan(null);}} placeholder="80.2707"/></div><small>Use known public-location coordinates only; they are not independently geocoded.</small></div>}
               {originMessage && <p className={`small mt-2 text-${originMessageType}`} role={originMessageType === "danger" ? "alert" : "status"}>{originMessage}</p>}
               {originOptions.length > 0 && (
                 <fieldset className="mt-3">
@@ -296,6 +329,7 @@ export default function PlannerPage({ destinations }) {
                         className="form-check-input"
                         type="radio"
                         id={`origin-option-${index}`}
+                        disabled={isGenerating}
                         name="origin-option"
                         checked={selectedOrigin?.name === place.name && selectedOrigin?.coordinates[0] === place.coordinates[0] && selectedOrigin?.coordinates[1] === place.coordinates[1]}
                         onChange={() => {
@@ -316,14 +350,14 @@ export default function PlannerPage({ destinations }) {
             <div className="mt-4">
               <label className="form-label" htmlFor="trip-duration"><Calendar size={16} /> Duration (Days)</label>
               <div className="d-flex align-items-center gap-3">
-                <input id="trip-duration" className="form-range" type="range" min="3" max="48" value={session ? days : 3} disabled={!session} onChange={(event) => { setDays(Number(event.target.value)); setPlan(null); }} />
-                <strong className="h4 mb-0 text-forest">{session ? days : 3}</strong>
+                <input id="trip-duration" className="form-range" type="range" min="3" max="48" value={days} disabled={isGenerating} onChange={(event) => { setDays(Number(event.target.value)); setPlan(null); }} />
+                <strong className="h4 mb-0 text-forest">{days}</strong>
               </div>
-              {!session && <p className="form-text">Guest previews are always three days. Sign in to choose a longer draft.</p>}
+              <label htmlFor="start-date" className="form-label mt-3">Trip start date (optional)</label><input type="date" id="start-date" className="form-control" value={startDate} max="2099-12-31" disabled={isGenerating} onChange={e=>{setStartDate(e.target.value);setPlan(null);}}/>
             </div>
             <div className="mt-4">
               <label className="form-label" htmlFor="trip-type">Travel preference</label>
-              <select id="trip-type" className="form-select" value={tripType} onChange={(event) => { setTripType(event.target.value); setPlan(null); }}>
+              <select id="trip-type" disabled={isGenerating} className="form-select" value={tripType} onChange={(event) => { setTripType(event.target.value); setPlan(null); }}>
                 <option value="balanced">Balanced journey</option>
                 <option value="pilgrimage">Pilgrimage focused</option>
                 <option value="sightseeing">Sightseeing and culture</option>
@@ -334,7 +368,7 @@ export default function PlannerPage({ destinations }) {
               <div className="row g-2">
                 {states.map((state) => (
                   <div className="col-6" key={state}>
-                    <button type="button" aria-pressed={selectedState === state} className={`btn btn-sm w-100 ${selectedState === state ? "btn-forest" : "btn-outline-secondary"}`} onClick={() => { setSelectedState(state); setPlan(null); }}>{state}</button>
+                    <button type="button" disabled={isGenerating} aria-pressed={selectedState === state} className={`btn btn-sm w-100 ${selectedState === state ? "btn-forest" : "btn-outline-secondary"}`} onClick={() => { setSelectedState(state); setPlan(null); }}>{state}</button>
                   </div>
                 ))}
               </div>
@@ -357,6 +391,7 @@ export default function PlannerPage({ destinations }) {
                       className="btn btn-sm btn-outline-forest me-2 mb-2"
                       type="button"
                       key={destination.id}
+                      disabled={isGenerating}
                       onClick={() => {
                         setRequiredDestinationIds((current) => current.filter((id) => id !== destination.id));
                         setPlan(null);
@@ -374,6 +409,7 @@ export default function PlannerPage({ destinations }) {
                       className="form-check-input"
                       type="checkbox"
                       id={`required-${destination.id}`}
+                      disabled={isGenerating}
                       checked={requiredDestinationIds.includes(destination.id)}
                       onChange={(event) => {
                         setRequiredDestinationIds((current) => event.target.checked
@@ -391,15 +427,15 @@ export default function PlannerPage({ destinations }) {
               {hasTooManyRequiredStops && <p className="small text-danger mt-2" role="alert">The requested duration cannot include every selected must-visit. Increase the duration or remove places.</p>}
             </details>
             {session ? (
-              <button type="button" className="btn btn-forest w-100 mt-4" disabled={isGenerating || !selectedOrigin || hasRegionMismatch || hasTooManyRequiredStops} onClick={generate}>
-                {isGenerating ? "Building draft..." : <>Generate draft itinerary <Sparkles size={18} /></>}
+              <button type="button" className="btn btn-forest w-100 mt-4" disabled={isGenerating || isSearchingOrigin || originQuery.trim().length < 3 || hasRegionMismatch || hasTooManyRequiredStops} onClick={generate}>
+                {isGenerating ? "Building draft..." : <>Generate My Trip Plan <Sparkles size={18} /></>}
               </button>
             ) : (
               <div className="d-grid gap-2 mt-4">
-                <button type="button" className="btn btn-forest" disabled={isGenerating || !selectedOrigin || hasRegionMismatch || hasTooManyRequiredStops} onClick={generate}>
-                  {isGenerating ? "Building sample..." : "Preview a 3-day sample"}
+                <button type="button" className="btn btn-forest" disabled={isGenerating || isSearchingOrigin || originQuery.trim().length < 3 || hasRegionMismatch || hasTooManyRequiredStops} onClick={generate}>
+                  {isGenerating ? "Building sample..." : "Generate My Trip Plan"}
                 </button>
-                <Link className="btn btn-outline-forest" to="/register">Create an account to save a full plan</Link>
+                <Link className="btn btn-outline-forest" to="/register">Create an account to save your trip plan</Link>
                 <Link className="btn btn-link" to="/login">Already have an account? Log in</Link>
               </div>
             )}
@@ -410,17 +446,20 @@ export default function PlannerPage({ destinations }) {
           {notice && <div className={`alert alert-${noticeType}`} role={noticeType === "danger" ? "alert" : "status"}>{notice}</div>}
           {plan ? (
             <>
-              <h2>{previewOnly ? "Sample itinerary preview" : "Draft itinerary"}</h2>
+              <h2>{previewOnly ? "My Trip Plan preview" : "My Trip Plan"}</h2>
               {editingTripId && <p className="small text-secondary">Editing an account-saved journey.</p>}
               <p className="text-secondary">
                 {plan.duration.plannedDays} of {plan.duration.requestedDays} requested days have assigned stops · {plan.scope.state} · {plan.scope.tripType}
               </p>
               <div className="alert alert-warning" role="note">
                 <strong>{previewOnly ? "Illustrative guest preview." : "Draft, not a verified travel plan."}</strong>{" "}
-                Starts at {plan.origin.name}. Itinerary dates are not selected; stop order uses straight-line distance, not road routing. Visit durations, opening hours, schedules, accommodation, costs, and return travel are not planned.
+                Starts at {plan.origin.name}. Ends at {plan.stops.at(-1)?.name || "the last assigned stop"}. {plan.travelDates?.startDate ? `${plan.travelDates.startDate} to ${plan.travelDates.endDate}.` : "Dates not selected."} Stop order uses straight-line distance, not road routing. Travel allowances are planning assumptions, not verified times. Visits, fares, and return travel require confirmation.
               </div>
               <div className="card border-0 shadow-sm mb-4">
                 <div className="card-body">
+                  <h3 className="h5">Journey overview</h3>
+                  <p className="mb-1">{plan.legs.reduce((total,leg)=>total+leg.straightLineDistanceKm,0)} km direct distance across {plan.legs.length} legs{plan.legs.every(leg=>Number.isFinite(leg.planningTravelHours)) ? ` · ${Math.round(plan.legs.reduce((total,leg)=>total+leg.planningTravelHours,0)*10)/10} hours illustrative travel allowance` : ""}.</p>
+                  <p className="small text-secondary">Not a verified road distance or scheduled travel time. For a budget scenario based on this route, use Review trip budget.</p>
                   <h3 className="h5">Road-route estimate · {plan.routeEstimate.status.replace(/_/g, " ")}</h3>
                   {["available", "partial"].includes(plan.routeEstimate.status) && Number.isFinite(plan.routeEstimate.distanceMeters) && (
                     <p className="mb-1">
@@ -428,7 +467,7 @@ export default function PlannerPage({ destinations }) {
                     </p>
                   )}
                   {plan.routeEstimate.retrievedAt && <p className="small text-secondary mb-1">Source: {plan.routeEstimate.provider} · Retrieved {new Date(plan.routeEstimate.retrievedAt).toLocaleString()}</p>}
-                  {plan.routeEstimate.status === "not_requested" && <p className="mb-0">No road estimate was requested for this guest preview.</p>}
+                  {plan.routeEstimate.status === "not_requested" && <p className="mb-0">No road estimate was requested for this guest trip plan. The travel allowance below is only a planning scenario.</p>}
                   {plan.routeEstimate.status === "unavailable" && <p className="mb-0">Road distances and travel times are unavailable; straight-line distances are not driving estimates.</p>}
                   {plan.routeEstimate.status === "error" && <p className="mb-0">The road estimate request failed. The draft is retained, but no road estimate is available.</p>}
                   {plan.warnings.length > 0 && <ul className="mb-0 mt-2">{plan.warnings.map((warning, index) => <li key={`${index}-${warning}`}>{warning}</li>)}</ul>}
@@ -460,7 +499,7 @@ export default function PlannerPage({ destinations }) {
                   <Link className="btn btn-outline-forest" to="/map" state={{ plan }}>View this journey on the map</Link>
                 </div>
               ) : previewOnly ? (
-                <p className="text-secondary">This sample is not saved. Sign in to generate and save a full draft using the available planner options.</p>
+                <p className="text-secondary">This draft is not saved to your account. Sign in to save your journey.</p>
               ) : null}
               {previewOnly && <Link className="btn btn-outline-forest mb-4" to="/map" state={{ plan }}>View this sample on the map</Link>}
               <div className="d-flex flex-wrap gap-2 mb-4"><Link className="btn btn-outline-forest" to="/budget">Review trip budget</Link><Link className="btn btn-outline-forest" to="/bookings">Booking checklist</Link></div>
@@ -468,7 +507,7 @@ export default function PlannerPage({ destinations }) {
               {session && (
                 <form className="card border-0 shadow-sm p-4 mt-4" onSubmit={sendToCurator}>
                   <h3 className="h5">Ask a trip curator to review this plan</h3>
-                  <p className="small text-secondary">This sends your itinerary to the admin team as an inquiry. It does not book tickets or hotels and does not take payment.</p>
+                  <p className="small text-secondary">This sends your trip plan to the admin team as an inquiry. It does not book tickets or hotels and does not take payment.</p>
                   <label className="form-label">Phone number (optional)
                     <input className="form-control" type="tel" maxLength="30" value={contactPhone} onChange={(event) => setContactPhone(event.target.value)} />
                   </label>
