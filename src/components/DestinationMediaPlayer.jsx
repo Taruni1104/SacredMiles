@@ -34,6 +34,7 @@ export default function DestinationMediaPlayer({ destinationId }) {
   const captions = media?.status === "available" && safeMediaUrl(media.captions);
   const downloadVideo = media?.status === "available" && safeMediaUrl(media.downloadVideo);
   const downloadAudio = media?.status === "available" && safeMediaUrl(media.downloadAudio);
+  const attributionUrl = media?.status === "available" && safeExternal(media.attributionUrl) && media.attributionUrl;
   const [mode, setMode] = useState(null);
   const [error, setError] = useState("");
   useEffect(() => { setMode(null); setError(""); }, [destinationId]);
@@ -51,22 +52,32 @@ export default function DestinationMediaPlayer({ destinationId }) {
       </div>
       {video && <div className="mb-4">
         <p className="text-secondary mb-2">{media.kind || "Narrated documentary"} · {media.duration || "Video"}</p>
+        {media.contentNote && <p className="small text-secondary">{media.contentNote}</p>}
+        {(media.externalVideo || media.externalAudio) && <p className="small text-secondary">Media is hosted in the verified public archive. If your browser cannot play it here, use the download links below.</p>}
         <div className="d-flex flex-wrap gap-2 mb-3">
           <button type="button" className={`btn ${mode === "video" ? "btn-forest" : "btn-outline-forest"}`} aria-pressed={mode === "video"} onClick={() => { setMode("video"); setError(""); }}><Film size={18} aria-hidden="true" /> Watch film</button>
           {audio && <button type="button" className={`btn ${mode === "audio" ? "btn-forest" : "btn-outline-forest"}`} aria-pressed={mode === "audio"} onClick={() => { setMode("audio"); setError(""); }}><Headphones size={18} aria-hidden="true" /> Listen</button>}
         </div>
         {mode === "video" && <div className="ratio ratio-16x9 bg-dark rounded overflow-hidden">
-          <video key={video} controls playsInline preload="none" aria-label={`Documentary: ${story.title}`} onError={() => setError("Film could not load. You can read the complete story below.")}>
-            <source src={video} type="video/mp4" />
+          <video key={video} controls playsInline preload="none" aria-label={`Documentary: ${story.title}`} onError={() => setError("Film could not load in this browser. Download the film or read the complete story below.")}>
+            <source src={video} type="video/mp4" onError={() => setError("Film could not load in this browser. Download the film below.")} />
             {captions && <track kind="captions" label="English" srcLang="en" src={captions} default />}
             Your browser does not support video playback.
           </video>
         </div>}
-        {mode === "audio" && audio && <audio key={audio} controls preload="none" className="w-100" aria-label={`Narration: ${story.title}`} onError={() => setError("Audio could not load. You can read the complete story below.")}><source src={audio} type="audio/mpeg" /></audio>}
+        {mode === "audio" && audio && <audio key={audio} controls preload="none" className="w-100" aria-label={`Narration: ${story.title}`} onError={() => setError("Audio could not load in this browser. Download the podcast or read the complete story below.")}><source src={audio} type="audio/mpeg" onError={() => setError("Audio could not load in this browser. Download the podcast below.")} /></audio>}
         {media.captionNote && <p className="small text-secondary mt-2">{media.captionNote}</p>}
         {(downloadVideo || downloadAudio) && <div className="d-flex flex-wrap gap-3 mt-3 small">{downloadVideo && <a href={downloadVideo} target="_blank" rel="noreferrer">Download film (MP4)</a>}{downloadAudio && <a href={downloadAudio} target="_blank" rel="noreferrer">Download podcast (MP3)</a>}</div>}
         {error && <p className="alert alert-warning mt-2" role="alert">{error}</p>}
-        {media.credit && <p className="small text-secondary mt-3 mb-0">Footage: <a href={media.credit.url} target="_blank" rel="noreferrer">{media.credit.title}</a> — {media.credit.author}{media.credit.recorded ? `; recorded ${media.credit.recorded}` : media.credit.year ? `; source year ${media.credit.year}` : ""}. <a href={media.credit.licenseUrl} target="_blank" rel="noreferrer">{media.credit.license}</a>. {media.credit.changes}</p>}
+        <div className="small text-secondary mt-3">
+          <h3 className="h6">Film footage and license credits</h3>
+          <ul className="mb-2">
+            {(media.credits || []).map((credit, i) => <li key={i}><a href={credit.url} target="_blank" rel="noreferrer">{credit.title}</a> — {credit.author}{credit.date ? `; ${credit.date}` : ""}. <a href={credit.licenseUrl} target="_blank" rel="noreferrer">{credit.license}</a>.</li>)}
+          </ul>
+          {media.adaptationLicense && media.adaptationLicenseUrl && <p className="mb-1">Film adaptation: <a href={media.adaptationLicenseUrl} target="_blank" rel="noreferrer">{media.adaptationLicense}</a>.</p>}
+          <p className="mb-1">{media.modifications}</p>
+          {attributionUrl && <a href={attributionUrl} target="_blank" rel="noreferrer">Download full attribution record (JSON)</a>}
+        </div>
       </div>}
       {!video && <p className="alert alert-light border mb-4" role="note">The complete written story is ready to explore. A licensed-footage film has not yet been published for this destination.</p>}
       <div className="story-chapters">
