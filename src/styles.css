@@ -173,3 +173,16 @@ body { background-image: radial-gradient(rgba(22,59,50,.035) 1px, transparent 1p
 .hero-panel .lead { color: rgba(255,255,255,.84); }
 .brand-mark, h1 { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
 .journey-card h2 { letter-spacing: -.035em; }
+
+/* Installable app and reader presentation */
+.sacred-story { scroll-margin-top: 6rem; }
+.story-chapter { max-width: 65ch; }
+.story-chapter p { overflow-wrap: anywhere; }
+.sacred-install-help { position: absolute; right: 0; width: min(19rem, 86vw); z-index: 1060; }
+@media (max-width:1199px) {
+  .sacred-install-help { position: static; width: min(24rem, 100%); }
+}
+@media (max-width:575px) {
+  .sacred-story .card-body { padding: 1.1rem !important; }
+  .story-chapter h3 { font-size: 1.1rem; }
+}

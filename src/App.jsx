@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
-import { Navigate, Route, Routes } from "react-router-dom";
+import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import SiteNav from "./components/SiteNav.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import ToursPage from "./pages/ToursPage.jsx";
@@ -10,6 +10,7 @@ import VerifyOtp from "./pages/VerifyOtp.jsx";
 import TripsPage from "./pages/TripsPage.jsx";
 import { setSession } from "./storage.jsx";
 import api, { apiError } from "./api.js";
+import offlineCatalogue from "./research/offline-catalogue.json";
 
 const DestinationDetailPage = lazy(() => import("./pages/DestinationDetailPage.jsx"));
 const ResearchReviewPage = lazy(() => import("./pages/ResearchReviewPage.jsx"));
@@ -25,7 +26,14 @@ function DemoAccountNotice() {
   return <main className="container py-5"><h1>Accounts are not enabled in the public demo</h1><p>You can still explore destinations, browse the map, and plan a journey.</p><a className="btn btn-forest" href="/planner">Trip Planner</a></main>;
 }
 
+function OfflineNotice() {
+  return <main className="container py-5"><h1>Internet connection needed</h1><p>Live trip planning and account features are available when you reconnect. You can still read SacredMiles destination stories offline.</p><Link className="btn btn-forest" to="/tours">Read destination stories</Link></main>;
+}
+
 export default function App() {
+  const location = useLocation();
+  const [online, setOnline] = useState(() => navigator.onLine);
+  const [usingOfflineCatalogue, setUsingOfflineCatalogue] = useState(false);
   const [destinations, setDestinations] = useState([]);
   const [destinationsLoaded, setDestinationsLoaded] = useState(false);
   const [tripTypes, setTripTypes] = useState([]);
@@ -33,23 +41,44 @@ export default function App() {
   const [publicDemo, setPublicDemo] = useState(false);
 
   useEffect(() => {
+    const update = () => setOnline(navigator.onLine);
+    window.addEventListener("online", update);
+    window.addEventListener("offline", update);
+    return () => { window.removeEventListener("online", update); window.removeEventListener("offline", update); };
+  }, []);
+
+  useEffect(() => {
     let active = true;
+    const usePublicSnapshot = () => {
+      if (!active) return;
+      setDestinations(offlineCatalogue.destinations);
+      setTripTypes(offlineCatalogue.tripTypes);
+      setDestinationsLoaded(true);
+      setUsingOfflineCatalogue(true);
+    };
+    if (!online) {
+      usePublicSnapshot();
+      setSession(null);
+      setApiErrorMessage("");
+      return () => { active = false; };
+    }
     Promise.all([
-      api.get("/api/destinations").then((response) => response.data),
-      api.get("/api/trip-types").then((response) => response.data)
+      api.get("/api/destinations", { timeout: 10000 }).then((response) => response.data),
+      api.get("/api/trip-types", { timeout: 10000 }).then((response) => response.data)
     ]).then(([destinationData, tripTypeData]) => {
       if (!Array.isArray(destinationData) || !Array.isArray(tripTypeData)) {
         throw new Error("The Flask API did not return catalogue JSON.");
       }
+      if (!active) return;
+      setUsingOfflineCatalogue(false);
       setDestinations(destinationData);
       setDestinationsLoaded(true);
       setTripTypes(tripTypeData);
       setApiErrorMessage("");
     }).catch((error) => {
-      setDestinations([]);
-      setDestinationsLoaded(true);
-      setTripTypes([]);
-      setApiErrorMessage(apiError(error, "The destination catalogue could not be loaded. Please try again later."));
+      if (!active) return;
+      usePublicSnapshot();
+      setApiErrorMessage("");
     });
 
     api.get("/api/config").then(({ data }) => { if (active) setPublicDemo(data.publicDemo === true); }).catch(() => {});
@@ -68,14 +97,18 @@ export default function App() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [online]);
+
+  const canUseOfflineRoute = location.pathname === "/" || location.pathname === "/tours" || /^\/destinations\/[a-z0-9-]+\/?$/.test(location.pathname);
 
   return (
     <>
-      <SiteNav publicDemo={publicDemo} />
+      <SiteNav publicDemo={publicDemo} offline={!online} />
+      {usingOfflineCatalogue && <div className="alert alert-warning rounded-0 mb-0 text-center" role="status">Showing saved public destination guides. Connect to refresh current information; live services and film playback require internet.</div>}
       {publicDemo && <div className="alert alert-info rounded-0 mb-0 text-center" role="status">Public demo: explore destinations and preview journeys. Accounts, saved trips and live integrations are not enabled yet.</div>}
       {apiErrorMessage && <div className="alert alert-danger rounded-0 mb-0 text-center" role="alert">{apiErrorMessage}</div>}
       <Suspense fallback={<div className="container py-5 text-center" role="status">Loading page...</div>}>
+        {!online && !canUseOfflineRoute ? <OfflineNotice /> : (
         <Routes>
           <Route path="/" element={<HomePage tripTypes={tripTypes} />} />
           <Route path="/tours" element={<ToursPage destinations={destinations} />} />
@@ -95,7 +128,7 @@ export default function App() {
           <Route path="/admin" element={<AdminPage />} />
           <Route path="/review" element={<ResearchReviewPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
+        </Routes>)}
       </Suspense>
     </>
   );
