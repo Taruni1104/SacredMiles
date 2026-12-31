@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "concurrently --kill-others \"npm:server\" \"vite\"",
-    "build": "vite build",
+    "build": "vite build && node build-sw.mjs",
     "preview": "vite preview",
     "server": "python app.py"
   },
