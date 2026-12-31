@@ -1,0 +1,1462 @@
+{
+  "destinations": [
+    {
+      "id": "kashi",
+      "name": "Kashi Vishwanath (Varanasi)",
+      "state": "Uttar Pradesh",
+      "time_needed": 1,
+      "lat": 25.3109,
+      "lng": 82.9739,
+      "description": "One of the 12 Jyotirlingas, the spiritual heart of India.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "sarnath",
+      "name": "Sarnath",
+      "state": "Uttar Pradesh",
+      "time_needed": 0.5,
+      "lat": 25.3762,
+      "lng": 83.0227,
+      "description": "Where Lord Buddha preached his first sermon.",
+      "siteType": "buddhist_site",
+      "tradition": "Buddhist",
+      "planningCategory": "pilgrimage",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "ayodhya",
+      "name": "Ram Janmabhoomi (Ayodhya)",
+      "state": "Uttar Pradesh",
+      "time_needed": 1,
+      "lat": 26.7922,
+      "lng": 82.1998,
+      "description": "The birthplace of Lord Rama.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "mathura",
+      "name": "Krishna Janmabhoomi (Mathura)",
+      "state": "Uttar Pradesh",
+      "time_needed": 0.5,
+      "lat": 27.4924,
+      "lng": 77.6737,
+      "description": "The birthplace of Lord Krishna.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "haridwar",
+      "name": "Har Ki Pauri (Haridwar)",
+      "state": "Uttarakhand",
+      "time_needed": 1,
+      "lat": 29.9457,
+      "lng": 78.1642,
+      "description": "Famous for the Ganga Aarti and Kumbh Mela.",
+      "siteType": "ghat",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "state": "Uttarakhand",
+      "time_needed": 1,
+      "lat": 30.0869,
+      "lng": 78.2676,
+      "description": "Yoga capital of the world, suspension bridges.",
+      "siteType": "spiritual_destination",
+      "tradition": "Not classified",
+      "planningCategory": "pilgrimage",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "kedarnath",
+      "name": "Kedarnath",
+      "state": "Uttarakhand",
+      "time_needed": 2,
+      "lat": 30.7352,
+      "lng": 79.0669,
+      "description": "One of the Chardham, dedicated to Lord Shiva.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "puri",
+      "name": "Jagannath Temple (Puri)",
+      "state": "Odisha",
+      "time_needed": 1,
+      "lat": 19.8135,
+      "lng": 85.8312,
+      "description": "Char Dham site, famous for Rath Yatra.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "konark",
+      "name": "Sun Temple (Konark)",
+      "state": "Odisha",
+      "time_needed": 0.5,
+      "lat": 19.8876,
+      "lng": 86.0945,
+      "description": "13th-century Sun Temple, a UNESCO World Heritage Site.",
+      "siteType": "heritage_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "rameswaram",
+      "name": "Ramanathaswamy (Rameswaram)",
+      "state": "Tamil Nadu",
+      "time_needed": 1,
+      "lat": 9.2876,
+      "lng": 79.3129,
+      "description": "Jyotirlinga where Lord Rama worshipped Shiva.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "madurai",
+      "name": "Meenakshi Amman (Madurai)",
+      "state": "Tamil Nadu",
+      "time_needed": 0.5,
+      "lat": 9.9195,
+      "lng": 78.1193,
+      "description": "Historic temple known for its towering gopurams.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "kanyakumari",
+      "name": "Vivekananda Rock (Kanyakumari)",
+      "state": "Tamil Nadu",
+      "time_needed": 0.5,
+      "lat": 8.078,
+      "lng": 77.555,
+      "description": "Southernmost tip of mainland India.",
+      "siteType": "memorial",
+      "tradition": "Not classified",
+      "planningCategory": "culture",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "tirupati",
+      "name": "Tirumala Venkateswara (Tirupati)",
+      "state": "Andhra Pradesh",
+      "time_needed": 1,
+      "lat": 13.6288,
+      "lng": 79.4192,
+      "description": "Richest and most visited temple in the world.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "srisailam",
+      "name": "Mallikarjuna (Srisailam)",
+      "state": "Andhra Pradesh",
+      "time_needed": 1,
+      "lat": 16.075,
+      "lng": 78.8687,
+      "description": "Jyotirlinga situated on the banks of Krishna river.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "shirdi",
+      "name": "Sai Baba Temple (Shirdi)",
+      "state": "Maharashtra",
+      "time_needed": 1,
+      "lat": 19.7668,
+      "lng": 74.4754,
+      "description": "Major pilgrimage site of Sai Baba.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "trimbakeshwar",
+      "name": "Trimbakeshwar",
+      "state": "Maharashtra",
+      "time_needed": 0.5,
+      "lat": 19.9439,
+      "lng": 73.5352,
+      "description": "Jyotirlinga near Nashik, source of Godavari river.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "dwarka",
+      "name": "Dwarkadhish (Dwarka)",
+      "state": "Gujarat",
+      "time_needed": 1,
+      "lat": 22.2442,
+      "lng": 68.9685,
+      "description": "Ancient kingdom of Lord Krishna, Char Dham site.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "somnath",
+      "name": "Somnath",
+      "state": "Gujarat",
+      "time_needed": 0.5,
+      "lat": 20.888,
+      "lng": 70.4012,
+      "description": "First among the twelve Aadi Jyotirlingas.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "padmanabhaswamy",
+      "name": "Padmanabhaswamy Temple (Thiruvananthapuram)",
+      "state": "Kerala",
+      "time_needed": 1,
+      "lat": 8.4828,
+      "lng": 76.9436,
+      "description": "Richest temple in the world, dedicated to Lord Vishnu.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "guruvayur",
+      "name": "Guruvayur Temple",
+      "state": "Kerala",
+      "time_needed": 0.5,
+      "lat": 10.5946,
+      "lng": 76.0396,
+      "description": "Important Krishna temple often called Bhuloka Vaikunta.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "hampi",
+      "name": "Virupaksha Temple (Hampi)",
+      "state": "Karnataka",
+      "time_needed": 1,
+      "lat": 15.335,
+      "lng": 76.46,
+      "description": "UNESCO World Heritage site, capital of Vijayanagara Empire.",
+      "siteType": "heritage_temple",
+      "tradition": "Hindu",
+      "planningCategory": "culture",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "mysore",
+      "name": "Mysore Palace",
+      "state": "Karnataka",
+      "time_needed": 1,
+      "lat": 12.3051,
+      "lng": 76.6551,
+      "description": "Historical palace and royal residence of the Wadiyar dynasty.",
+      "siteType": "palace",
+      "tradition": "Cultural heritage",
+      "planningCategory": "culture",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "udupi",
+      "name": "Udupi Sri Krishna Matha",
+      "state": "Karnataka",
+      "time_needed": 0.5,
+      "lat": 13.3409,
+      "lng": 74.7421,
+      "description": "Famous Hindu temple dedicated to Lord Krishna.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "pushkar",
+      "name": "Brahma Temple (Pushkar)",
+      "state": "Rajasthan",
+      "time_needed": 0.5,
+      "lat": 26.488,
+      "lng": 74.551,
+      "description": "One of the very few temples dedicated to Lord Brahma.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "jaipur",
+      "name": "Birla Mandir (Jaipur)",
+      "state": "Rajasthan",
+      "time_needed": 0.5,
+      "lat": 26.892,
+      "lng": 75.815,
+      "description": "Modern Lakshmi Narayan temple made of white marble.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "udaipur",
+      "name": "City Palace (Udaipur)",
+      "state": "Rajasthan",
+      "time_needed": 1,
+      "lat": 24.5764,
+      "lng": 73.6835,
+      "description": "Massive palace complex on the banks of Lake Pichola.",
+      "siteType": "palace",
+      "tradition": "Cultural heritage",
+      "planningCategory": "culture",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "mahakaleshwar",
+      "name": "Mahakaleshwar (Ujjain)",
+      "state": "Madhya Pradesh",
+      "time_needed": 1,
+      "lat": 23.1848,
+      "lng": 75.7677,
+      "description": "Jyotirlinga known for its Bhasma Aarti.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "khajuraho",
+      "name": "Khajuraho Group of Monuments",
+      "state": "Madhya Pradesh",
+      "time_needed": 1,
+      "lat": 24.851,
+      "lng": 79.9213,
+      "description": "UNESCO site famous for Nagara-style architectural symbolism.",
+      "siteType": "heritage_complex",
+      "tradition": "Hindu and Jain heritage",
+      "planningCategory": "culture",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "kalighat",
+      "name": "Kalighat Kali Temple (Kolkata)",
+      "state": "West Bengal",
+      "time_needed": 1,
+      "lat": 22.5204,
+      "lng": 88.3411,
+      "description": "One of the 51 Shakti Peethas.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "dakshineswar",
+      "name": "Dakshineswar Kali Temple",
+      "state": "West Bengal",
+      "time_needed": 1,
+      "lat": 22.6565,
+      "lng": 88.3582,
+      "description": "Famous temple built by Rani Rashmoni.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "goldentemple",
+      "name": "Golden Temple (Amritsar)",
+      "state": "Punjab",
+      "time_needed": 1,
+      "lat": 31.62,
+      "lng": 74.8765,
+      "description": "Holiest Gurdwara of Sikhism, also known as Harmandir Sahib.",
+      "siteType": "sikh_gurdwara",
+      "tradition": "Sikh",
+      "planningCategory": "pilgrimage",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "vaishnodevi",
+      "name": "Vaishno Devi (Katra)",
+      "state": "Jammu & Kashmir",
+      "time_needed": 2,
+      "lat": 33.0308,
+      "lng": 74.949,
+      "description": "Holy cave shrine of Mata Vaishno Devi.",
+      "siteType": "hindu_shrine",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "kamakhya",
+      "name": "Kamakhya Temple (Guwahati)",
+      "state": "Assam",
+      "time_needed": 1,
+      "lat": 26.1664,
+      "lng": 91.7067,
+      "description": "One of the oldest Shakti Peethas.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "basilica",
+      "name": "Basilica of Bom Jesus",
+      "state": "Goa",
+      "time_needed": 0.5,
+      "lat": 15.5009,
+      "lng": 73.9116,
+      "description": "UNESCO Heritage site holding the remains of St. Francis Xavier.",
+      "siteType": "christian_basilica",
+      "tradition": "Christian",
+      "planningCategory": "pilgrimage",
+      "storyEligible": false,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    },
+    {
+      "id": "shantadurga",
+      "name": "Shanta Durga Temple",
+      "state": "Goa",
+      "time_needed": 0.5,
+      "lat": 15.3942,
+      "lng": 73.9856,
+      "description": "Dedicated to Shantadurga, the goddess who mediates between Vishnu and Shiva.",
+      "siteType": "hindu_temple",
+      "tradition": "Hindu",
+      "planningCategory": "pilgrimage",
+      "storyEligible": true,
+      "taxonomyStatus": "provisional",
+      "content": {
+        "descriptionStatus": "unverified",
+        "historicalBackground": null,
+        "religiousSignificance": null,
+        "legendsAndTraditions": null,
+        "visitorInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "travelInformation": {
+          "status": "not_verified",
+          "summary": null,
+          "sourceIds": []
+        },
+        "nearbyAttractions": [],
+        "images": {
+          "status": "no_rights_reviewed_assets",
+          "main": null,
+          "gallery": []
+        },
+        "sources": [],
+        "verification": {
+          "status": "needs_review",
+          "reviewedAt": null
+        }
+      }
+    }
+  ],
+  "tripTypes": [
+    {
+      "id": "pilgrimage",
+      "title": "Pilgrimage Focused",
+      "description": "Deep spiritual immersion with priority on temple darshans and rituals.",
+      "icon": "Om",
+      "color": "#b89a60"
+    },
+    {
+      "id": "sightseeing",
+      "title": "Sightseeing & Culture",
+      "description": "Explore the history, architecture, and local culture alongside temples.",
+      "icon": "Camera",
+      "color": "#214c40"
+    },
+    {
+      "id": "balanced",
+      "title": "Balanced Journey",
+      "description": "The perfect blend of spiritual visits and relaxing exploration.",
+      "icon": "Scale",
+      "color": "#163b32"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "mysore": {
+    "status": "not_rendered"
+  },
+  "kalighat": {
+    "status": "not_rendered"
+  },
+  "dakshineswar": {
+    "status": "not_rendered"
+  },
+  "goldentemple": {
+    "status": "not_rendered"
+  },
+  "vaishnodevi": {
+    "status": "not_rendered"
+  },
+  "kamakhya": {
+    "status": "not_rendered"
+  },
+  "basilica": {
+    "status": "not_rendered"
+  },
+  "shantadurga": {
+    "status": "not_rendered"
+  },
+  "rameswaram": {
+    "status": "not_rendered"
+  },
+  "madurai": {
+    "status": "not_rendered"
+  },
+  "kanyakumari": {
+    "status": "not_rendered"
+  },
+  "srisailam": {
+    "status": "not_rendered"
+  },
+  "padmanabhaswamy": {
+    "status": "not_rendered"
+  },
+  "guruvayur": {
+    "status": "not_rendered"
+  },
+  "hampi": {
+    "status": "not_rendered"
+  },
+  "udupi": {
+    "status": "not_rendered"
+  },
+  "kashi": {
+    "status": "not_rendered"
+  },
+  "sarnath": {
+    "status": "not_rendered"
+  },
+  "ayodhya": {
+    "status": "not_rendered"
+  },
+  "mathura": {
+    "status": "not_rendered"
+  },
+  "haridwar": {
+    "status": "available",
+    "video": "/stories/haridwar-documentary.mp4",
+    "format": "video/mp4",
+    "kind": "Short licensed contemporary documentary",
+    "duration": "32 sec",
+    "captionNote": "English captions are embedded in the short film; the complete longer written story appears below.",
+    "credit": {
+      "title": "Ganga Aarti in Haridwar.webm",
+      "author": "Bhaiyaji Smile 123",
+      "year": "2024",
+      "url": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_in_Haridwar.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license."
+    }
+  },
+  "rishikesh": {
+    "status": "not_rendered"
+  },
+  "kedarnath": {
+    "status": "not_rendered"
+  },
+  "konark": {
+    "status": "available",
+    "video": "/stories/konark-documentary.mp4",
+    "format": "video/mp4",
+    "kind": "Short licensed contemporary documentary",
+    "duration": "28 sec",
+    "captionNote": "English captions are embedded in the short film; the complete longer written story appears below.",
+    "credit": {
+      "title": "Timelapse of sunset in Konarka (original).webm",
+      "author": "Subhashish Panigrahi",
+      "year": "2019",
+      "url": "https://commons.wikimedia.org/wiki/File:Timelapse_of_sunset_in_Konarka_%28original%29.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license."
+    }
+  },
+  "shirdi": {
+    "status": "not_rendered"
+  },
+  "trimbakeshwar": {
+    "status": "not_rendered"
+  },
+  "dwarka": {
+    "status": "not_rendered"
+  },
+  "somnath": {
+    "status": "not_rendered"
+  },
+  "pushkar": {
+    "status": "not_rendered"
+  },
+  "jaipur": {
+    "status": "not_rendered"
+  },
+  "udaipur": {
+    "status": "not_rendered"
+  },
+  "mahakaleshwar": {
+    "status": "not_rendered"
+  },
+  "khajuraho": {
+    "status": "not_rendered"
+  },
+  "puri": {
+    "status": "not_rendered"
+  },
+  "tirupati": {
+    "status": "available",
+    "video": "/stories/tirumala-story.mp4",
+    "format": "video/mp4",
+    "kind": "Licensed documentary footage with original narration",
+    "credit": {
+      "title": "President Kovind visiting Srivari Temple at Mahadwaram in Andhra Pradesh",
+      "author": "President of India",
+      "recorded": "2 September 2017",
+      "published": "4 September 2017",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Kovind_visiting_Srivari_Temple_at_Mahadwaram_in_Andhra_Pradesh.webm",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Adapted, cropped and muted footage; original Indian English narration and captions. Documentary images show a contemporary official visit, not a historical reconstruction or endorsement."
+    },
+    "audio": "/stories/tirumala-story.mp3",
+    "duration": "3 min 2 sec",
+    "captionNote": "English captions are embedded in the film; read the full narration on this page.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/tirumala-story.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/tirumala-story.mp3"
+  }
+}
