@@ -1,15 +1,138 @@
 {
   "mysore": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mysuru-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mysuru-story.mp3",
+    "kind": "Mini-documentary with licensed footage and original narration",
+    "duration": "1 min 54 sec",
+    "format": "video/mp4",
+    "contentNote": "Palace and labeled Dasara footage.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mysuru-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mysuru-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mysuru-attribution.json",
+    "credits": [
+      {
+        "title": "Licensed location footage 1",
+        "author": "Anil Sharma",
+        "url": "https://www.pexels.com/video/31739649/",
+        "license": "Pexels",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      },
+      {
+        "title": "Licensed location footage 2",
+        "author": "Anil Sharma",
+        "url": "https://www.pexels.com/video/31739652/",
+        "license": "Pexels",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      },
+      {
+        "title": "Licensed location footage 3",
+        "author": "Sachin Umesh Kumar",
+        "url": "https://www.pexels.com/video/31912208/",
+        "license": "Pexels",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      },
+      {
+        "title": "Mysore Dasara 2019 (1)",
+        "author": "Indian TV Karnataka",
+        "url": "https://commons.wikimedia.org/wiki/File:ಮೈಸೂರು_ದಸರಾ_(Mysore_Dasara)_2019_(1).webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": null
+      },
+      {
+        "title": "Mysore Dasara 2019 (4)",
+        "author": "Indian TV Karnataka",
+        "url": "https://commons.wikimedia.org/wiki/File:ಮೈಸೂರು_ದಸರಾ_(Mysore_Dasara)_2019_(4).ogg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": null
+      }
+    ],
+    "modifications": "Edited, location-labeled footage, original Indian English narration and captions; all source audio muted. Individual footage retains its stated license; no endorsement or relicensing of Pexels footage implied. Finished documentary only, no raw stock clips distributed.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": true,
+    "externalAudio": true
   },
   "kalighat": {
     "status": "not_rendered"
   },
   "dakshineswar": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dakshineswar-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dakshineswar-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
+    "duration": "28 sec",
+    "format": "video/mp4",
+    "contentNote": "Two actual temple exterior views.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dakshineswar-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dakshineswar-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dakshineswar-attribution.json",
+    "credits": [
+      {
+        "title": "Famous Dakshineswar Kali Temple from Kolkata, India",
+        "author": "Samar Layek",
+        "url": "https://www.pexels.com/video/famous-dakshineswar-kali-temple-from-kolkata-india-27497106/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      },
+      {
+        "title": "Famous Dakshineswar Kali Temple from Kolkata, India",
+        "author": "Samar Layek",
+        "url": "https://www.pexels.com/video/famous-dakshineswar-kali-temple-from-kolkata-india-27443566/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No raw stock redistribution, no endorsement. Underlying footage governed by Pexels licence; not CC.",
+    "adaptationLicense": "Pexels License (underlying footage); original narrated adaptation",
+    "adaptationLicenseUrl": "https://www.pexels.com/license/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "goldentemple": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/golden-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/golden-story.mp3",
+    "kind": "Documentary with licensed footage and original narration",
+    "duration": "3 min 26 sec",
+    "format": "video/mp4",
+    "contentNote": "Labeled archival and contemporary footage.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/golden-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/golden-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/golden-attribution.json",
+    "credits": [
+      {
+        "title": "Film footage of the Golden Temple in Amritsar, by Roger Dumas, circa November–December 1927.webm",
+        "author": "Roger Dumas / Musée Albert Kahn",
+        "url": "https://commons.wikimedia.org/wiki/File:Film_footage_of_the_Golden_Temple_in_Amritsar%2C_by_Roger_Dumas%2C_circa_November%E2%80%93December_1927.webm",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "date": "1927"
+      },
+      {
+        "title": "Revealed- The Golden Temple (HD Version).webm",
+        "author": "Indian Diplomacy",
+        "url": "https://commons.wikimedia.org/wiki/File:Revealed-_The_Golden_Temple_%28HD_Version%29.webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "2011"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license.",
+    "adaptationLicense": "CC BY 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "vaishnodevi": {
     "status": "not_rendered"
@@ -18,19 +141,143 @@
     "status": "not_rendered"
   },
   "basilica": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/basilica-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/basilica-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
+    "duration": "29 sec",
+    "format": "video/mp4",
+    "contentNote": "Historic Old Goa ensemble, not all footage of the Basilica.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/basilica-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/basilica-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/basilica-attribution.json",
+    "credits": [
+      {
+        "title": "Churches & Convents - Old Goa - India.webm",
+        "author": "Incredible India",
+        "url": "https://commons.wikimedia.org/wiki/File:Churches_%26_Convents_-_Old_Goa_-_India.webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "Vimeo source; Commons review 2020"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No implied endorsement. Film and new contributions licensed under stated license.",
+    "adaptationLicense": "CC BY 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "shantadurga": {
     "status": "not_rendered"
   },
   "rameswaram": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rameswaram-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rameswaram-story.mp3",
+    "kind": "Mini-documentary with licensed footage and original narration",
+    "duration": "1 min 53 sec",
+    "format": "video/mp4",
+    "contentNote": "2011 temple-area footage and labeled nearby road.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rameswaram-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rameswaram-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rameswaram-attribution.json",
+    "credits": [
+      {
+        "title": "Rameswaram Trip - The Temples",
+        "author": "Cjayakumar",
+        "url": "https://commons.wikimedia.org/wiki/File:Rameswaram_Trip_-_The_Temples.ogv",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "2011"
+      },
+      {
+        "title": "Rameshwaram 20221223 170031",
+        "author": "L. Shyamal",
+        "url": "https://commons.wikimedia.org/wiki/File:Rameshwaram_20221223_170031.webm",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "date": "2022"
+      }
+    ],
+    "modifications": "Edited temple-area and separately labeled nearby road footage, source audio omitted; original Indian English narration and captions. Entire adapted film is CC BY-SA 3.0; site code is separate. No endorsement implied.",
+    "adaptationLicense": "CC BY-SA 3.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "madurai": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/madurai-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/madurai-story.mp3",
+    "kind": "Quick story with licensed footage and original narration",
+    "duration": "28 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual 2009 shrine entry; short preview.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/madurai-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/madurai-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/madurai-attribution.json",
+    "credits": [
+      {
+        "title": "Madurai Meenakshi Temple",
+        "author": "strudelt",
+        "url": "https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_Temple.webm",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "date": "2009"
+      }
+    ],
+    "modifications": "Edited genuine shrine entry footage, muted original source audio, original Indian-English narration and captions. No endorsement implied. Short documentary preview, not full-length.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": true,
+    "externalAudio": true
   },
   "kanyakumari": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kanyakumari-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kanyakumari-story.mp3",
+    "kind": "Mini-documentary with licensed footage and original narration",
+    "duration": "55 sec",
+    "format": "video/mp4",
+    "contentNote": "Vivekananda Rock, coast and nearby labeled bridge.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kanyakumari-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kanyakumari-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kanyakumari-attribution.json",
+    "credits": [
+      {
+        "title": "Vivekananda Memorial and Thiruvalluvar Statue",
+        "author": "Antony Anto",
+        "url": "https://www.pexels.com/video/4419452/",
+        "license": "Pexels license",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      },
+      {
+        "title": "Kanyakumari coast",
+        "author": "Srinivas Kashyap",
+        "url": "https://www.pexels.com/video/31947182/",
+        "license": "Pexels license",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      },
+      {
+        "title": "Nearby Manakudy district bridge",
+        "author": "Aeronaut Pilot",
+        "url": "https://www.pexels.com/video/16591303/",
+        "license": "Pexels license",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      }
+    ],
+    "modifications": "Edited excerpts, location labels, original Indian English narration and captions; source audio muted. No endorsement implied. Footage subject to Pexels license; the adapted film is not a raw stock clip or stock redistribution.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": true,
+    "externalAudio": true
   },
   "srisailam": {
     "status": "not_rendered"
@@ -39,19 +286,127 @@
     "status": "not_rendered"
   },
   "guruvayur": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/guruvayur-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/guruvayur-story.mp3",
+    "kind": "Cultural story with licensed footage and original narration",
+    "duration": "1 min 1 sec",
+    "format": "video/mp4",
+    "contentNote": "Public Krishnanattam performance at Guruvayur, not view inside main shrine.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/guruvayur-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/guruvayur-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/guruvayur-attribution.json",
+    "credits": [
+      {
+        "title": "Krishnanattam 1",
+        "author": "Manojk",
+        "url": "https://commons.wikimedia.org/wiki/File:Krishnanattam_1.ogv",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "2011"
+      }
+    ],
+    "modifications": "Edited excerpt of public stage/cultural performance at Guruvayur, not views of the main shrine. Source audio muted; original Indian English narration and captions; whole adapted film CC BY-SA 3.0, site code separate. No endorsement implied.",
+    "adaptationLicense": "CC BY-SA 3.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "hampi": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/hampi-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/hampi-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
+    "duration": "32 sec",
+    "format": "video/mp4",
+    "contentNote": "Wider Hampi monuments, not a Virupaksha shrine tour.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/hampi-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/hampi-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/hampi-attribution.json",
+    "credits": [
+      {
+        "title": "Destination - Hampi - India.webm",
+        "author": "Incredible India",
+        "url": "https://commons.wikimedia.org/wiki/File:Destination_-_Hampi_-_India.webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "Vimeo source; Commons review 2020"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No implied endorsement. Film and new contributions licensed under stated license.",
+    "adaptationLicense": "CC BY 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "udupi": {
     "status": "not_rendered"
   },
   "kashi": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/varanasi-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/varanasi-story.mp3",
+    "kind": "Documentary with licensed footage and original narration",
+    "duration": "2 min 15 sec",
+    "format": "video/mp4",
+    "contentNote": "1899 archival riverfront and 2025 Ganga Aarti, not shrine interior.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/varanasi-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/varanasi-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/varanasi-attribution.json",
+    "credits": [
+      {
+        "title": "Varanasi ghats, Ganga river, India, 1899",
+        "author": "Warwick Trading Co.",
+        "url": "https://commons.wikimedia.org/wiki/File:Varanasi_ghats,_Ganga_river,_India,_1899.webm",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "date": "1899"
+      },
+      {
+        "title": "Ganga aarti at Varanasi",
+        "author": "Kasyap",
+        "url": "https://commons.wikimedia.org/wiki/File:Ganga_aarti_at_Varanasi.webm",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "date": "2025-03-09"
+      }
+    ],
+    "modifications": "Selected, edited and location-labelled footage, original narration and captions; no endorsement implied.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": true,
+    "externalAudio": true
   },
   "sarnath": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/sarnath-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/sarnath-story.mp3",
+    "kind": "Quick story with licensed footage and original narration",
+    "duration": "21 sec",
+    "format": "video/mp4",
+    "contentNote": "Modern temple complex and prayer wheels; not Dhamek Stupa.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/sarnath-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/sarnath-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/sarnath-attribution.json",
+    "credits": [
+      {
+        "title": "Licensed location footage 1",
+        "author": "Tushar Walunj",
+        "url": "https://www.pexels.com/video/29676732/",
+        "license": "Pexels license",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": null
+      }
+    ],
+    "modifications": "Edited, muted, narrated and captioned, actual modern Sarnath temple complex and prayer wheels (not Dhamek Stupa). No raw stock redistribution or endorsement; short story, not full-length documentary.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": true,
+    "externalAudio": true
   },
   "ayodhya": {
     "status": "not_rendered"
@@ -62,42 +417,146 @@
   "haridwar": {
     "status": "available",
     "video": "/stories/haridwar-documentary.mp4",
-    "format": "video/mp4",
-    "kind": "Short licensed contemporary documentary",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/haridwar-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
     "duration": "32 sec",
-    "captionNote": "English captions are embedded in the short film; the complete longer written story appears below.",
-    "credit": {
-      "title": "Ganga Aarti in Haridwar.webm",
-      "author": "Bhaiyaji Smile 123",
-      "year": "2024",
-      "url": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_in_Haridwar.webm",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "changes": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license."
-    }
+    "format": "video/mp4",
+    "contentNote": "Actual Ganga Aarti.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/haridwar-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/haridwar-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/haridwar-attribution.json",
+    "credits": [
+      {
+        "title": "Ganga Aarti in Haridwar.webm",
+        "author": "Bhaiyaji Smile 123",
+        "url": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_in_Haridwar.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": "2024"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license.",
+    "adaptationLicense": "CC BY-SA 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "externalVideo": false,
+    "externalAudio": true
   },
   "rishikesh": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rishikesh-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rishikesh-story.mp3",
+    "kind": "Mini-documentary with licensed footage and original narration",
+    "duration": "1 min 11 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual rafting, Rama Jhula and Ganga Aarti.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rishikesh-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rishikesh-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/rishikesh-attribution.json",
+    "credits": [
+      {
+        "title": "Rafting, Rishikesh, Uttarakhand",
+        "author": "Subhashish Panigrahi",
+        "url": "https://commons.wikimedia.org/wiki/File:Rafting,_Rishikesh,_Uttarakhand.webm",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": null
+      },
+      {
+        "title": "Rama Jhula Rishikesh Uttarakhand India",
+        "author": "Subhashish Panigrahi",
+        "url": "https://commons.wikimedia.org/wiki/File:Rama_Jhula_Rishikesh_Uttarakhand,_India.ogv",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": null
+      },
+      {
+        "title": "Ganga Aarti at Rishikesh",
+        "author": "Sukh1810",
+        "url": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_at_Rishikesh.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": null
+      }
+    ],
+    "modifications": "Edited excerpts, original narration and captions; source audio muted. Whole adapted film CC BY-SA 4.0, separate site code. No endorsement implied.",
+    "adaptationLicense": "CC BY-SA 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "kedarnath": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kedarnath-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kedarnath-story.mp3",
+    "kind": "Mini-documentary with licensed footage and original narration",
+    "duration": "1 min 10 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual temple, mountains, market and pilgrims.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kedarnath-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kedarnath-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kedarnath-attribution.json",
+    "credits": [
+      {
+        "title": "Majestic Kedarnath Temple with Himalayan Backdrop",
+        "author": "KamleshKns Kumawat",
+        "url": "https://www.pexels.com/video/majestic-kedarnath-temple-with-himalayan-backdrop-35020393/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      },
+      {
+        "title": "Vibrant Day in Kedarnath, Uttarakhand Market",
+        "author": "SAGAR RAWAT",
+        "url": "https://www.pexels.com/video/vibrant-day-in-kedarnath-uttarakhand-market-35795202/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      },
+      {
+        "title": "Majestic Kedarnath Temple with Pilgrims",
+        "author": "Ex Route Adventures",
+        "url": "https://www.pexels.com/video/majestic-kedarnath-temple-with-pilgrims-34469472/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No raw stock redistribution, no endorsement. Underlying footage governed by Pexels licence; not CC.",
+    "adaptationLicense": "Pexels License (underlying footage); original narrated adaptation",
+    "adaptationLicenseUrl": "https://www.pexels.com/license/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "konark": {
     "status": "available",
     "video": "/stories/konark-documentary.mp4",
-    "format": "video/mp4",
-    "kind": "Short licensed contemporary documentary",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/konark-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
     "duration": "28 sec",
-    "captionNote": "English captions are embedded in the short film; the complete longer written story appears below.",
-    "credit": {
-      "title": "Timelapse of sunset in Konarka (original).webm",
-      "author": "Subhashish Panigrahi",
-      "year": "2019",
-      "url": "https://commons.wikimedia.org/wiki/File:Timelapse_of_sunset_in_Konarka_%28original%29.webm",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "changes": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license."
-    }
+    "format": "video/mp4",
+    "contentNote": "Actual Konark sunset time-lapse.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/konark-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/konark-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/konark-attribution.json",
+    "credits": [
+      {
+        "title": "Timelapse of sunset in Konarka (original).webm",
+        "author": "Subhashish Panigrahi",
+        "url": "https://commons.wikimedia.org/wiki/File:Timelapse_of_sunset_in_Konarka_%28original%29.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": "2019"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license.",
+    "adaptationLicense": "CC BY-SA 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "externalVideo": false,
+    "externalAudio": true
   },
   "shirdi": {
     "status": "not_rendered"
@@ -112,42 +571,230 @@
     "status": "not_rendered"
   },
   "pushkar": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/pushkar-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/pushkar-story.mp3",
+    "kind": "Short regional documentary with licensed footage and original narration",
+    "duration": "48 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual aerial Pushkar Lake and town; Brahma Temple not shown.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/pushkar-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/pushkar-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/pushkar-attribution.json",
+    "credits": [
+      {
+        "title": "Aerial View of Pushkar Lake at Sunset",
+        "author": "Aman Uttam",
+        "url": "https://www.pexels.com/video/aerial-view-of-pushkar-lake-at-sunset-35595245/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No raw stock redistribution, no endorsement. Underlying footage governed by Pexels licence; not CC.",
+    "adaptationLicense": "Pexels License (underlying footage); original narrated adaptation",
+    "adaptationLicenseUrl": "https://www.pexels.com/license/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "jaipur": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/jaipur-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/jaipur-story.mp3",
+    "kind": "Mini-documentary with licensed footage and original narration",
+    "duration": "1 min 29 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual temple exteriors.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/jaipur-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/jaipur-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/jaipur-attribution.json",
+    "credits": [
+      {
+        "title": "The white temple is surrounded by trees and grass",
+        "author": "Amit Panchal",
+        "url": "https://www.pexels.com/video/the-white-temple-is-surrounded-by-trees-and-grass-27413988/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "Published 2024-07-27"
+      },
+      {
+        "title": "Aerial view of the white temple",
+        "author": "Amit Panchal",
+        "url": "https://www.pexels.com/video/aerial-view-of-the-white-temple-27413984/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "Published 2024-07-27"
+      }
+    ],
+    "modifications": "Pexels licence permits original adapted videos and website use, not raw standalone stock redistribution. This output is materially edited, narrated and captioned as a new documentary; creator credited, no implied endorsement.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": true,
+    "externalAudio": true
   },
   "udaipur": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udaipur-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udaipur-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
+    "duration": "36 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual lakefront City Palace views, not museum interior.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udaipur-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udaipur-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udaipur-attribution.json",
+    "credits": [
+      {
+        "title": "Elegant Lake View of Udaipur City Palace",
+        "author": "Ramazan Ataş",
+        "url": "https://www.pexels.com/video/elegant-lake-view-of-udaipur-s-city-palace-31339386/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      },
+      {
+        "title": "Majestic View of Udaipur City Palace",
+        "author": "Muhammed Shasal A V",
+        "url": "https://www.pexels.com/video/majestic-view-of-udaipur-city-palace-38991395/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "date": "recording date not stated"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No raw stock redistribution, no endorsement. Underlying footage governed by Pexels licence; not CC.",
+    "adaptationLicense": "Pexels License (underlying footage); original narrated adaptation",
+    "adaptationLicenseUrl": "https://www.pexels.com/license/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "mahakaleshwar": {
     "status": "not_rendered"
   },
   "khajuraho": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/khajuraho-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/khajuraho-story.mp3",
+    "kind": "Short documentary with licensed footage and original narration",
+    "duration": "32 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual heritage complex footage.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/khajuraho-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/khajuraho-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/khajuraho-attribution.json",
+    "credits": [
+      {
+        "title": "Destination - Khajuraho - India.webm",
+        "author": "Incredible India",
+        "url": "https://commons.wikimedia.org/wiki/File:Destination_-_Khajuraho_-_India.webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "Vimeo source; Commons review 2020"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, labels/credits and original narration; sound removed. No implied endorsement. Film and new contributions licensed under stated license.",
+    "adaptationLicense": "CC BY 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "puri": {
-    "status": "not_rendered"
+    "status": "available",
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/puri-documentary.mp4",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/puri-story.mp3",
+    "kind": "Documentary with licensed footage and original narration",
+    "duration": "3 min 28 sec",
+    "format": "video/mp4",
+    "contentNote": "Actual 2023–24 Ratha Yatra scenes.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/puri-documentary.mp4",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/puri-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/puri-attribution.json",
+    "credits": [
+      {
+        "title": "Jagannath Ratha Tana in 2023 Puri Ratha Jatra.webm",
+        "author": "Government of Odisha",
+        "url": "https://commons.wikimedia.org/wiki/File:Jagannath_Ratha_Tana_in_2023_Puri_Ratha_Jatra.webm",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "date": "2023"
+      },
+      {
+        "title": "Pahandi of Lord Jagannath in front of Srimandira in 2023 Puri Ratha Jatra.webm",
+        "author": "Loknath Palauri",
+        "url": "https://commons.wikimedia.org/wiki/File:Pahandi_of_Lord_Jagannath_in_front_of_Srimandira_in_2023_Puri_Ratha_Jatra.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": "2023"
+      },
+      {
+        "title": "Pahandi of Lord Jagannath to Nandighosha in 2023 Puri Ratha Jatra.webm",
+        "author": "Loknath Palauri",
+        "url": "https://commons.wikimedia.org/wiki/File:Pahandi_of_Lord_Jagannath_to_Nandighosha_in_2023_Puri_Ratha_Jatra.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": "2023"
+      },
+      {
+        "title": "Nandighosha Ratha or Lord Jagannath in 2024.webm",
+        "author": "Lipsa Mohapatra",
+        "url": "https://commons.wikimedia.org/wiki/File:Nandighosha_Ratha_or_Lord_Jagannath_in_2024.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": "2024"
+      },
+      {
+        "title": "Pahandi Bije of Lord Sudarsan, Balabhadra, Jagannath and Devi Subhadra at 2023 Puri Ratha Jatra.webm",
+        "author": "Government of Odisha",
+        "url": "https://commons.wikimedia.org/wiki/File:Pahandi_Bije_of_Lord_Sudarsan%2C_Balabhadra%2C_Jagannath_and_Devi_Subhadra_at_2023_Puri_Ratha_Jatra.webm",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "date": "2023"
+      },
+      {
+        "title": "Gundicha Temple Front Gate during 2024 Puri Ratha Jatra.webm",
+        "author": "Liman Chandrakar",
+        "url": "https://commons.wikimedia.org/wiki/File:Gundicha_Temple_Front_Gate_during_2024_Puri_Ratha_Jatra.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "date": "2024"
+      }
+    ],
+    "modifications": "Selected excerpts, aspect-preserving scale, label/credits and original Indian English narration; all source audio removed. No implications of contributor endorsement. Film and new contributions licensed under the stated license.",
+    "adaptationLicense": "CC BY-SA 4.0",
+    "adaptationLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "externalVideo": true,
+    "externalAudio": true
   },
   "tirupati": {
     "status": "available",
     "video": "/stories/tirumala-story.mp4",
-    "format": "video/mp4",
-    "kind": "Licensed documentary footage with original narration",
-    "credit": {
-      "title": "President Kovind visiting Srivari Temple at Mahadwaram in Andhra Pradesh",
-      "author": "President of India",
-      "recorded": "2 September 2017",
-      "published": "4 September 2017",
-      "url": "https://commons.wikimedia.org/wiki/File:President_Kovind_visiting_Srivari_Temple_at_Mahadwaram_in_Andhra_Pradesh.webm",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "changes": "Adapted, cropped and muted footage; original Indian English narration and captions. Documentary images show a contemporary official visit, not a historical reconstruction or endorsement."
-    },
     "audio": "/stories/tirumala-story.mp3",
+    "kind": "Documentary with licensed footage and original narration",
     "duration": "3 min 2 sec",
-    "captionNote": "English captions are embedded in the film; read the full narration on this page.",
+    "format": "video/mp4",
+    "contentNote": "Contemporary official visit, not historical reenactment.",
+    "captionNote": "English captions are embedded in the film. The full written story below may include additional context.",
     "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/tirumala-story.mp4",
-    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/tirumala-story.mp3"
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/tirumala-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/tirumala-attribution.json",
+    "credits": [
+      {
+        "title": "President Kovind visiting Srivari Temple at Mahadwaram in Andhra Pradesh",
+        "author": "President of India",
+        "url": "https://commons.wikimedia.org/wiki/File:President_Kovind_visiting_Srivari_Temple_at_Mahadwaram_in_Andhra_Pradesh.webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "2017-09-02"
+      }
+    ],
+    "modifications": "Edited, cropped, source audio muted, original Indian English narration and captions added. No endorsement implied. Contemporary documentary footage, not historical reenactment.",
+    "adaptationLicense": null,
+    "adaptationLicenseUrl": null,
+    "externalVideo": false,
+    "externalAudio": false
   }
 }
