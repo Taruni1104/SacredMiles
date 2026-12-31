@@ -102,8 +102,8 @@ export default function DestinationDetailPage({ destinations, loading }) {
 
       <div className="row g-4">
         <div className="col-12 col-lg-8">
+          <DestinationMediaPlayer key={destination.id} destinationId={destination.id} />
           {hasResearch ? <DestinationResearch destination={destination} archive={draftResearch[destination.id]} /> : <LegacyStory destination={destination} />}
-          <DestinationMediaPlayer destinationId={destination.id} />
           <PriceReport key={`${destination.id}:${session?.id || "guest"}`} destination={destination} />
           {!hasResearch && <ContentSection title="Catalogue summary">
             <p className="mb-0">{destination.description}</p>

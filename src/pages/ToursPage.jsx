@@ -93,8 +93,8 @@ export default function ToursPage({ destinations }) {
                   <span className="badge text-bg-light">{destination.siteType.replace(/_/g, " ")}</span>
                   <span className="badge text-bg-light">{destination.tradition}</span>
                 </div>
-                <p className="small text-warning-emphasis">Catalogue content has not been independently source-reviewed.</p>
-                <Link className="btn btn-outline-forest w-100 mb-2" to={`/destinations/${destination.id}`}>View destination details</Link>
+                <p className="small text-warning-emphasis">Read the destination story and source-reviewed visitor guide.</p>
+                <Link className="btn btn-outline-forest w-100 mb-2" to={`/destinations/${destination.id}`}>Read story & destination guide</Link>
                 {session ? (
                   <button type="button" className="btn btn-outline-forest w-100 mt-auto" disabled={savingDestinationId === destination.id} onClick={() => toggle(destination)}>
                     {savingDestinationId === destination.id
