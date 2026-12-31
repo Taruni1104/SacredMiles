@@ -32,7 +32,8 @@ trip-curator features require a configured MySQL database and SMTP service.
 
 - Choose Pilgrimage Focused, Sightseeing & Culture, or Balanced Journey.
 - Browse and search destinations by name, state, or type.
-- Watch a captioned, illustrative MP4 episode or listen to an MP3 podcast for each catalogue destination. Narration is offline synthetic speech, not an independently researched history or generated footage. The media service uses FFmpeg with Flite, libx264, libmp3lame and DejaVu fonts (installed by the Dockerfile) and caches deterministic episodes on demand. No external audio/video API key is needed.
+- Discover 35 source-reviewed written stories and 35 narrated MP3 stories, alongside 22 completed captioned documentary films (including a clearly labelled supplemental Braj regional film) using licensed genuine footage. Thirteen destinations currently have audio-only stories, with no simulated film presented as an actual recording. Each destination includes source notes and media download and attribution links. The older on-demand illustrative generator remains a legacy backend feature.
+- Install SacredMiles as a progressive web app: use Chrome’s Install app/Add to Home screen or iOS Safari’s Share → Add to Home Screen. Public stories and the app shell work offline after caching; media, trip services and authenticated data require a connection. See [Stories and installable app](docs/SACREDMILES-STORIES-PWA.md).
 - View destination markers and popups on a public India map.
 - Search for a public Indian town, station, airport, or landmark as a starting
   point; the user explicitly submits the search and selects a result.
@@ -74,7 +75,7 @@ silently treated as account-backed. The app does not book tickets, take
 payments, or integrate live IRCTC, bus, or hotel inventory APIs. Admin-created
 prices are manual quotes, not real-time provider prices. Google road-route data
 requires a configured server key and is an estimate, not a day-wise schedule.
-Temple stories are AI-generated and are not verified factual guides.
+The separate optional AI-generated temple story feature is not a verified factual guide. The curated public destination stories distinguish historical evidence, tradition and narrative framing, and list their editorial sources; current visitor conditions must still be confirmed.
 Trip details allow users to record actual expenses by currency and show exact
 route-matched manual offers separately. No verified financial cost estimates
 or currency conversion are currently provided.
