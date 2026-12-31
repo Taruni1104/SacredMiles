@@ -1,55 +1,86 @@
 import { useEffect, useState } from "react";
-import { Headphones, Play, Video } from "lucide-react";
-import api, { apiError } from "../api.js";
+import { BookOpen, Film, Headphones } from "lucide-react";
+import stories from "../research/destination-stories.json";
+import mediaManifest from "../research/story-media.json";
 
-const apiOrigin = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
-const mediaUrl = (path) => apiOrigin + path;
+export function safeMediaUrl(value) {
+  if (typeof value !== "string") return null;
+  if (/^\/stories\/[a-z0-9][a-z0-9._-]*\.(mp4|mp3|vtt)$/i.test(value)) return value;
+  try {
+    const parsed = new URL(value);
+    // Only explicit public HTTPS URLs registered in the reviewed manifest.
+    return parsed.protocol === "https:" && !parsed.username && !parsed.password ? parsed.href : null;
+  } catch { return null; }
+}
+
+function SourceLinks({ sources }) {
+  return <ul className="mb-0">
+    {sources.filter(source => safeExternal(source.url)).map((source, i) =>
+      <li key={source.url + i}><a href={source.url} target="_blank" rel="noreferrer">{source.publisher || "Editorial source"}</a>
+        {source.supports && <> — {Array.isArray(source.supports) ? source.supports.join("; ") : source.supports}</>}
+      </li>)}
+  </ul>;
+}
+
+function safeExternal(value) {
+  try { return new URL(value).protocol === "https:"; } catch { return false; }
+}
 
 export default function DestinationMediaPlayer({ destinationId }) {
-  const [episode, setEpisode] = useState(null);
-  const [error, setError] = useState("");
+  const story = stories[destinationId];
+  const media = mediaManifest[destinationId];
+  const video = media?.status === "available" && safeMediaUrl(media.video);
+  const audio = media?.status === "available" && safeMediaUrl(media.audio);
+  const captions = media?.status === "available" && safeMediaUrl(media.captions);
+  const downloadVideo = media?.status === "available" && safeMediaUrl(media.downloadVideo);
+  const downloadAudio = media?.status === "available" && safeMediaUrl(media.downloadAudio);
   const [mode, setMode] = useState(null);
+  const [error, setError] = useState("");
+  useEffect(() => { setMode(null); setError(""); }, [destinationId]);
 
-  useEffect(() => {
-    let active = true;
-    setEpisode(null);
-    setMode(null);
-    setError("");
-    api.get(`/api/destination-media/${encodeURIComponent(destinationId)}`)
-      .then(({ data }) => { if (active) setEpisode(data); })
-      .catch((err) => { if (active) setError(apiError(err, "Story media could not be loaded.")); });
-    return () => { active = false; };
-  }, [destinationId]);
-
-  return (
-    <section className="card border-0 shadow-sm mb-3" aria-label="Destination podcast and video">
-      <div className="card-body p-4">
-        <p className="section-label mb-2">SacredMiles stories</p>
-        <h2 className="h4">Watch or listen to this destination</h2>
-        <p className="text-secondary">A short, narrated catalogue episode with illustrative visual cards and captions. No account is needed.</p>
-        {error && <p className="alert alert-warning" role="alert">{error}</p>}
-        {!episode && !error && <p role="status">Loading episode details…</p>}
-        {episode && <>
-          <div className="d-flex gap-2 flex-wrap mb-3">
-            <button type="button" className={`btn ${mode === "video" ? "btn-forest" : "btn-outline-forest"}`} aria-pressed={mode === "video"} onClick={() => { setError(""); setMode("video"); }}><Video size={18} /> Watch video</button>
-            <button type="button" className={`btn ${mode === "audio" ? "btn-forest" : "btn-outline-forest"}`} aria-pressed={mode === "audio"} onClick={() => { setError(""); setMode("audio"); }}><Headphones size={18} /> Listen to podcast</button>
-          </div>
-          {mode === "video" && <div className="ratio ratio-16x9 bg-dark rounded overflow-hidden">
-            <video key={episode.video} controls playsInline preload="none" onError={() => setError("Video could not load. Please try again shortly.")}>
-              <source src={mediaUrl(episode.video)} type="video/mp4" />
-              <track kind="captions" label="English" srcLang="en" src={mediaUrl(episode.captions)} default />
-              Your browser does not support video playback.
-            </video>
-          </div>}
-          {mode === "audio" && <audio key={episode.audio} controls preload="none" className="w-100" onError={() => setError("Audio could not load. Please try again shortly.")}><source src={mediaUrl(episode.audio)} type="audio/mpeg" />Your browser does not support audio playback.</audio>}
-          {mode && <p className="small text-secondary mt-2"><Play size={14} /> Press play. First-time offline rendering can take a short moment.</p>}
-          <details className="mt-3">
-            <summary className="fw-semibold">Read episode transcript</summary>
-            {episode.sections.map((section) => <div className="mt-3" key={section.title}><h3 className="h6">{section.title}</h3><p>{section.text}</p></div>)}
-          </details>
-          <p className="small text-secondary mt-3 mb-0">{episode.disclaimer}</p>
-        </>}
+  if (!story) return null;
+  const count = story.sections.reduce((sum, section) => sum + section.text.split(/\s+/).length, 0);
+  return <section className="card border-0 shadow-sm mb-3 sacred-story" id="story" aria-label={story.title}>
+    <div className="card-body p-4">
+      <p className="section-label mb-2">SacredMiles stories</p>
+      <h2 className="h3">{story.title}</h2>
+      <p className="text-secondary">A journey through the place, its history and living traditions. Devotional accounts are presented as beliefs, while imagined narrative framing is not archival evidence.</p>
+      <div className="d-flex flex-wrap gap-2 align-items-center mb-3">
+        <span className="badge text-bg-light"><BookOpen size={16} aria-hidden="true" /> {Math.max(1, Math.ceil(count / 180))} min read</span>
+        {video ? <span className="badge text-bg-success"><Film size={15} aria-hidden="true" /> Film available</span> : <span className="badge text-bg-light">Written story available</span>}
       </div>
-    </section>
-  );
+      {video && <div className="mb-4">
+        <p className="text-secondary mb-2">{media.kind || "Narrated documentary"} · {media.duration || "Video"}</p>
+        <div className="d-flex flex-wrap gap-2 mb-3">
+          <button type="button" className={`btn ${mode === "video" ? "btn-forest" : "btn-outline-forest"}`} aria-pressed={mode === "video"} onClick={() => { setMode("video"); setError(""); }}><Film size={18} aria-hidden="true" /> Watch film</button>
+          {audio && <button type="button" className={`btn ${mode === "audio" ? "btn-forest" : "btn-outline-forest"}`} aria-pressed={mode === "audio"} onClick={() => { setMode("audio"); setError(""); }}><Headphones size={18} aria-hidden="true" /> Listen</button>}
+        </div>
+        {mode === "video" && <div className="ratio ratio-16x9 bg-dark rounded overflow-hidden">
+          <video key={video} controls playsInline preload="none" aria-label={`Documentary: ${story.title}`} onError={() => setError("Film could not load. You can read the complete story below.")}>
+            <source src={video} type="video/mp4" />
+            {captions && <track kind="captions" label="English" srcLang="en" src={captions} default />}
+            Your browser does not support video playback.
+          </video>
+        </div>}
+        {mode === "audio" && audio && <audio key={audio} controls preload="none" className="w-100" aria-label={`Narration: ${story.title}`} onError={() => setError("Audio could not load. You can read the complete story below.")}><source src={audio} type="audio/mpeg" /></audio>}
+        {media.captionNote && <p className="small text-secondary mt-2">{media.captionNote}</p>}
+        {(downloadVideo || downloadAudio) && <div className="d-flex flex-wrap gap-3 mt-3 small">{downloadVideo && <a href={downloadVideo} target="_blank" rel="noreferrer">Download film (MP4)</a>}{downloadAudio && <a href={downloadAudio} target="_blank" rel="noreferrer">Download podcast (MP3)</a>}</div>}
+        {error && <p className="alert alert-warning mt-2" role="alert">{error}</p>}
+        {media.credit && <p className="small text-secondary mt-3 mb-0">Footage: <a href={media.credit.url} target="_blank" rel="noreferrer">{media.credit.title}</a> — {media.credit.author}{media.credit.recorded ? `; recorded ${media.credit.recorded}` : media.credit.year ? `; source year ${media.credit.year}` : ""}. <a href={media.credit.licenseUrl} target="_blank" rel="noreferrer">{media.credit.license}</a>. {media.credit.changes}</p>}
+      </div>}
+      {!video && <p className="alert alert-light border mb-4" role="note">The complete written story is ready to explore. A licensed-footage film has not yet been published for this destination.</p>}
+      <div className="story-chapters">
+        {story.sections.map((section, i) => <article key={i} className="story-chapter mb-4">
+          <p className="small text-secondary mb-1">{section.category || "Story chapter"}</p>
+          <h3 className="h5">{section.title}</h3>
+          <p className="lh-lg mb-0">{section.text}</p>
+        </article>)}
+      </div>
+      <details className="border rounded p-3 mt-3">
+        <summary className="fw-semibold">Story sources and editorial notes</summary>
+        <p className="small text-secondary mt-3">{story.review?.date ? `Catalogue sources reviewed ${story.review.date}. ` : ""}{story.review?.notes || ""} Opening hours and access can change; confirm with the appropriate visitor authority.</p>
+        <SourceLinks sources={story.sources} />
+      </details>
+    </div>
+  </section>;
 }

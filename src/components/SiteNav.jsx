@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
+import InstallApp from "./InstallApp.jsx";
 import { logoutUser, useSession } from "../storage.jsx";
 
-export default function SiteNav({ publicDemo = false }) {
+export default function SiteNav({ publicDemo = false, offline = false }) {
   const session = useSession();
   const [error, setError] = useState("");
   const navigate = useNavigate();
@@ -34,8 +35,9 @@ export default function SiteNav({ publicDemo = false }) {
             <NavLink className="nav-link" to="/expenses">Expenses</NavLink>
             <NavLink className="nav-link" to="/offers">Offers</NavLink>
           </div>
-          <div className="d-flex align-items-center gap-3 mt-3 mt-md-0">
-            {session ? (
+          <div className="d-flex flex-wrap align-items-center gap-3 mt-3 mt-md-0">
+            <InstallApp />
+            {offline ? <span className="badge text-bg-light">Offline</span> : session ? (
               <>
                 <Link className="btn btn-link text-decoration-none text-forest p-0" to="/bucketlist">Saved places & journeys</Link>
                 {session.role === "admin" && <><Link className="btn btn-link text-decoration-none text-forest p-0" to="/admin">Admin</Link><Link className="btn btn-link text-decoration-none text-forest p-0" to="/review">Review</Link></>}
