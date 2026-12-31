@@ -13,20 +13,26 @@ def test_story_catalogue_and_media_manifest():
     assert len(stories)==35 and set(stories)==set(media)==ids
     assert snapshot['destinations']==app.DESTINATIONS
     assert snapshot['tripTypes']==app.TRIP_TYPES
-    assert sum(x['status']=='available' for x in media.values())==3
+    assert sum(x['status']=='available' for x in media.values())==21
     for id, story in stories.items():
         assert story['title'] and len(story['sections'])>=6 and sum(len(s['text'].split()) for s in story['sections'])>=200,id
         assert all(s['title'] and s['text'].strip() for s in story['sections']),id
         assert story['sources'] and all(urlparse(s['url']).scheme=='https' for s in story['sources']),id
         assert 'libfile_' not in json.dumps(story),id
         if media[id]['status']=='available':
-            assert media[id]['credit']['licenseUrl'].startswith('https://creativecommons.org/')
+            item=media[id]
+            assert len(item['credits'])>=1
+            assert all(c['license'] and urlparse(c['licenseUrl']).scheme=='https' and urlparse(c['url']).scheme=='https' and c['author'] for c in item['credits'])
+            prefix='https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/'
+            for key in ('downloadVideo','downloadAudio','attributionUrl'):
+                assert item[key].startswith(prefix),id
             for key in ('video','audio'):
-                if key not in media[id]:
-                    assert key=='audio'
-                    continue
-                path=media[id][key]
-                assert path.startswith('/stories/') and (ROOT/'public'/path[1:]).is_file()
+                path=item[key]
+                if path.startswith('/stories/'):
+                    assert (ROOT/'public'/path[1:]).is_file(),id
+                else:
+                    assert path.startswith(prefix),id
+            assert item['contentNote'],id
         else:
             assert 'video' not in media[id] and 'audio' not in media[id],id
 

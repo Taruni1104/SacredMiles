@@ -12,6 +12,7 @@ const media = JSON.parse(readFileSync("src/research/story-media.json","utf8"));
 assert.equal(catalogue.destinations.length,35);
 assert.deepEqual(Object.keys(stories).sort(),catalogue.destinations.map(d=>d.id).sort());
 assert.deepEqual(Object.keys(media).sort(),Object.keys(stories).sort());
+assert.equal(Object.values(media).filter(x=>x.status==="available").length,21);
 
 const server = await createServer({server:{middlewareMode:true},appType:"custom"});
 try {
@@ -34,7 +35,11 @@ try {
     if (media[destination.id].status==="available") {
       assert.ok(markup.includes("Watch film"),destination.id);
       if (media[destination.id].audio) assert.ok(markup.includes("Listen"),destination.id);
-      assert.ok(markup.includes(media[destination.id].credit.license),destination.id);
+      assert.ok(markup.includes("Download film (MP4)"),destination.id);
+      assert.ok(markup.includes("Download podcast (MP3)"),destination.id);
+      assert.ok(markup.includes("Download full attribution record (JSON)"),destination.id);
+      media[destination.id].credits.forEach(c=>assert.ok(markup.includes(c.license),destination.id));
+      assert.ok(markup.includes("Film footage and license credits"),destination.id);
       assert.ok(!markup.includes("<video"),"Do not load film before user chooses it");
     } else {
       assert.ok(markup.includes("licensed-footage film has not yet been published"),destination.id);
