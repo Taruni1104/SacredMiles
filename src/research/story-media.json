@@ -60,7 +60,15 @@
     "externalAudio": true
   },
   "kalighat": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kalighat-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kalighat-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kalighat-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 13 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "dakshineswar": {
     "status": "available",
@@ -135,10 +143,26 @@
     "externalAudio": true
   },
   "vaishnodevi": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/vaishnodevi-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/vaishnodevi-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/vaishnodevi-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "2 min 58 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "kamakhya": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kamakhya-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kamakhya-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/kamakhya-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 12 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "basilica": {
     "status": "available",
@@ -169,7 +193,15 @@
     "externalAudio": true
   },
   "shantadurga": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/shantadurga-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/shantadurga-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/shantadurga-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 13 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "rameswaram": {
     "status": "available",
@@ -280,10 +312,26 @@
     "externalAudio": true
   },
   "srisailam": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/srisailam-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/srisailam-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/srisailam-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 13 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "padmanabhaswamy": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/padmanabhaswamy-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/padmanabhaswamy-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/padmanabhaswamy-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 13 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "guruvayur": {
     "status": "available",
@@ -342,7 +390,15 @@
     "externalAudio": true
   },
   "udupi": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udupi-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udupi-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/udupi-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 13 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "kashi": {
     "status": "available",
@@ -409,10 +465,73 @@
     "externalAudio": true
   },
   "ayodhya": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/ayodhya-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/ayodhya-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/ayodhya-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 14 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "mathura": {
-    "status": "not_rendered"
+    "status": "available",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mathura-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mathura-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mathura-audio-attribution.json",
+    "kind": "Original Shri Krishna Janmasthan narrated podcast and separate Braj regional documentary",
+    "duration": "Podcast 3 min 26 sec; regional film 1 min 35 sec",
+    "contentNote": "Exact Shri Krishna Janmasthan spoken story; optional distinct Braj regional film shows Holi Gate, Vrindavan Yamuna ghats and Prem Mandir, NOT Janmasthan or sanctum.",
+    "modifications": "Regional footage edited, location-labelled and narrated under the Pexels License; no raw stock distribution or endorsement. Both audio narrations are original synthetic Indian English. The full attribution records describe the shrine podcast and the separate regional film.",
+    "externalAudio": true,
+    "regional": true,
+    "video": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mathura-braj-regional-documentary.mp4",
+    "downloadVideo": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mathura-braj-regional-documentary.mp4",
+    "videoTitle": "Mathura district: Braj cultural journey (not Janmabhoomi footage)",
+    "videoAttributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mathura-braj-regional-attribution.json",
+    "videoDuration": "1 min 35 sec",
+    "audioDuration": "3 min 26 sec",
+    "captionNote": "English captions are embedded in the regional film, not footage of Shri Krishna Janmasthan. The separate podcast and written story focus on the actual shrine and its traditions.",
+    "credits": [
+      {
+        "title": "Regional footage (source 8382831)",
+        "author": "Tanmay Bansal",
+        "url": "https://www.pexels.com/video/time-lapse-footage-of-a-busy-day-in-holi-gate-mathura-8382831/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "title": "Regional footage (source 18821578)",
+        "author": "Swastik Arora",
+        "url": "https://www.pexels.com/video/the-river-is-surrounded-by-buildings-and-boats-18821578/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "title": "Regional footage (source 18821583)",
+        "author": "Swastik Arora",
+        "url": "https://www.pexels.com/video/the-river-is-surrounded-by-buildings-and-houses-18821583/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "title": "Regional footage (source 12774528)",
+        "author": "Shalender Kumar",
+        "url": "https://www.pexels.com/video/time-lapse-of-moving-clouds-over-a-hindu-temple-12774528/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "title": "Regional footage (source 12774529)",
+        "author": "Shalender Kumar",
+        "url": "https://www.pexels.com/video/low-angle-view-of-moving-clouds-over-a-hindu-temple-12774529/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "externalVideo": true,
+    "format": "video/mp4"
   },
   "haridwar": {
     "status": "available",
@@ -559,16 +678,48 @@
     "externalAudio": true
   },
   "shirdi": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/shirdi-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/shirdi-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/shirdi-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 28 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "trimbakeshwar": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/trimbakeshwar-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/trimbakeshwar-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/trimbakeshwar-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 13 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "dwarka": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dwarka-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dwarka-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/dwarka-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 17 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "somnath": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/somnath-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/somnath-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/somnath-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 35 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "pushkar": {
     "status": "available",
@@ -671,7 +822,15 @@
     "externalAudio": true
   },
   "mahakaleshwar": {
-    "status": "not_rendered"
+    "status": "audio_only",
+    "audio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mahakaleshwar-audio-story.mp3",
+    "downloadAudio": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mahakaleshwar-audio-story.mp3",
+    "attributionUrl": "https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/mahakaleshwar-audio-attribution.json",
+    "kind": "Original narrated audio story",
+    "duration": "3 min 21 sec",
+    "contentNote": "Original spoken Indian-English narration based on cited sources, with devotional traditions distinguished. No location recording or fabricated video.",
+    "modifications": "Original Indian-English synthetic narration, based on the source-reviewed story; no footage, historical recording, source audio or music. Story sources appear below. The complete attribution and narration details are available to download.",
+    "externalAudio": true
   },
   "khajuraho": {
     "status": "available",
