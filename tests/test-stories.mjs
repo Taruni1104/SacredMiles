@@ -12,7 +12,9 @@ const media = JSON.parse(readFileSync("src/research/story-media.json","utf8"));
 assert.equal(catalogue.destinations.length,35);
 assert.deepEqual(Object.keys(stories).sort(),catalogue.destinations.map(d=>d.id).sort());
 assert.deepEqual(Object.keys(media).sort(),Object.keys(stories).sort());
-assert.equal(Object.values(media).filter(x=>x.status==="available").length,21);
+assert.equal(Object.values(media).filter(x=>x.status==="available").length,22);
+assert.equal(Object.values(media).filter(x=>x.status==="audio_only").length,13);
+assert.equal(Object.values(media).filter(x=>x.audio).length,35);
 
 const server = await createServer({server:{middlewareMode:true},appType:"custom"});
 try {
@@ -33,17 +35,30 @@ try {
     assert.ok(markup.includes("My Trip Plan"),destination.id);
     assert.ok(markup.includes("Report an actual price"),destination.id);
     if (media[destination.id].status==="available") {
-      assert.ok(markup.includes("Watch film"),destination.id);
+      assert.ok(markup.includes(media[destination.id].regional ? "Watch regional film" : "Watch film"),destination.id);
       if (media[destination.id].audio) assert.ok(markup.includes("Listen"),destination.id);
-      assert.ok(markup.includes("Download film (MP4)"),destination.id);
+      assert.ok(markup.includes(media[destination.id].regional ? "Download regional film (MP4)" : "Download film (MP4)"),destination.id);
       assert.ok(markup.includes("Download podcast (MP3)"),destination.id);
-      assert.ok(markup.includes("Download full attribution record (JSON)"),destination.id);
+      assert.ok(markup.includes(media[destination.id].regional ? "Download shrine podcast attribution (JSON)" : "Download full attribution record (JSON)"),destination.id);
+      if (media[destination.id].regional) {
+        assert.ok(markup.includes("NOT Janmasthan or sanctum"),destination.id);
+        assert.ok(markup.includes("Download regional film attribution (JSON)"),destination.id);
+        assert.ok(!markup.includes("Watch film"),destination.id);
+      }
       media[destination.id].credits.forEach(c=>assert.ok(markup.includes(c.license),destination.id));
       assert.ok(markup.includes("Film footage and license credits"),destination.id);
       assert.ok(!markup.includes("<video"),"Do not load film before user chooses it");
     } else {
+      if (media[destination.id].status==="audio_only") {
+        assert.ok(markup.includes("Podcast available"),destination.id);
+        assert.ok(markup.includes("Download podcast (MP3)"),destination.id);
+        assert.ok(markup.includes("Podcast narration and sources"),destination.id);
+        assert.ok(markup.includes("Listen"),destination.id);
+        assert.ok(!markup.includes("<audio"),"Do not load podcast before explicit request");
+        assert.ok(!markup.includes("Download film (MP4)"),destination.id);
+      }
       assert.ok(markup.includes("licensed-footage film has not yet been published"),destination.id);
-      assert.ok(!markup.includes("Watch film"),destination.id);
+      assert.ok(!markup.includes("Watch film")&&!markup.includes("Watch regional film"),destination.id);
     }
   }
   console.log("35 destination detail routes render narratives, original visitor-guide and trip-plan controls; playable/unpublished status checked.");

@@ -13,7 +13,9 @@ def test_story_catalogue_and_media_manifest():
     assert len(stories)==35 and set(stories)==set(media)==ids
     assert snapshot['destinations']==app.DESTINATIONS
     assert snapshot['tripTypes']==app.TRIP_TYPES
-    assert sum(x['status']=='available' for x in media.values())==21
+    assert sum(x['status']=='available' for x in media.values())==22
+    assert sum(x['status']=='audio_only' for x in media.values())==13
+    assert sum(bool(x.get('audio')) for x in media.values())==35
     for id, story in stories.items():
         assert story['title'] and len(story['sections'])>=6 and sum(len(s['text'].split()) for s in story['sections'])>=200,id
         assert all(s['title'] and s['text'].strip() for s in story['sections']),id
@@ -33,6 +35,15 @@ def test_story_catalogue_and_media_manifest():
                 else:
                     assert path.startswith(prefix),id
             assert item['contentNote'],id
+            if item.get('regional'):
+                assert id=='mathura' and 'NOT Janmasthan or sanctum' in item['contentNote']
+                assert item['videoAttributionUrl'].startswith(prefix) and item['videoDuration']!=item['audioDuration']
+        elif media[id]['status']=='audio_only':
+            item=media[id]
+            prefix='https://github.com/Taruni1104/SacredMiles/releases/download/story-media-v1/'
+            assert 'video' not in item and 'downloadVideo' not in item,id
+            assert item['audio'].startswith(prefix) and item['downloadAudio'].startswith(prefix) and item['attributionUrl'].startswith(prefix),id
+            assert item['contentNote'] and item['modifications'],id
         else:
             assert 'video' not in media[id] and 'audio' not in media[id],id
 
